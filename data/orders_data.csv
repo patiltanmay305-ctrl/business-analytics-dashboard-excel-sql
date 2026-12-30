@@ -1,0 +1,1201 @@
+Order ID,Order Date,Customer ID,Segment,Region,City,Channel,Category,Product,Quantity,Unit Price (₹),Discount %,Unit Cost (₹),Sales (₹),Profit (₹),First Order Flag
+ORD-00001,2024-01-01,CUST-0041,SME,East,Kolkata,Partner,Furniture,Office Chair,3,9007,0,6441,27021,7698,1
+ORD-00002,2024-01-01,CUST-0191,Consumer,South,Bengaluru,Partner,Furniture,Bookshelf,1,8392,0.1,5236,7552.8,2316.8,1
+ORD-00003,2024-01-03,CUST-0062,Corporate,North,Lucknow,Online,Electronics,Monitor,2,15026,0.05,10016,28549.4,8517.4,1
+ORD-00004,2024-01-04,CUST-0311,Consumer,Central,Bhopal,Online,Appliances,Coffee Maker,1,7096,0.1,4599,6386.4,1787.4,1
+ORD-00005,2024-01-05,CUST-0177,SME,South,Bengaluru,Partner,Electronics,Headphones,1,4344,0.05,2547,4126.8,1579.8,1
+ORD-00006,2024-01-06,CUST-0288,Consumer,South,Bengaluru,Online,Office Supplies,Printer Paper (Box),3,1818,0.1,1203,4908.6,1299.6,1
+ORD-00007,2024-01-07,CUST-0175,Corporate,North,Delhi,Online,Electronics,Monitor,5,14066,0.1,10177,63297.0,12412.0,1
+ORD-00008,2024-01-07,CUST-0419,Consumer,South,Bengaluru,Online,Electronics,Smartphone,1,23088,0,18762,23088,4326,1
+ORD-00009,2024-01-07,CUST-0075,SME,South,Bengaluru,Retail Store,Furniture,Bookshelf,1,7392,0,5056,7392,2336,1
+ORD-00010,2024-01-08,CUST-0300,Consumer,East,Patna,Online,Electronics,Laptop,3,49655,0.05,40932,141516.75,18720.75,1
+ORD-00011,2024-01-08,CUST-0021,Consumer,South,Bengaluru,Online,Appliances,Microwave,2,11810,0.15,8615,20077.0,2847.0,1
+ORD-00012,2024-01-09,CUST-0155,Corporate,North,Jaipur,Retail Store,Office Supplies,Notebook Pack,5,652,0.15,333,2771.0,1106.0,1
+ORD-00013,2024-01-09,CUST-0012,Consumer,North,Lucknow,Retail Store,Furniture,Desk,4,13572,0,8693,54288,19516,1
+ORD-00014,2024-01-10,CUST-0218,Consumer,Central,Nagpur,Retail Store,Furniture,Desk,1,13800,0.05,9055,13110.0,4055.0,1
+ORD-00015,2024-01-10,CUST-0118,Consumer,West,Mumbai,Retail Store,Electronics,Monitor,5,15446,0.2,10635,61784.0,8609.0,1
+ORD-00016,2024-01-10,CUST-0059,Corporate,North,Lucknow,Partner,Electronics,Smartphone,2,23638,0.1,19285,42548.4,3978.4,1
+ORD-00017,2024-01-10,CUST-0186,Corporate,North,Delhi,Retail Store,Electronics,Headphones,3,4369,0.1,2725,11796.3,3621.3,1
+ORD-00018,2024-01-10,CUST-0085,SME,South,Bengaluru,Retail Store,Furniture,Desk,1,14371,0,8995,14371,5376,1
+ORD-00019,2024-01-11,CUST-0102,Consumer,North,Delhi,Online,Electronics,Laptop,2,51500,0.15,42958,87550.0,1634.0,1
+ORD-00020,2024-01-11,CUST-0276,Consumer,North,Delhi,Retail Store,Appliances,Microwave,1,12433,0.1,8887,11189.7,2302.7,1
+ORD-00021,2024-01-12,CUST-0376,SME,North,Delhi,Retail Store,Appliances,Microwave,1,12330,0.05,8932,11713.5,2781.5,1
+ORD-00022,2024-01-12,CUST-0026,SME,East,Guwahati,Partner,Electronics,Monitor,1,14119,0.05,10682,13413.05,2731.05,1
+ORD-00023,2024-01-12,CUST-0231,Consumer,South,Hyderabad,Online,Appliances,Coffee Maker,1,6884,0.1,4750,6195.6,1445.6,1
+ORD-00024,2024-01-13,CUST-0301,Consumer,South,Hyderabad,Partner,Office Supplies,Desk Organizer,1,1291,0.15,661,1097.35,436.35,1
+ORD-00025,2024-01-14,CUST-0309,SME,West,Mumbai,Partner,Electronics,Monitor,2,15162,0.1,10293,27291.6,6705.6,1
+ORD-00026,2024-01-15,CUST-0102,SME,South,Bengaluru,Online,Office Supplies,Printer Paper (Box),1,1811,0,1132,1811,679,0
+ORD-00027,2024-01-17,CUST-0045,Corporate,West,Pune,Online,Electronics,Laptop,6,55127,0.15,41347,281147.7,33065.7,1
+ORD-00028,2024-01-17,CUST-0392,Corporate,South,Chennai,Retail Store,Electronics,Laptop,5,54909,0.05,40931,260817.75,56162.75,1
+ORD-00029,2024-01-18,CUST-0326,Consumer,West,Pune,Online,Electronics,Laptop,2,49265,0.05,40692,93603.5,12219.5,1
+ORD-00030,2024-01-18,CUST-0049,Consumer,South,Bengaluru,Retail Store,Electronics,Laptop,1,50690,0.1,39670,45621.0,5951.0,1
+ORD-00031,2024-01-19,CUST-0091,Consumer,Central,Nagpur,Partner,Electronics,Monitor,1,14528,0.15,9825,12348.8,2523.8,1
+ORD-00032,2024-01-20,CUST-0113,Corporate,Central,Indore,Retail Store,Office Supplies,Notebook Pack,3,627,0.05,336,1786.95,778.95,1
+ORD-00033,2024-01-20,CUST-0211,Consumer,West,Ahmedabad,Partner,Office Supplies,Notebook Pack,2,654,0.05,333,1242.6,576.6,1
+ORD-00034,2024-01-20,CUST-0023,Consumer,West,Mumbai,Online,Office Supplies,Printer Paper (Box),2,1810,0.05,1198,3439.0,1043.0,1
+ORD-00035,2024-01-20,CUST-0273,Consumer,East,Guwahati,Retail Store,Furniture,Office Chair,5,9551,0.1,6474,42979.5,10609.5,1
+ORD-00036,2024-01-20,CUST-0395,Consumer,North,Jaipur,Online,Electronics,Smartphone,2,24098,0,18867,48196,10462,1
+ORD-00037,2024-01-20,CUST-0402,Consumer,South,Chennai,Online,Electronics,Monitor,2,14311,0.1,10529,25759.8,4701.8,1
+ORD-00038,2024-01-21,CUST-0238,SME,West,Pune,Retail Store,Furniture,Office Chair,2,9896,0,6095,19792,7602,1
+ORD-00039,2024-01-22,CUST-0026,Consumer,Central,Bhopal,Retail Store,Appliances,Microwave,1,11524,0.05,8915,10947.8,2032.8,0
+ORD-00040,2024-01-23,CUST-0036,Consumer,South,Chennai,Online,Office Supplies,Desk Organizer,1,1218,0.1,627,1096.2,469.2,1
+ORD-00041,2024-01-23,CUST-0203,SME,North,Jaipur,Retail Store,Office Supplies,Printer Paper (Box),3,1786,0.2,1201,4286.4,683.4,1
+ORD-00042,2024-01-24,CUST-0372,Corporate,Central,Indore,Retail Store,Furniture,Bookshelf,4,7501,0.05,4982,28503.8,8575.8,1
+ORD-00043,2024-01-24,CUST-0077,Consumer,East,Kolkata,Online,Electronics,Smartphone,1,24042,0,17955,24042,6087,1
+ORD-00044,2024-01-27,CUST-0287,Consumer,North,Delhi,Retail Store,Furniture,Bookshelf,1,7755,0,4934,7755,2821,1
+ORD-00045,2024-01-27,CUST-0345,Consumer,North,Lucknow,Retail Store,Electronics,Headphones,2,4421,0.05,2662,8399.9,3075.9,1
+ORD-00046,2024-01-28,CUST-0026,SME,North,Lucknow,Online,Appliances,Coffee Maker,1,7629,0.15,4502,6484.65,1982.65,0
+ORD-00047,2024-01-29,CUST-0224,SME,North,Jaipur,Retail Store,Appliances,Air Purifier,1,16308,0.05,12163,15492.6,3329.6,1
+ORD-00048,2024-01-29,CUST-0057,Corporate,West,Mumbai,Retail Store,Office Supplies,Printer Paper (Box),5,1768,0,1163,8840,3025,1
+ORD-00049,2024-01-29,CUST-0318,Consumer,Central,Nagpur,Online,Electronics,Monitor,4,14808,0.1,10134,53308.8,12772.8,1
+ORD-00050,2024-01-30,CUST-0280,Consumer,North,Lucknow,Online,Appliances,Microwave,2,11142,0.05,8944,21169.8,3281.8,1
+ORD-00051,2024-01-30,CUST-0033,Consumer,West,Ahmedabad,Retail Store,Appliances,Coffee Maker,2,7526,0,4750,15052,5552,1
+ORD-00052,2024-01-30,CUST-0156,SME,South,Hyderabad,Online,Electronics,Laptop,2,52918,0,42257,105836,21322,1
+ORD-00053,2024-01-30,CUST-0070,Consumer,North,Jaipur,Retail Store,Appliances,Coffee Maker,1,7672,0.05,4466,7288.4,2822.4,1
+ORD-00054,2024-01-30,CUST-0261,SME,South,Chennai,Online,Furniture,Desk,1,12974,0.05,8946,12325.3,3379.3,1
+ORD-00055,2024-01-31,CUST-0291,Corporate,South,Bengaluru,Online,Furniture,Bookshelf,2,7889,0.05,4921,14989.1,5147.1,1
+ORD-00056,2024-02-01,CUST-0077,Consumer,West,Pune,Online,Furniture,Bookshelf,1,7921,0.15,5196,6732.85,1536.85,0
+ORD-00057,2024-02-01,CUST-0412,Consumer,North,Jaipur,Retail Store,Furniture,Office Chair,1,9543,0,6309,9543,3234,1
+ORD-00058,2024-02-01,CUST-0306,Consumer,South,Chennai,Online,Electronics,Laptop,1,53696,0.15,39398,45641.6,6243.6,1
+ORD-00059,2024-02-02,CUST-0330,SME,West,Pune,Online,Furniture,Office Chair,3,9801,0,6172,29403,10887,1
+ORD-00060,2024-02-02,CUST-0194,SME,South,Chennai,Retail Store,Electronics,Smartphone,2,25895,0.05,18396,49200.5,12408.5,1
+ORD-00061,2024-02-02,CUST-0126,Consumer,West,Ahmedabad,Online,Furniture,Office Chair,2,9823,0.05,6438,18663.7,5787.7,1
+ORD-00062,2024-02-03,CUST-0164,Consumer,North,Delhi,Retail Store,Electronics,Smartphone,2,22821,0,18337,45642,8968,1
+ORD-00063,2024-02-03,CUST-0268,Consumer,West,Mumbai,Partner,Appliances,Coffee Maker,3,7140,0,4535,21420,7815,1
+ORD-00064,2024-02-04,CUST-0188,Consumer,East,Guwahati,Partner,Office Supplies,Printer Paper (Box),1,1890,0,1194,1890,696,1
+ORD-00065,2024-02-06,CUST-0019,Corporate,South,Chennai,Retail Store,Electronics,Monitor,5,14179,0.15,9830,60260.75,11110.75,1
+ORD-00066,2024-02-08,CUST-0225,Corporate,North,Delhi,Online,Electronics,Smartphone,2,24767,0,18948,49534,11638,1
+ORD-00067,2024-02-09,CUST-0268,Corporate,West,Pune,Online,Furniture,Office Chair,4,9960,0.15,6314,33864.0,8608.0,0
+ORD-00068,2024-02-10,CUST-0297,Consumer,South,Bengaluru,Retail Store,Office Supplies,Desk Organizer,3,1270,0,668,3810,1806,1
+ORD-00069,2024-02-11,CUST-0086,Consumer,Central,Bhopal,Online,Appliances,Microwave,1,12071,0.05,8382,11467.45,3085.45,1
+ORD-00070,2024-02-11,CUST-0150,Consumer,South,Bengaluru,Retail Store,Appliances,Air Purifier,1,17509,0.1,11845,15758.1,3913.1,1
+ORD-00071,2024-02-11,CUST-0377,Consumer,South,Hyderabad,Online,Appliances,Microwave,2,12708,0,8739,25416,7938,1
+ORD-00072,2024-02-12,CUST-0231,Consumer,West,Pune,Partner,Furniture,Office Chair,3,9325,0.1,6509,25177.5,5650.5,0
+ORD-00073,2024-02-13,CUST-0262,SME,West,Pune,Retail Store,Electronics,Headphones,4,4539,0.15,2726,15432.6,4528.6,1
+ORD-00074,2024-02-13,CUST-0262,Consumer,North,Lucknow,Partner,Electronics,Smartphone,1,24691,0.05,18419,23456.45,5037.45,0
+ORD-00075,2024-02-13,CUST-0418,Consumer,South,Bengaluru,Online,Appliances,Microwave,2,12498,0.1,8700,22496.4,5096.4,1
+ORD-00076,2024-02-14,CUST-0298,Consumer,East,Guwahati,Retail Store,Appliances,Coffee Maker,1,7430,0,4458,7430,2972,1
+ORD-00077,2024-02-14,CUST-0174,Corporate,North,Jaipur,Online,Office Supplies,Notebook Pack,1,620,0.2,348,496.0,148.0,1
+ORD-00078,2024-02-15,CUST-0296,Corporate,South,Hyderabad,Retail Store,Electronics,Smartphone,3,25639,0,18719,76917,20760,1
+ORD-00079,2024-02-16,CUST-0202,Consumer,North,Jaipur,Retail Store,Office Supplies,Notebook Pack,4,695,0,336,2780,1436,1
+ORD-00080,2024-02-16,CUST-0292,Corporate,East,Kolkata,Online,Electronics,Smartphone,6,23219,0,18142,139314,30462,1
+ORD-00081,2024-02-18,CUST-0284,Consumer,West,Mumbai,Retail Store,Electronics,Smartphone,1,25906,0.05,18640,24610.7,5970.7,1
+ORD-00082,2024-02-18,CUST-0322,Corporate,West,Ahmedabad,Online,Appliances,Coffee Maker,2,7764,0.1,4650,13975.2,4675.2,1
+ORD-00083,2024-02-19,CUST-0316,Corporate,West,Pune,Online,Furniture,Bookshelf,5,8006,0.05,5202,38028.5,12018.5,1
+ORD-00084,2024-02-19,CUST-0162,Corporate,South,Hyderabad,Retail Store,Furniture,Office Chair,1,9152,0.05,6132,8694.4,2562.4,1
+ORD-00085,2024-02-20,CUST-0366,SME,North,Lucknow,Retail Store,Office Supplies,Printer Paper (Box),2,1872,0,1110,3744,1524,1
+ORD-00086,2024-02-20,CUST-0001,Corporate,Central,Indore,Online,Appliances,Coffee Maker,5,6905,0.05,4804,32798.75,8778.75,1
+ORD-00087,2024-02-21,CUST-0282,Consumer,East,Kolkata,Online,Furniture,Bookshelf,1,8075,0.05,4959,7671.25,2712.25,1
+ORD-00088,2024-02-22,CUST-0172,Consumer,North,Delhi,Online,Electronics,Laptop,2,54043,0,40115,108086,27856,1
+ORD-00089,2024-02-23,CUST-0135,SME,North,Delhi,Retail Store,Furniture,Desk,4,13981,0,8856,55924,20500,1
+ORD-00090,2024-02-24,CUST-0202,Corporate,North,Jaipur,Online,Electronics,Smartphone,6,23559,0.1,17919,127218.6,19704.6,0
+ORD-00091,2024-02-24,CUST-0312,Corporate,South,Chennai,Retail Store,Electronics,Laptop,3,50165,0,40378,150495,29361,1
+ORD-00092,2024-02-25,CUST-0232,SME,North,Jaipur,Retail Store,Electronics,Monitor,1,15305,0.05,10617,14539.75,3922.75,1
+ORD-00093,2024-02-25,CUST-0274,Consumer,West,Mumbai,Online,Office Supplies,Printer Paper (Box),2,1919,0.1,1174,3454.2,1106.2,1
+ORD-00094,2024-02-25,CUST-0384,Corporate,West,Mumbai,Retail Store,Office Supplies,Notebook Pack,5,624,0,333,3120,1455,1
+ORD-00095,2024-02-26,CUST-0211,Consumer,South,Bengaluru,Online,Office Supplies,Printer Paper (Box),1,1793,0.15,1167,1524.05,357.05,0
+ORD-00096,2024-02-27,CUST-0358,Corporate,West,Pune,Partner,Appliances,Microwave,2,12070,0,8880,24140,6380,1
+ORD-00097,2024-02-28,CUST-0231,Consumer,South,Hyderabad,Retail Store,Electronics,Laptop,1,54644,0.05,42665,51911.8,9246.8,0
+ORD-00098,2024-02-28,CUST-0399,SME,East,Guwahati,Online,Electronics,Headphones,1,4568,0.2,2725,3654.4,929.4,1
+ORD-00099,2024-02-28,CUST-0043,Corporate,East,Kolkata,Partner,Appliances,Coffee Maker,6,7610,0.05,4822,43377.0,14445.0,1
+ORD-00100,2024-02-28,CUST-0366,Corporate,Central,Nagpur,Online,Furniture,Bookshelf,3,8366,0.05,5230,23843.1,8153.1,0
+ORD-00101,2024-02-28,CUST-0120,Consumer,North,Delhi,Retail Store,Electronics,Laptop,4,49924,0.05,39742,189711.2,30743.2,1
+ORD-00102,2024-02-29,CUST-0220,Consumer,North,Lucknow,Retail Store,Electronics,Smartphone,3,22994,0.1,18482,62083.8,6637.8,1
+ORD-00103,2024-03-01,CUST-0062,Consumer,East,Kolkata,Retail Store,Electronics,Laptop,1,55381,0,40311,55381,15070,0
+ORD-00104,2024-03-01,CUST-0313,Corporate,North,Jaipur,Online,Furniture,Bookshelf,4,7411,0,5331,29644,8320,1
+ORD-00105,2024-03-02,CUST-0383,SME,Central,Indore,Online,Electronics,Headphones,4,4671,0.05,2583,17749.8,7417.8,1
+ORD-00106,2024-03-02,CUST-0178,Consumer,North,Lucknow,Retail Store,Office Supplies,Desk Organizer,2,1221,0,661,2442,1120,1
+ORD-00107,2024-03-02,CUST-0395,SME,East,Patna,Retail Store,Office Supplies,Printer Paper (Box),1,1861,0.2,1136,1488.8,352.8,0
+ORD-00108,2024-03-03,CUST-0331,Consumer,East,Patna,Retail Store,Furniture,Desk,2,12911,0.15,9042,21948.7,3864.7,1
+ORD-00109,2024-03-03,CUST-0113,SME,East,Patna,Online,Electronics,Headphones,1,4264,0,2609,4264,1655,0
+ORD-00110,2024-03-03,CUST-0227,Corporate,North,Delhi,Retail Store,Electronics,Monitor,5,13778,0.1,10231,62001.0,10846.0,1
+ORD-00111,2024-03-05,CUST-0418,Consumer,West,Ahmedabad,Online,Appliances,Air Purifier,1,17666,0,11875,17666,5791,0
+ORD-00112,2024-03-05,CUST-0035,SME,North,Jaipur,Online,Electronics,Headphones,1,4644,0.1,2712,4179.6,1467.6,1
+ORD-00113,2024-03-06,CUST-0022,Corporate,South,Bengaluru,Retail Store,Office Supplies,Notebook Pack,3,611,0.1,344,1649.7,617.7,1
+ORD-00114,2024-03-08,CUST-0038,Consumer,South,Chennai,Retail Store,Appliances,Microwave,1,11299,0.05,8501,10734.05,2233.05,1
+ORD-00115,2024-03-08,CUST-0022,Consumer,North,Jaipur,Partner,Appliances,Coffee Maker,1,7016,0.05,4583,6665.2,2082.2,0
+ORD-00116,2024-03-08,CUST-0060,Consumer,Central,Bhopal,Online,Electronics,Laptop,2,53289,0,40051,106578,26476,1
+ORD-00117,2024-03-08,CUST-0387,Consumer,Central,Indore,Online,Office Supplies,Notebook Pack,4,661,0.05,348,2511.8,1119.8,1
+ORD-00118,2024-03-10,CUST-0090,Consumer,South,Bengaluru,Retail Store,Furniture,Desk,1,13765,0.05,9313,13076.75,3763.75,1
+ORD-00119,2024-03-12,CUST-0211,Corporate,Central,Bhopal,Online,Furniture,Office Chair,1,8944,0.05,6134,8496.8,2362.8,0
+ORD-00120,2024-03-13,CUST-0416,Corporate,West,Pune,Retail Store,Appliances,Microwave,2,12459,0.05,8302,23672.1,7068.1,1
+ORD-00121,2024-03-13,CUST-0146,Corporate,East,Guwahati,Online,Electronics,Monitor,3,15081,0.2,10430,36194.4,4904.4,1
+ORD-00122,2024-03-15,CUST-0109,Consumer,North,Delhi,Retail Store,Office Supplies,Desk Organizer,1,1178,0.15,677,1001.3,324.3,1
+ORD-00123,2024-03-15,CUST-0408,Consumer,North,Lucknow,Retail Store,Electronics,Smartphone,1,23665,0,18534,23665,5131,1
+ORD-00124,2024-03-16,CUST-0406,Consumer,South,Chennai,Online,Office Supplies,Desk Organizer,3,1153,0.05,667,3286.05,1285.05,1
+ORD-00125,2024-03-16,CUST-0168,SME,South,Hyderabad,Partner,Office Supplies,Notebook Pack,2,662,0.05,339,1257.8,579.8,1
+ORD-00126,2024-03-19,CUST-0277,Consumer,East,Guwahati,Retail Store,Furniture,Desk,2,13184,0.05,8819,25049.6,7411.6,1
+ORD-00127,2024-03-19,CUST-0281,Corporate,East,Kolkata,Online,Electronics,Headphones,5,4554,0,2653,22770,9505,1
+ORD-00128,2024-03-19,CUST-0342,Corporate,East,Guwahati,Partner,Electronics,Laptop,3,53826,0.05,39914,153404.1,33662.1,1
+ORD-00129,2024-03-20,CUST-0251,Corporate,South,Hyderabad,Retail Store,Furniture,Bookshelf,7,8420,0.05,5212,55993.0,19509.0,1
+ORD-00130,2024-03-20,CUST-0409,Consumer,South,Bengaluru,Retail Store,Furniture,Bookshelf,2,7696,0.05,5021,14622.4,4580.4,1
+ORD-00131,2024-03-21,CUST-0041,Consumer,East,Kolkata,Partner,Appliances,Microwave,1,12184,0,8854,12184,3330,0
+ORD-00132,2024-03-21,CUST-0330,Consumer,Central,Nagpur,Retail Store,Office Supplies,Notebook Pack,3,619,0.1,335,1671.3,666.3,0
+ORD-00133,2024-03-21,CUST-0271,SME,Central,Indore,Retail Store,Appliances,Air Purifier,2,16755,0.1,11456,30159.0,7247.0,1
+ORD-00134,2024-03-21,CUST-0362,Consumer,West,Ahmedabad,Online,Electronics,Laptop,1,52613,0.05,42227,49982.35,7755.35,1
+ORD-00135,2024-03-22,CUST-0343,Consumer,North,Delhi,Retail Store,Office Supplies,Notebook Pack,3,653,0,349,1959,912,1
+ORD-00136,2024-03-23,CUST-0115,SME,West,Mumbai,Online,Office Supplies,Desk Organizer,1,1194,0.2,631,955.2,324.2,1
+ORD-00137,2024-03-24,CUST-0046,Consumer,South,Bengaluru,Online,Office Supplies,Notebook Pack,1,674,0.1,343,606.6,263.6,1
+ORD-00138,2024-03-25,CUST-0287,Consumer,South,Bengaluru,Online,Office Supplies,Desk Organizer,2,1149,0.1,631,2068.2,806.2,0
+ORD-00139,2024-03-25,CUST-0342,Consumer,West,Pune,Retail Store,Electronics,Smartphone,1,23445,0,18927,23445,4518,0
+ORD-00140,2024-03-25,CUST-0135,SME,Central,Indore,Partner,Office Supplies,Desk Organizer,1,1148,0.15,632,975.8,343.8,0
+ORD-00141,2024-03-25,CUST-0344,Corporate,South,Bengaluru,Retail Store,Appliances,Air Purifier,1,16652,0,11553,16652,5099,1
+ORD-00142,2024-03-28,CUST-0137,SME,North,Jaipur,Partner,Furniture,Bookshelf,1,7598,0.05,5145,7218.1,2073.1,1
+ORD-00143,2024-03-29,CUST-0348,SME,West,Ahmedabad,Online,Electronics,Smartphone,1,25694,0,18174,25694,7520,1
+ORD-00144,2024-03-30,CUST-0396,Consumer,South,Chennai,Partner,Furniture,Office Chair,1,9048,0.05,6051,8595.6,2544.6,1
+ORD-00145,2024-03-30,CUST-0379,Corporate,East,Kolkata,Partner,Furniture,Bookshelf,7,7840,0.1,5304,49392.0,12264.0,1
+ORD-00146,2024-03-30,CUST-0236,Consumer,West,Ahmedabad,Retail Store,Electronics,Laptop,4,53122,0,42923,212488,40796,1
+ORD-00147,2024-03-31,CUST-0040,Corporate,South,Hyderabad,Retail Store,Electronics,Monitor,3,14079,0.1,10507,38013.3,6492.3,1
+ORD-00148,2024-04-02,CUST-0006,Consumer,East,Patna,Partner,Electronics,Smartphone,1,24421,0.1,18580,21978.9,3398.9,1
+ORD-00149,2024-04-04,CUST-0255,SME,Central,Indore,Online,Appliances,Coffee Maker,1,7204,0.15,4715,6123.4,1408.4,1
+ORD-00150,2024-04-04,CUST-0420,Corporate,East,Kolkata,Retail Store,Furniture,Office Chair,4,10125,0.05,6344,38475.0,13099.0,1
+ORD-00151,2024-04-05,CUST-0352,Consumer,North,Lucknow,Online,Appliances,Air Purifier,1,17725,0,11409,17725,6316,1
+ORD-00152,2024-04-07,CUST-0413,Corporate,East,Guwahati,Retail Store,Office Supplies,Notebook Pack,5,679,0,331,3395,1740,1
+ORD-00153,2024-04-08,CUST-0373,Consumer,North,Jaipur,Online,Office Supplies,Printer Paper (Box),2,1738,0,1179,3476,1118,1
+ORD-00154,2024-04-08,CUST-0325,Consumer,South,Bengaluru,Partner,Electronics,Monitor,1,14090,0.05,10696,13385.5,2689.5,1
+ORD-00155,2024-04-09,CUST-0056,Corporate,East,Kolkata,Retail Store,Electronics,Monitor,2,15108,0,10526,30216,9164,1
+ORD-00156,2024-04-09,CUST-0336,Corporate,North,Delhi,Online,Furniture,Desk,6,14063,0.05,9253,80159.1,24641.1,1
+ORD-00157,2024-04-10,CUST-0231,Corporate,North,Lucknow,Online,Office Supplies,Notebook Pack,3,692,0.05,336,1972.2,964.2,0
+ORD-00158,2024-04-10,CUST-0293,Corporate,South,Hyderabad,Online,Office Supplies,Notebook Pack,3,656,0.05,328,1869.6,885.6,1
+ORD-00159,2024-04-11,CUST-0353,Consumer,Central,Nagpur,Online,Electronics,Smartphone,1,23085,0.05,18440,21930.75,3490.75,1
+ORD-00160,2024-04-12,CUST-0350,Corporate,South,Bengaluru,Online,Office Supplies,Printer Paper (Box),3,1753,0.05,1146,4996.05,1558.05,1
+ORD-00161,2024-04-13,CUST-0326,Consumer,South,Bengaluru,Online,Furniture,Desk,2,13981,0.1,8601,25165.8,7963.8,0
+ORD-00162,2024-04-13,CUST-0288,Consumer,South,Hyderabad,Retail Store,Electronics,Smartphone,2,23626,0.05,18937,44889.4,7015.4,0
+ORD-00163,2024-04-13,CUST-0149,Consumer,Central,Bhopal,Partner,Office Supplies,Notebook Pack,1,626,0,327,626,299,1
+ORD-00164,2024-04-13,CUST-0311,Corporate,West,Ahmedabad,Retail Store,Furniture,Bookshelf,2,8234,0.2,5119,13174.4,2936.4,0
+ORD-00165,2024-04-14,CUST-0306,Consumer,West,Pune,Online,Furniture,Desk,1,13687,0.15,9055,11633.95,2578.95,0
+ORD-00166,2024-04-14,CUST-0289,Corporate,North,Delhi,Online,Electronics,Headphones,4,4656,0.1,2512,16761.6,6713.6,1
+ORD-00167,2024-04-15,CUST-0034,Consumer,West,Pune,Retail Store,Furniture,Desk,5,14318,0,8635,71590,28415,1
+ORD-00168,2024-04-16,CUST-0228,Consumer,North,Jaipur,Retail Store,Electronics,Smartphone,3,25362,0,17958,76086,22212,1
+ORD-00169,2024-04-18,CUST-0337,Corporate,West,Mumbai,Online,Furniture,Bookshelf,4,7932,0.1,5127,28555.2,8047.2,1
+ORD-00170,2024-04-18,CUST-0298,Corporate,West,Ahmedabad,Online,Office Supplies,Desk Organizer,3,1165,0.1,639,3145.5,1228.5,0
+ORD-00171,2024-04-19,CUST-0236,Corporate,Central,Nagpur,Online,Furniture,Office Chair,5,9035,0.1,6487,40657.5,8222.5,0
+ORD-00172,2024-04-19,CUST-0197,Consumer,South,Bengaluru,Retail Store,Office Supplies,Notebook Pack,1,660,0.05,356,627.0,271.0,1
+ORD-00173,2024-04-19,CUST-0280,SME,North,Lucknow,Online,Appliances,Coffee Maker,1,7473,0.05,4462,7099.35,2637.35,0
+ORD-00174,2024-04-21,CUST-0159,Consumer,North,Delhi,Online,Electronics,Headphones,2,4606,0,2673,9212,3866,1
+ORD-00175,2024-04-22,CUST-0115,Consumer,North,Delhi,Online,Electronics,Smartphone,3,25627,0.2,18163,61504.8,7015.8,0
+ORD-00176,2024-04-22,CUST-0060,Consumer,West,Pune,Online,Appliances,Air Purifier,1,17804,0.15,12104,15133.4,3029.4,0
+ORD-00177,2024-04-23,CUST-0124,Consumer,West,Ahmedabad,Online,Furniture,Bookshelf,1,7800,0,5178,7800,2622,1
+ORD-00178,2024-04-24,CUST-0248,Consumer,South,Hyderabad,Partner,Electronics,Smartphone,1,24240,0.05,18076,23028.0,4952.0,1
+ORD-00179,2024-04-24,CUST-0223,Consumer,Central,Nagpur,Partner,Electronics,Monitor,3,15549,0.05,10559,44314.65,12637.65,1
+ORD-00180,2024-04-25,CUST-0412,Consumer,West,Pune,Online,Furniture,Desk,2,13009,0.1,8824,23416.2,5768.2,0
+ORD-00181,2024-04-25,CUST-0126,SME,South,Hyderabad,Online,Furniture,Bookshelf,3,7486,0.1,5124,20212.2,4840.2,0
+ORD-00182,2024-04-26,CUST-0062,Consumer,South,Hyderabad,Online,Office Supplies,Printer Paper (Box),1,1877,0.1,1145,1689.3,544.3,0
+ORD-00183,2024-04-26,CUST-0405,Corporate,North,Lucknow,Retail Store,Electronics,Headphones,1,4401,0,2502,4401,1899,1
+ORD-00184,2024-04-26,CUST-0325,Corporate,Central,Bhopal,Online,Furniture,Desk,6,13936,0,9088,83616,29088,0
+ORD-00185,2024-04-27,CUST-0160,Consumer,East,Kolkata,Retail Store,Electronics,Headphones,2,4302,0.1,2687,7743.6,2369.6,1
+ORD-00186,2024-04-27,CUST-0035,SME,North,Lucknow,Partner,Office Supplies,Printer Paper (Box),5,1830,0.05,1134,8692.5,3022.5,0
+ORD-00187,2024-04-27,CUST-0146,Corporate,North,Lucknow,Online,Furniture,Office Chair,5,9428,0,6076,47140,16760,0
+ORD-00188,2024-04-28,CUST-0382,SME,North,Lucknow,Partner,Appliances,Microwave,1,11262,0.15,8849,9572.7,723.7,1
+ORD-00189,2024-04-28,CUST-0217,Corporate,East,Patna,Partner,Electronics,Headphones,1,4349,0.05,2586,4131.55,1545.55,1
+ORD-00190,2024-04-28,CUST-0151,SME,North,Lucknow,Online,Electronics,Headphones,3,4314,0,2706,12942,4824,1
+ORD-00191,2024-04-30,CUST-0197,Consumer,East,Kolkata,Retail Store,Electronics,Headphones,3,4383,0.2,2624,10519.2,2647.2,0
+ORD-00192,2024-04-30,CUST-0274,Corporate,West,Ahmedabad,Retail Store,Office Supplies,Printer Paper (Box),2,1887,0.05,1143,3585.3,1299.3,0
+ORD-00193,2024-04-30,CUST-0145,Consumer,West,Pune,Online,Electronics,Monitor,2,13652,0.05,9976,25938.8,5986.8,1
+ORD-00194,2024-04-30,CUST-0157,Consumer,South,Chennai,Online,Appliances,Coffee Maker,1,7193,0.1,4803,6473.7,1670.7,1
+ORD-00195,2024-05-01,CUST-0352,Corporate,East,Patna,Online,Office Supplies,Desk Organizer,1,1212,0.05,640,1151.4,511.4,0
+ORD-00196,2024-05-01,CUST-0058,Consumer,North,Delhi,Retail Store,Appliances,Air Purifier,1,16491,0.2,12138,13192.8,1054.8,1
+ORD-00197,2024-05-01,CUST-0046,Consumer,South,Chennai,Retail Store,Furniture,Bookshelf,2,8414,0.1,5203,15145.2,4739.2,0
+ORD-00198,2024-05-02,CUST-0145,Consumer,West,Mumbai,Online,Appliances,Microwave,2,12705,0.1,8662,22869.0,5545.0,0
+ORD-00199,2024-05-02,CUST-0176,SME,South,Bengaluru,Retail Store,Electronics,Monitor,1,15043,0.05,9919,14290.85,4371.85,1
+ORD-00200,2024-05-03,CUST-0131,Consumer,Central,Nagpur,Retail Store,Office Supplies,Notebook Pack,1,683,0.2,337,546.4,209.4,1
+ORD-00201,2024-05-04,CUST-0314,Consumer,Central,Indore,Retail Store,Office Supplies,Printer Paper (Box),2,1894,0.05,1161,3598.6,1276.6,1
+ORD-00202,2024-05-04,CUST-0178,SME,East,Patna,Partner,Furniture,Desk,3,13233,0,9116,39699,12351,0
+ORD-00203,2024-05-04,CUST-0267,Consumer,Central,Nagpur,Retail Store,Office Supplies,Notebook Pack,2,652,0,349,1304,606,1
+ORD-00204,2024-05-05,CUST-0417,SME,South,Chennai,Online,Electronics,Laptop,3,55888,0.05,42689,159280.8,31213.8,1
+ORD-00205,2024-05-05,CUST-0152,SME,East,Guwahati,Retail Store,Electronics,Monitor,1,14088,0.1,10034,12679.2,2645.2,1
+ORD-00206,2024-05-05,CUST-0149,SME,South,Hyderabad,Online,Furniture,Desk,2,13571,0.1,8664,24427.8,7099.8,0
+ORD-00207,2024-05-06,CUST-0099,Consumer,South,Chennai,Online,Office Supplies,Desk Organizer,3,1129,0.1,651,3048.3,1095.3,1
+ORD-00208,2024-05-07,CUST-0207,Corporate,South,Bengaluru,Online,Office Supplies,Desk Organizer,1,1175,0.15,673,998.75,325.75,1
+ORD-00209,2024-05-09,CUST-0140,Consumer,North,Jaipur,Online,Appliances,Air Purifier,4,16589,0.15,12252,56402.6,7394.6,1
+ORD-00210,2024-05-10,CUST-0011,SME,South,Bengaluru,Retail Store,Office Supplies,Notebook Pack,3,620,0.05,329,1767.0,780.0,1
+ORD-00211,2024-05-11,CUST-0259,SME,Central,Indore,Online,Furniture,Bookshelf,2,7440,0.05,5263,14136.0,3610.0,1
+ORD-00212,2024-05-12,CUST-0092,Consumer,North,Delhi,Online,Electronics,Headphones,1,4470,0.2,2589,3576.0,987.0,1
+ORD-00213,2024-05-12,CUST-0336,Consumer,East,Kolkata,Partner,Electronics,Laptop,2,54462,0.15,41400,92585.4,9785.4,0
+ORD-00214,2024-05-12,CUST-0365,Consumer,South,Hyderabad,Online,Furniture,Bookshelf,1,7401,0,5028,7401,2373,1
+ORD-00215,2024-05-13,CUST-0234,Corporate,East,Kolkata,Partner,Furniture,Desk,5,14446,0,8670,72230,28880,1
+ORD-00216,2024-05-14,CUST-0033,Consumer,North,Lucknow,Retail Store,Office Supplies,Printer Paper (Box),1,1798,0,1115,1798,683,0
+ORD-00217,2024-05-15,CUST-0046,Corporate,East,Guwahati,Online,Furniture,Desk,7,13592,0.1,8727,85629.6,24540.6,0
+ORD-00218,2024-05-15,CUST-0157,Consumer,South,Hyderabad,Partner,Electronics,Smartphone,2,22731,0,18438,45462,8586,0
+ORD-00219,2024-05-17,CUST-0136,Consumer,South,Hyderabad,Retail Store,Appliances,Microwave,2,11428,0.1,8746,20570.4,3078.4,1
+ORD-00220,2024-05-17,CUST-0213,Consumer,North,Lucknow,Retail Store,Office Supplies,Printer Paper (Box),1,1713,0.2,1170,1370.4,200.4,1
+ORD-00221,2024-05-17,CUST-0320,Consumer,North,Delhi,Retail Store,Office Supplies,Printer Paper (Box),1,1774,0.05,1135,1685.3,550.3,1
+ORD-00222,2024-05-18,CUST-0185,Consumer,West,Ahmedabad,Online,Furniture,Bookshelf,3,7604,0.1,5105,20530.8,5215.8,1
+ORD-00223,2024-05-18,CUST-0284,Consumer,Central,Nagpur,Partner,Electronics,Headphones,1,4824,0.1,2688,4341.6,1653.6,0
+ORD-00224,2024-05-20,CUST-0306,Corporate,North,Lucknow,Retail Store,Electronics,Laptop,2,55260,0.1,41640,99468.0,16188.0,0
+ORD-00225,2024-05-20,CUST-0310,Corporate,North,Lucknow,Retail Store,Furniture,Bookshelf,2,7797,0.05,5039,14814.3,4736.3,1
+ORD-00226,2024-05-20,CUST-0388,Consumer,North,Delhi,Retail Store,Electronics,Monitor,1,15137,0.05,10699,14380.15,3681.15,1
+ORD-00227,2024-05-21,CUST-0152,Corporate,West,Pune,Retail Store,Furniture,Desk,1,13995,0.05,8969,13295.25,4326.25,0
+ORD-00228,2024-05-21,CUST-0298,Corporate,West,Ahmedabad,Online,Office Supplies,Printer Paper (Box),6,1898,0.05,1143,10818.6,3960.6,0
+ORD-00229,2024-05-21,CUST-0038,Consumer,North,Lucknow,Online,Office Supplies,Printer Paper (Box),5,1868,0.05,1172,8873.0,3013.0,0
+ORD-00230,2024-05-22,CUST-0094,Consumer,West,Pune,Online,Electronics,Smartphone,1,25675,0,18527,25675,7148,1
+ORD-00231,2024-05-23,CUST-0017,Corporate,West,Ahmedabad,Retail Store,Office Supplies,Notebook Pack,1,625,0,353,625,272,1
+ORD-00232,2024-05-24,CUST-0233,SME,West,Pune,Partner,Electronics,Monitor,1,13658,0.1,10284,12292.2,2008.2,1
+ORD-00233,2024-05-24,CUST-0379,Consumer,West,Ahmedabad,Online,Electronics,Laptop,2,49325,0.1,42320,88785.0,4145.0,0
+ORD-00234,2024-05-26,CUST-0253,Consumer,South,Bengaluru,Retail Store,Electronics,Headphones,2,4858,0.05,2528,9230.2,4174.2,1
+ORD-00235,2024-05-26,CUST-0036,Consumer,West,Mumbai,Retail Store,Appliances,Air Purifier,1,17640,0.1,11961,15876.0,3915.0,0
+ORD-00236,2024-05-26,CUST-0225,Corporate,South,Chennai,Partner,Office Supplies,Printer Paper (Box),2,1797,0.1,1151,3234.6,932.6,0
+ORD-00237,2024-05-27,CUST-0124,Consumer,South,Chennai,Partner,Office Supplies,Desk Organizer,1,1214,0.1,630,1092.6,462.6,0
+ORD-00238,2024-05-27,CUST-0277,Consumer,West,Pune,Partner,Office Supplies,Notebook Pack,2,688,0.05,347,1307.2,613.2,0
+ORD-00239,2024-05-27,CUST-0034,Corporate,Central,Indore,Retail Store,Electronics,Monitor,1,15451,0,9876,15451,5575,0
+ORD-00240,2024-05-28,CUST-0335,Corporate,West,Pune,Online,Office Supplies,Notebook Pack,1,642,0,335,642,307,1
+ORD-00241,2024-05-28,CUST-0016,Corporate,East,Patna,Online,Furniture,Office Chair,4,10046,0,6033,40184,16052,1
+ORD-00242,2024-05-28,CUST-0326,Consumer,North,Lucknow,Retail Store,Appliances,Air Purifier,2,17757,0.05,11967,33738.3,9804.3,0
+ORD-00243,2024-05-28,CUST-0269,Consumer,East,Guwahati,Online,Furniture,Desk,2,14397,0.15,9290,24474.9,5894.9,1
+ORD-00244,2024-05-29,CUST-0389,Consumer,West,Mumbai,Partner,Office Supplies,Desk Organizer,1,1155,0.2,627,924.0,297.0,1
+ORD-00245,2024-05-29,CUST-0109,Corporate,East,Kolkata,Partner,Electronics,Laptop,3,56003,0.1,40147,151208.1,30767.1,0
+ORD-00246,2024-05-30,CUST-0223,Corporate,East,Guwahati,Online,Furniture,Desk,3,14191,0,9088,42573,15309,0
+ORD-00247,2024-05-31,CUST-0334,Corporate,North,Jaipur,Online,Electronics,Headphones,5,4672,0,2695,23360,9885,1
+ORD-00248,2024-05-31,CUST-0002,Corporate,West,Pune,Online,Electronics,Monitor,6,15146,0,10561,90876,27510,1
+ORD-00249,2024-06-01,CUST-0373,Corporate,West,Pune,Online,Electronics,Smartphone,7,22940,0.1,18471,144522.0,15225.0,0
+ORD-00250,2024-06-02,CUST-0154,SME,South,Chennai,Retail Store,Electronics,Monitor,3,15092,0.05,10512,43012.2,11476.2,1
+ORD-00251,2024-06-03,CUST-0055,Corporate,West,Ahmedabad,Retail Store,Appliances,Microwave,8,12682,0.1,8840,91310.4,20590.4,1
+ORD-00252,2024-06-05,CUST-0357,Consumer,West,Mumbai,Online,Electronics,Monitor,1,14420,0.1,10498,12978.0,2480.0,1
+ORD-00253,2024-06-05,CUST-0320,Corporate,West,Pune,Partner,Office Supplies,Printer Paper (Box),5,1914,0.1,1170,8613.0,2763.0,0
+ORD-00254,2024-06-05,CUST-0054,Corporate,North,Jaipur,Online,Office Supplies,Printer Paper (Box),4,1868,0.05,1147,7098.4,2510.4,1
+ORD-00255,2024-06-06,CUST-0228,Consumer,North,Jaipur,Partner,Appliances,Microwave,1,12209,0.05,8439,11598.55,3159.55,0
+ORD-00256,2024-06-07,CUST-0211,SME,Central,Nagpur,Partner,Electronics,Smartphone,3,25034,0,18313,75102,20163,0
+ORD-00257,2024-06-07,CUST-0163,Corporate,North,Jaipur,Online,Office Supplies,Notebook Pack,4,689,0.15,338,2342.6,990.6,1
+ORD-00258,2024-06-07,CUST-0076,SME,West,Ahmedabad,Retail Store,Office Supplies,Printer Paper (Box),1,1906,0,1164,1906,742,1
+ORD-00259,2024-06-08,CUST-0225,Consumer,West,Ahmedabad,Online,Electronics,Monitor,1,15277,0,9891,15277,5386,0
+ORD-00260,2024-06-08,CUST-0145,SME,South,Chennai,Online,Electronics,Smartphone,1,22586,0.05,18559,21456.7,2897.7,0
+ORD-00261,2024-06-08,CUST-0313,Consumer,East,Guwahati,Online,Furniture,Office Chair,1,9944,0.1,6223,8949.6,2726.6,0
+ORD-00262,2024-06-09,CUST-0222,Consumer,Central,Nagpur,Retail Store,Electronics,Monitor,4,13893,0.15,9980,47236.2,7316.2,1
+ORD-00263,2024-06-10,CUST-0340,SME,South,Bengaluru,Retail Store,Furniture,Desk,2,14234,0,8783,28468,10902,1
+ORD-00264,2024-06-11,CUST-0190,Corporate,South,Hyderabad,Retail Store,Electronics,Monitor,4,15268,0.1,10585,54964.8,12624.8,1
+ORD-00265,2024-06-13,CUST-0316,Corporate,North,Jaipur,Retail Store,Office Supplies,Desk Organizer,4,1271,0.15,643,4321.4,1749.4,0
+ORD-00266,2024-06-14,CUST-0141,Consumer,South,Bengaluru,Partner,Office Supplies,Notebook Pack,1,628,0,355,628,273,1
+ORD-00267,2024-06-14,CUST-0047,Corporate,North,Delhi,Partner,Furniture,Desk,2,14513,0,8548,29026,11930,1
+ORD-00268,2024-06-14,CUST-0252,Consumer,West,Mumbai,Online,Electronics,Laptop,1,50806,0.2,40985,40644.8,-340.2,1
+ORD-00269,2024-06-15,CUST-0068,Corporate,North,Delhi,Partner,Electronics,Smartphone,2,25637,0.05,17954,48710.3,12802.3,1
+ORD-00270,2024-06-15,CUST-0241,SME,North,Delhi,Retail Store,Electronics,Monitor,1,15220,0,10096,15220,5124,1
+ORD-00271,2024-06-17,CUST-0004,Corporate,South,Bengaluru,Online,Appliances,Air Purifier,6,15546,0.1,11845,83948.4,12878.4,1
+ORD-00272,2024-06-17,CUST-0068,Consumer,South,Chennai,Online,Office Supplies,Notebook Pack,4,648,0,347,2592,1204,0
+ORD-00273,2024-06-18,CUST-0137,Corporate,East,Guwahati,Partner,Office Supplies,Printer Paper (Box),3,1869,0,1133,5607,2208,0
+ORD-00274,2024-06-19,CUST-0025,Corporate,East,Patna,Online,Electronics,Monitor,5,14717,0.15,10055,62547.25,12272.25,1
+ORD-00275,2024-06-20,CUST-0054,Consumer,Central,Indore,Online,Office Supplies,Desk Organizer,2,1273,0.1,648,2291.4,995.4,0
+ORD-00276,2024-06-20,CUST-0220,Consumer,West,Mumbai,Partner,Electronics,Laptop,2,55681,0.05,40817,105793.9,24159.9,0
+ORD-00277,2024-06-22,CUST-0419,Corporate,North,Jaipur,Partner,Furniture,Office Chair,2,10045,0.05,5993,19085.5,7099.5,0
+ORD-00278,2024-06-22,CUST-0390,SME,Central,Nagpur,Retail Store,Office Supplies,Notebook Pack,1,671,0.1,328,603.9,275.9,1
+ORD-00279,2024-06-22,CUST-0364,Corporate,South,Chennai,Partner,Office Supplies,Printer Paper (Box),1,1866,0,1151,1866,715,1
+ORD-00280,2024-06-23,CUST-0131,Consumer,North,Jaipur,Retail Store,Office Supplies,Notebook Pack,4,652,0,334,2608,1272,0
+ORD-00281,2024-06-23,CUST-0031,Consumer,North,Jaipur,Online,Electronics,Smartphone,4,25296,0.05,18069,96124.8,23848.8,1
+ORD-00282,2024-06-23,CUST-0229,SME,Central,Nagpur,Online,Office Supplies,Printer Paper (Box),3,1935,0.15,1146,4934.25,1496.25,1
+ORD-00283,2024-06-23,CUST-0136,Consumer,South,Bengaluru,Online,Electronics,Smartphone,5,23997,0.1,17794,107986.5,19016.5,0
+ORD-00284,2024-06-23,CUST-0009,Consumer,West,Ahmedabad,Online,Appliances,Microwave,1,11872,0.15,8290,10091.2,1801.2,1
+ORD-00285,2024-06-23,CUST-0107,Corporate,North,Lucknow,Online,Appliances,Coffee Maker,9,7585,0.05,4745,64851.75,22146.75,1
+ORD-00286,2024-06-25,CUST-0027,Corporate,North,Jaipur,Retail Store,Office Supplies,Notebook Pack,3,681,0.05,347,1940.85,899.85,1
+ORD-00287,2024-06-26,CUST-0100,SME,East,Patna,Online,Furniture,Office Chair,2,10195,0.15,6222,17331.5,4887.5,1
+ORD-00288,2024-06-26,CUST-0322,Consumer,Central,Indore,Partner,Electronics,Smartphone,1,24022,0.2,19420,19217.6,-202.4,0
+ORD-00289,2024-06-26,CUST-0364,SME,South,Bengaluru,Retail Store,Electronics,Monitor,2,15495,0.1,10252,27891.0,7387.0,0
+ORD-00290,2024-06-27,CUST-0346,Consumer,East,Kolkata,Online,Electronics,Laptop,3,51225,0.05,40990,145991.25,23021.25,1
+ORD-00291,2024-06-28,CUST-0176,Consumer,South,Hyderabad,Online,Office Supplies,Notebook Pack,5,614,0,342,3070,1360,0
+ORD-00292,2024-06-28,CUST-0283,Consumer,South,Hyderabad,Partner,Electronics,Smartphone,1,24637,0.05,18023,23405.15,5382.15,1
+ORD-00293,2024-06-28,CUST-0137,SME,Central,Indore,Retail Store,Furniture,Office Chair,3,9886,0.1,6065,26692.2,8497.2,0
+ORD-00294,2024-06-30,CUST-0324,Consumer,Central,Nagpur,Online,Electronics,Monitor,2,14932,0.05,10204,28370.8,7962.8,1
+ORD-00295,2024-07-01,CUST-0200,SME,West,Ahmedabad,Partner,Furniture,Bookshelf,1,7773,0.05,5041,7384.35,2343.35,1
+ORD-00296,2024-07-01,CUST-0070,SME,South,Bengaluru,Retail Store,Electronics,Smartphone,1,24885,0,17859,24885,7026,0
+ORD-00297,2024-07-02,CUST-0328,Consumer,Central,Bhopal,Partner,Office Supplies,Desk Organizer,3,1244,0.1,636,3358.8,1450.8,1
+ORD-00298,2024-07-02,CUST-0023,Consumer,South,Bengaluru,Partner,Furniture,Desk,1,12957,0.05,8637,12309.15,3672.15,0
+ORD-00299,2024-07-03,CUST-0075,Consumer,East,Guwahati,Online,Appliances,Microwave,1,11806,0,8550,11806,3256,0
+ORD-00300,2024-07-03,CUST-0221,Corporate,West,Mumbai,Online,Electronics,Laptop,6,49800,0.1,39485,268920.0,32010.0,1
+ORD-00301,2024-07-03,CUST-0265,Consumer,South,Bengaluru,Retail Store,Electronics,Monitor,1,13994,0.2,10157,11195.2,1038.2,1
+ORD-00302,2024-07-04,CUST-0211,Consumer,Central,Nagpur,Partner,Furniture,Desk,1,12887,0,8672,12887,4215,0
+ORD-00303,2024-07-05,CUST-0044,SME,South,Bengaluru,Online,Electronics,Headphones,2,4236,0,2717,8472,3038,1
+ORD-00304,2024-07-06,CUST-0064,SME,West,Pune,Online,Electronics,Monitor,1,13792,0.05,9870,13102.4,3232.4,1
+ORD-00305,2024-07-07,CUST-0166,SME,South,Chennai,Retail Store,Furniture,Office Chair,1,10131,0.05,6381,9624.45,3243.45,1
+ORD-00306,2024-07-07,CUST-0281,Consumer,East,Patna,Online,Electronics,Monitor,3,14214,0.05,9939,40509.9,10692.9,0
+ORD-00307,2024-07-08,CUST-0294,Consumer,Central,Indore,Online,Furniture,Office Chair,1,9368,0,6277,9368,3091,1
+ORD-00308,2024-07-08,CUST-0380,Consumer,South,Chennai,Online,Furniture,Desk,1,14319,0.05,8809,13603.05,4794.05,1
+ORD-00309,2024-07-09,CUST-0329,Consumer,Central,Nagpur,Partner,Appliances,Coffee Maker,2,7758,0,4533,15516,6450,1
+ORD-00310,2024-07-10,CUST-0027,SME,North,Lucknow,Online,Appliances,Coffee Maker,2,7149,0.1,4523,12868.2,3822.2,0
+ORD-00311,2024-07-11,CUST-0260,Corporate,South,Chennai,Retail Store,Appliances,Coffee Maker,3,6928,0.05,4544,19744.8,6112.8,1
+ORD-00312,2024-07-11,CUST-0336,SME,East,Guwahati,Online,Office Supplies,Desk Organizer,1,1201,0,667,1201,534,0
+ORD-00313,2024-07-14,CUST-0023,Corporate,North,Delhi,Online,Furniture,Office Chair,5,9198,0.2,6354,36792.0,5022.0,0
+ORD-00314,2024-07-14,CUST-0140,Corporate,West,Mumbai,Online,Office Supplies,Notebook Pack,2,648,0.05,351,1231.2,529.2,0
+ORD-00315,2024-07-15,CUST-0051,Consumer,North,Delhi,Online,Furniture,Desk,3,14217,0,9229,42651,14964,1
+ORD-00316,2024-07-15,CUST-0215,SME,South,Hyderabad,Partner,Office Supplies,Desk Organizer,1,1281,0.1,627,1152.9,525.9,1
+ORD-00317,2024-07-15,CUST-0400,Consumer,West,Ahmedabad,Retail Store,Office Supplies,Printer Paper (Box),4,1856,0.2,1185,5939.2,1199.2,1
+ORD-00318,2024-07-15,CUST-0222,SME,East,Patna,Retail Store,Appliances,Air Purifier,1,16218,0,11804,16218,4414,0
+ORD-00319,2024-07-16,CUST-0291,Consumer,North,Delhi,Online,Electronics,Smartphone,2,24383,0.05,18576,46327.7,9175.7,0
+ORD-00320,2024-07-16,CUST-0284,SME,East,Kolkata,Partner,Appliances,Coffee Maker,2,7219,0.05,4464,13716.1,4788.1,0
+ORD-00321,2024-07-17,CUST-0386,Corporate,South,Chennai,Online,Electronics,Headphones,1,4669,0.05,2525,4435.55,1910.55,1
+ORD-00322,2024-07-17,CUST-0067,Consumer,South,Bengaluru,Online,Electronics,Laptop,2,51999,0.05,41413,98798.1,15972.1,1
+ORD-00323,2024-07-17,CUST-0242,Corporate,West,Pune,Online,Appliances,Coffee Maker,5,7034,0,4687,35170,11735,1
+ORD-00324,2024-07-18,CUST-0357,Corporate,West,Ahmedabad,Online,Furniture,Desk,1,13103,0.1,9188,11792.7,2604.7,0
+ORD-00325,2024-07-18,CUST-0248,Consumer,East,Guwahati,Partner,Office Supplies,Notebook Pack,1,668,0,336,668,332,0
+ORD-00326,2024-07-21,CUST-0228,Consumer,West,Mumbai,Retail Store,Electronics,Laptop,3,49349,0,42690,148047,19977,0
+ORD-00327,2024-07-21,CUST-0215,Consumer,South,Chennai,Partner,Appliances,Air Purifier,2,15833,0.05,12256,30082.7,5570.7,0
+ORD-00328,2024-07-22,CUST-0243,SME,South,Hyderabad,Online,Appliances,Microwave,2,11899,0,8601,23798,6596,1
+ORD-00329,2024-07-22,CUST-0118,Consumer,South,Bengaluru,Retail Store,Office Supplies,Printer Paper (Box),1,1840,0.2,1169,1472.0,303.0,0
+ORD-00330,2024-07-23,CUST-0115,SME,North,Delhi,Retail Store,Furniture,Bookshelf,1,7871,0.05,5235,7477.45,2242.45,0
+ORD-00331,2024-07-23,CUST-0080,Consumer,South,Chennai,Partner,Electronics,Headphones,2,4405,0.05,2504,8369.5,3361.5,1
+ORD-00332,2024-07-24,CUST-0161,SME,South,Hyderabad,Online,Appliances,Coffee Maker,1,7103,0,4824,7103,2279,1
+ORD-00333,2024-07-25,CUST-0378,Consumer,South,Hyderabad,Online,Appliances,Coffee Maker,2,7755,0.1,4767,13959.0,4425.0,1
+ORD-00334,2024-07-26,CUST-0034,Corporate,North,Lucknow,Retail Store,Office Supplies,Printer Paper (Box),1,1772,0,1161,1772,611,0
+ORD-00335,2024-07-27,CUST-0309,Consumer,South,Bengaluru,Partner,Electronics,Monitor,2,14174,0,10410,28348,7528,0
+ORD-00336,2024-07-27,CUST-0123,Corporate,Central,Indore,Online,Electronics,Headphones,3,4505,0,2719,13515,5358,1
+ORD-00337,2024-07-27,CUST-0209,Consumer,South,Hyderabad,Online,Electronics,Monitor,1,14862,0,10122,14862,4740,1
+ORD-00338,2024-07-27,CUST-0124,SME,South,Hyderabad,Online,Furniture,Bookshelf,1,8341,0.1,4898,7506.9,2608.9,0
+ORD-00339,2024-07-28,CUST-0004,SME,East,Patna,Online,Furniture,Desk,2,13877,0,9120,27754,9514,0
+ORD-00340,2024-07-29,CUST-0276,Corporate,West,Pune,Retail Store,Office Supplies,Desk Organizer,7,1276,0.1,628,8038.8,3642.8,0
+ORD-00341,2024-07-30,CUST-0243,Consumer,East,Guwahati,Online,Furniture,Desk,1,13748,0.05,9040,13060.6,4020.6,0
+ORD-00342,2024-07-31,CUST-0371,Corporate,West,Ahmedabad,Online,Furniture,Office Chair,8,9049,0,6237,72392,22496,1
+ORD-00343,2024-07-31,CUST-0181,Consumer,West,Ahmedabad,Online,Furniture,Desk,2,13870,0,8677,27740,10386,1
+ORD-00344,2024-08-01,CUST-0247,Consumer,South,Hyderabad,Partner,Office Supplies,Notebook Pack,2,661,0.1,330,1189.8,529.8,1
+ORD-00345,2024-08-01,CUST-0317,Consumer,East,Guwahati,Online,Electronics,Headphones,1,4695,0.05,2682,4460.25,1778.25,1
+ORD-00346,2024-08-02,CUST-0116,Corporate,South,Chennai,Online,Appliances,Air Purifier,1,17031,0.05,11704,16179.45,4475.45,1
+ORD-00347,2024-08-04,CUST-0162,Consumer,East,Kolkata,Partner,Electronics,Headphones,1,4463,0.05,2704,4239.85,1535.85,0
+ORD-00348,2024-08-07,CUST-0179,Consumer,North,Lucknow,Retail Store,Electronics,Smartphone,2,24680,0.05,18150,46892.0,10592.0,1
+ORD-00349,2024-08-07,CUST-0072,Consumer,North,Delhi,Online,Furniture,Desk,5,13830,0,9291,69150,22695,1
+ORD-00350,2024-08-08,CUST-0064,Consumer,Central,Bhopal,Online,Electronics,Laptop,1,49196,0,41055,49196,8141,0
+ORD-00351,2024-08-08,CUST-0192,Consumer,South,Bengaluru,Online,Appliances,Coffee Maker,1,7198,0,4691,7198,2507,1
+ORD-00352,2024-08-08,CUST-0128,Consumer,Central,Bhopal,Online,Electronics,Smartphone,1,23439,0,18788,23439,4651,1
+ORD-00353,2024-08-08,CUST-0173,Consumer,North,Lucknow,Online,Office Supplies,Printer Paper (Box),3,1836,0.05,1162,5232.6,1746.6,1
+ORD-00354,2024-08-08,CUST-0333,Consumer,Central,Indore,Retail Store,Office Supplies,Printer Paper (Box),2,1830,0.05,1130,3477.0,1217.0,1
+ORD-00355,2024-08-11,CUST-0115,Corporate,East,Kolkata,Retail Store,Electronics,Monitor,2,14175,0,9901,28350,8548,0
+ORD-00356,2024-08-12,CUST-0064,Corporate,South,Chennai,Online,Furniture,Bookshelf,3,7669,0.05,5350,21856.65,5806.65,0
+ORD-00357,2024-08-13,CUST-0066,Consumer,South,Hyderabad,Online,Electronics,Monitor,2,13965,0.05,10221,26533.5,6091.5,1
+ORD-00358,2024-08-13,CUST-0265,Consumer,West,Ahmedabad,Retail Store,Electronics,Smartphone,2,24692,0,17907,49384,13570,0
+ORD-00359,2024-08-14,CUST-0068,Corporate,North,Lucknow,Partner,Office Supplies,Notebook Pack,2,637,0,338,1274,598,0
+ORD-00360,2024-08-15,CUST-0272,Corporate,West,Mumbai,Retail Store,Electronics,Headphones,2,4458,0.1,2549,8024.4,2926.4,1
+ORD-00361,2024-08-16,CUST-0275,Consumer,North,Lucknow,Online,Electronics,Headphones,3,4550,0.05,2655,12967.5,5002.5,1
+ORD-00362,2024-08-16,CUST-0255,Consumer,East,Guwahati,Online,Electronics,Smartphone,2,24234,0,18286,48468,11896,0
+ORD-00363,2024-08-17,CUST-0243,Consumer,East,Guwahati,Online,Office Supplies,Desk Organizer,1,1232,0.1,637,1108.8,471.8,0
+ORD-00364,2024-08-18,CUST-0141,Corporate,Central,Bhopal,Retail Store,Appliances,Coffee Maker,6,7709,0.05,4745,43941.3,15471.3,0
+ORD-00365,2024-08-18,CUST-0348,SME,North,Delhi,Retail Store,Electronics,Smartphone,1,23814,0.05,17948,22623.3,4675.3,0
+ORD-00366,2024-08-18,CUST-0007,Corporate,South,Hyderabad,Retail Store,Electronics,Headphones,2,4519,0.05,2709,8586.1,3168.1,1
+ORD-00367,2024-08-18,CUST-0116,Consumer,South,Chennai,Retail Store,Electronics,Smartphone,2,25863,0.1,18168,46553.4,10217.4,0
+ORD-00368,2024-08-19,CUST-0060,Consumer,East,Guwahati,Retail Store,Electronics,Monitor,1,13776,0,10062,13776,3714,0
+ORD-00369,2024-08-21,CUST-0328,Corporate,North,Lucknow,Retail Store,Appliances,Air Purifier,3,17339,0.1,11726,46815.3,11637.3,0
+ORD-00370,2024-08-21,CUST-0313,Consumer,North,Lucknow,Online,Office Supplies,Printer Paper (Box),1,1916,0.05,1119,1820.2,701.2,0
+ORD-00371,2024-08-21,CUST-0363,Consumer,South,Chennai,Retail Store,Electronics,Laptop,2,51666,0,40336,103332,22660,1
+ORD-00372,2024-08-22,CUST-0392,Consumer,North,Jaipur,Online,Electronics,Headphones,4,4647,0.1,2639,16729.2,6173.2,0
+ORD-00373,2024-08-23,CUST-0127,Consumer,North,Delhi,Partner,Appliances,Coffee Maker,1,6782,0.05,4593,6442.9,1849.9,1
+ORD-00374,2024-08-23,CUST-0364,Consumer,North,Jaipur,Retail Store,Furniture,Office Chair,5,8984,0.15,6150,38182.0,7432.0,0
+ORD-00375,2024-08-24,CUST-0235,Consumer,Central,Nagpur,Online,Furniture,Bookshelf,3,7535,0.05,5125,21474.75,6099.75,1
+ORD-00376,2024-08-25,CUST-0021,Consumer,North,Jaipur,Retail Store,Electronics,Laptop,3,55562,0.05,42612,158351.7,30515.7,0
+ORD-00377,2024-08-25,CUST-0333,Corporate,North,Jaipur,Online,Electronics,Smartphone,2,22781,0.05,19117,43283.9,5049.9,0
+ORD-00378,2024-08-25,CUST-0166,Consumer,North,Delhi,Retail Store,Furniture,Desk,2,13087,0.15,9082,22247.9,4083.9,0
+ORD-00379,2024-08-26,CUST-0344,Consumer,East,Kolkata,Online,Furniture,Bookshelf,2,8365,0.1,5266,15057.0,4525.0,0
+ORD-00380,2024-08-28,CUST-0414,Consumer,North,Delhi,Online,Electronics,Laptop,2,55136,0,41217,110272,27838,1
+ORD-00381,2024-08-29,CUST-0388,SME,South,Chennai,Retail Store,Electronics,Laptop,3,53395,0.1,39803,144166.5,24757.5,0
+ORD-00382,2024-08-29,CUST-0326,Corporate,South,Bengaluru,Online,Furniture,Desk,2,13262,0.05,9005,25197.8,7187.8,0
+ORD-00383,2024-08-30,CUST-0384,Corporate,North,Delhi,Partner,Appliances,Microwave,1,11505,0,8284,11505,3221,0
+ORD-00384,2024-08-30,CUST-0271,Consumer,West,Pune,Partner,Electronics,Monitor,3,13931,0.05,10087,39703.35,9442.35,0
+ORD-00385,2024-08-31,CUST-0098,SME,South,Bengaluru,Online,Furniture,Bookshelf,2,8188,0.05,5266,15557.2,5025.2,1
+ORD-00386,2024-08-31,CUST-0283,Corporate,East,Kolkata,Online,Office Supplies,Desk Organizer,8,1260,0.05,664,9576.0,4264.0,0
+ORD-00387,2024-09-01,CUST-0356,Consumer,South,Hyderabad,Retail Store,Electronics,Smartphone,1,23184,0.05,18818,22024.8,3206.8,1
+ORD-00388,2024-09-01,CUST-0409,Consumer,North,Jaipur,Partner,Electronics,Laptop,1,50485,0.1,42615,45436.5,2821.5,0
+ORD-00389,2024-09-02,CUST-0149,Corporate,East,Kolkata,Partner,Office Supplies,Desk Organizer,3,1271,0.05,634,3622.35,1720.35,0
+ORD-00390,2024-09-03,CUST-0069,Corporate,North,Lucknow,Online,Electronics,Laptop,7,48939,0,39756,342573,64281,1
+ORD-00391,2024-09-03,CUST-0215,Consumer,Central,Bhopal,Online,Office Supplies,Desk Organizer,1,1211,0,641,1211,570,0
+ORD-00392,2024-09-03,CUST-0009,Consumer,East,Guwahati,Online,Electronics,Headphones,4,4251,0,2562,17004,6756,0
+ORD-00393,2024-09-05,CUST-0174,Consumer,North,Jaipur,Retail Store,Electronics,Monitor,3,14644,0,10421,43932,12669,0
+ORD-00394,2024-09-05,CUST-0033,SME,West,Mumbai,Retail Store,Electronics,Smartphone,3,24613,0,19150,73839,16389,0
+ORD-00395,2024-09-06,CUST-0029,SME,Central,Nagpur,Retail Store,Electronics,Laptop,3,51641,0,41399,154923,30726,1
+ORD-00396,2024-09-06,CUST-0222,SME,East,Patna,Retail Store,Furniture,Desk,1,13038,0.05,9057,12386.1,3329.1,0
+ORD-00397,2024-09-07,CUST-0071,Consumer,North,Jaipur,Retail Store,Furniture,Desk,2,13021,0.1,8554,23437.8,6329.8,1
+ORD-00398,2024-09-07,CUST-0045,Consumer,North,Lucknow,Retail Store,Electronics,Headphones,1,4261,0.15,2585,3621.85,1036.85,0
+ORD-00399,2024-09-07,CUST-0065,Corporate,Central,Nagpur,Online,Office Supplies,Desk Organizer,5,1233,0,640,6165,2965,1
+ORD-00400,2024-09-07,CUST-0242,Consumer,North,Jaipur,Online,Furniture,Desk,1,13434,0.05,8714,12762.3,4048.3,0
+ORD-00401,2024-09-07,CUST-0268,Consumer,West,Pune,Online,Electronics,Monitor,1,13702,0,9920,13702,3782,0
+ORD-00402,2024-09-08,CUST-0078,Consumer,West,Ahmedabad,Retail Store,Furniture,Desk,1,13371,0.1,9076,12033.9,2957.9,1
+ORD-00403,2024-09-08,CUST-0007,Corporate,South,Hyderabad,Online,Office Supplies,Notebook Pack,2,645,0.05,327,1225.5,571.5,0
+ORD-00404,2024-09-10,CUST-0048,Corporate,West,Pune,Online,Office Supplies,Notebook Pack,6,668,0.05,353,3807.6,1689.6,1
+ORD-00405,2024-09-10,CUST-0225,SME,North,Delhi,Partner,Electronics,Headphones,2,4275,0,2636,8550,3278,0
+ORD-00406,2024-09-11,CUST-0408,Consumer,South,Bengaluru,Online,Office Supplies,Printer Paper (Box),1,1923,0,1140,1923,783,0
+ORD-00407,2024-09-11,CUST-0133,Corporate,East,Kolkata,Retail Store,Electronics,Laptop,4,52013,0.2,39398,166441.6,8849.6,1
+ORD-00408,2024-09-11,CUST-0149,Consumer,North,Lucknow,Online,Appliances,Coffee Maker,2,7598,0,4539,15196,6118,0
+ORD-00409,2024-09-12,CUST-0314,Consumer,Central,Bhopal,Retail Store,Electronics,Smartphone,2,23434,0,18503,46868,9862,0
+ORD-00410,2024-09-12,CUST-0377,SME,East,Kolkata,Retail Store,Appliances,Microwave,2,11619,0.1,8626,20914.2,3662.2,0
+ORD-00411,2024-09-12,CUST-0172,Consumer,North,Lucknow,Retail Store,Electronics,Laptop,1,53193,0.1,41671,47873.7,6202.7,0
+ORD-00412,2024-09-13,CUST-0012,Consumer,South,Hyderabad,Partner,Electronics,Monitor,1,14230,0.05,10433,13518.5,3085.5,0
+ORD-00413,2024-09-14,CUST-0163,Corporate,Central,Nagpur,Retail Store,Office Supplies,Desk Organizer,6,1234,0,675,7404,3354,0
+ORD-00414,2024-09-14,CUST-0083,Corporate,West,Mumbai,Partner,Office Supplies,Printer Paper (Box),4,1727,0.1,1153,6217.2,1605.2,1
+ORD-00415,2024-09-15,CUST-0414,Consumer,North,Delhi,Online,Electronics,Headphones,1,4325,0.05,2600,4108.75,1508.75,0
+ORD-00416,2024-09-15,CUST-0323,Consumer,South,Hyderabad,Online,Office Supplies,Printer Paper (Box),3,1740,0.1,1164,4698.0,1206.0,1
+ORD-00417,2024-09-16,CUST-0361,Corporate,South,Chennai,Online,Office Supplies,Desk Organizer,2,1135,0.15,648,1929.5,633.5,1
+ORD-00418,2024-09-16,CUST-0332,SME,South,Hyderabad,Partner,Electronics,Laptop,5,52449,0.05,41107,249132.75,43597.75,1
+ORD-00419,2024-09-19,CUST-0235,Consumer,North,Delhi,Online,Electronics,Monitor,1,14482,0,10520,14482,3962,0
+ORD-00420,2024-09-19,CUST-0043,Consumer,East,Kolkata,Retail Store,Electronics,Headphones,2,4640,0,2570,9280,4140,0
+ORD-00421,2024-09-20,CUST-0398,Consumer,West,Pune,Online,Office Supplies,Desk Organizer,1,1168,0.05,643,1109.6,466.6,1
+ORD-00422,2024-09-20,CUST-0040,Consumer,North,Delhi,Retail Store,Appliances,Coffee Maker,1,7278,0,4462,7278,2816,0
+ORD-00423,2024-09-21,CUST-0206,Consumer,Central,Bhopal,Retail Store,Appliances,Coffee Maker,1,6807,0.05,4771,6466.65,1695.65,1
+ORD-00424,2024-09-22,CUST-0021,Consumer,Central,Nagpur,Retail Store,Office Supplies,Printer Paper (Box),1,1882,0.1,1106,1693.8,587.8,0
+ORD-00425,2024-09-23,CUST-0365,Consumer,North,Jaipur,Retail Store,Electronics,Headphones,1,4334,0.05,2712,4117.3,1405.3,0
+ORD-00426,2024-09-23,CUST-0293,Consumer,North,Delhi,Retail Store,Office Supplies,Notebook Pack,1,690,0,355,690,335,0
+ORD-00427,2024-09-24,CUST-0395,Consumer,East,Patna,Retail Store,Office Supplies,Printer Paper (Box),1,1924,0.1,1195,1731.6,536.6,0
+ORD-00428,2024-09-24,CUST-0092,SME,West,Pune,Retail Store,Furniture,Desk,1,13733,0,8990,13733,4743,0
+ORD-00429,2024-09-24,CUST-0079,SME,West,Pune,Retail Store,Electronics,Smartphone,1,23047,0,19315,23047,3732,1
+ORD-00430,2024-09-24,CUST-0197,Corporate,East,Patna,Online,Appliances,Air Purifier,5,17290,0,12012,86450,26390,0
+ORD-00431,2024-09-24,CUST-0224,Consumer,Central,Bhopal,Partner,Office Supplies,Desk Organizer,3,1207,0.05,668,3439.95,1435.95,0
+ORD-00432,2024-09-25,CUST-0030,SME,West,Mumbai,Online,Office Supplies,Printer Paper (Box),1,1875,0.05,1180,1781.25,601.25,1
+ORD-00433,2024-09-26,CUST-0382,SME,East,Kolkata,Partner,Electronics,Monitor,2,14804,0.05,9825,28127.6,8477.6,0
+ORD-00434,2024-09-26,CUST-0152,Consumer,North,Delhi,Partner,Electronics,Laptop,1,49689,0.05,41391,47204.55,5813.55,0
+ORD-00435,2024-10-01,CUST-0410,Consumer,West,Pune,Online,Electronics,Headphones,5,4473,0,2695,22365,8890,1
+ORD-00436,2024-10-02,CUST-0191,Consumer,North,Lucknow,Online,Furniture,Office Chair,2,9344,0.05,6398,17753.6,4957.6,0
+ORD-00437,2024-10-02,CUST-0289,Consumer,North,Lucknow,Online,Electronics,Headphones,2,4428,0.1,2568,7970.4,2834.4,0
+ORD-00438,2024-10-03,CUST-0346,Corporate,West,Pune,Retail Store,Office Supplies,Desk Organizer,3,1137,0.1,679,3069.9,1032.9,0
+ORD-00439,2024-10-04,CUST-0036,SME,West,Pune,Retail Store,Furniture,Office Chair,1,10235,0.1,6484,9211.5,2727.5,0
+ORD-00440,2024-10-04,CUST-0333,Corporate,North,Lucknow,Online,Office Supplies,Printer Paper (Box),4,1696,0.15,1193,5766.4,994.4,0
+ORD-00441,2024-10-05,CUST-0420,Consumer,West,Pune,Online,Furniture,Desk,1,14079,0.05,9153,13375.05,4222.05,0
+ORD-00442,2024-10-07,CUST-0146,Consumer,North,Jaipur,Retail Store,Appliances,Microwave,1,11325,0,8801,11325,2524,0
+ORD-00443,2024-10-07,CUST-0333,Corporate,North,Delhi,Retail Store,Office Supplies,Desk Organizer,6,1199,0,663,7194,3216,0
+ORD-00444,2024-10-07,CUST-0414,Consumer,North,Lucknow,Online,Electronics,Smartphone,4,25007,0,18270,100028,26948,0
+ORD-00445,2024-10-07,CUST-0045,Corporate,East,Kolkata,Retail Store,Electronics,Monitor,6,15493,0,9959,92958,33204,0
+ORD-00446,2024-10-08,CUST-0188,Corporate,North,Jaipur,Retail Store,Electronics,Monitor,2,14173,0.05,10290,26928.7,6348.7,0
+ORD-00447,2024-10-09,CUST-0202,SME,West,Ahmedabad,Partner,Office Supplies,Notebook Pack,1,636,0.05,331,604.2,273.2,0
+ORD-00448,2024-10-09,CUST-0088,Consumer,North,Delhi,Online,Office Supplies,Desk Organizer,1,1244,0.1,652,1119.6,467.6,1
+ORD-00449,2024-10-11,CUST-0096,Consumer,South,Chennai,Retail Store,Office Supplies,Desk Organizer,3,1168,0.1,676,3153.6,1125.6,1
+ORD-00450,2024-10-11,CUST-0354,Consumer,West,Mumbai,Online,Electronics,Monitor,2,15187,0,9910,30374,10554,1
+ORD-00451,2024-10-13,CUST-0340,SME,West,Pune,Partner,Electronics,Headphones,2,4675,0.2,2559,7480.0,2362.0,0
+ORD-00452,2024-10-13,CUST-0105,Consumer,South,Bengaluru,Partner,Electronics,Laptop,1,55339,0.15,42314,47038.15,4724.15,1
+ORD-00453,2024-10-14,CUST-0418,Corporate,North,Jaipur,Online,Appliances,Microwave,2,12177,0,8462,24354,7430,0
+ORD-00454,2024-10-14,CUST-0253,Consumer,South,Bengaluru,Online,Office Supplies,Desk Organizer,3,1274,0.05,657,3630.9,1659.9,0
+ORD-00455,2024-10-14,CUST-0140,Consumer,Central,Bhopal,Online,Electronics,Headphones,2,4511,0.05,2635,8570.9,3300.9,0
+ORD-00456,2024-10-16,CUST-0238,Consumer,West,Pune,Retail Store,Electronics,Laptop,1,51092,0.05,41657,48537.4,6880.4,0
+ORD-00457,2024-10-16,CUST-0288,Corporate,South,Chennai,Online,Furniture,Office Chair,5,8961,0,6010,44805,14755,0
+ORD-00458,2024-10-17,CUST-0052,SME,North,Delhi,Online,Appliances,Microwave,1,11382,0,8458,11382,2924,1
+ORD-00459,2024-10-17,CUST-0182,Consumer,South,Bengaluru,Retail Store,Furniture,Office Chair,2,9521,0.1,6458,17137.8,4221.8,1
+ORD-00460,2024-10-17,CUST-0004,Corporate,Central,Bhopal,Online,Electronics,Smartphone,6,25102,0,18063,150612,42234,0
+ORD-00461,2024-10-18,CUST-0293,Consumer,West,Pune,Retail Store,Office Supplies,Printer Paper (Box),3,1902,0.05,1142,5420.7,1994.7,0
+ORD-00462,2024-10-18,CUST-0363,SME,West,Ahmedabad,Online,Office Supplies,Notebook Pack,1,613,0,340,613,273,0
+ORD-00463,2024-10-18,CUST-0104,Consumer,West,Mumbai,Retail Store,Appliances,Microwave,3,12018,0.15,8752,30645.9,4389.9,1
+ORD-00464,2024-10-19,CUST-0106,Consumer,North,Jaipur,Online,Electronics,Smartphone,5,24041,0.05,18375,114194.75,22319.75,1
+ORD-00465,2024-10-20,CUST-0018,Consumer,West,Ahmedabad,Retail Store,Office Supplies,Printer Paper (Box),1,1894,0.1,1133,1704.6,571.6,1
+ORD-00466,2024-10-20,CUST-0103,Consumer,South,Bengaluru,Retail Store,Furniture,Office Chair,3,9045,0,6424,27135,7863,1
+ORD-00467,2024-10-21,CUST-0385,Consumer,North,Lucknow,Online,Office Supplies,Printer Paper (Box),1,1745,0.1,1160,1570.5,410.5,1
+ORD-00468,2024-10-23,CUST-0076,Consumer,South,Bengaluru,Online,Electronics,Monitor,1,14571,0.1,10538,13113.9,2575.9,0
+ORD-00469,2024-10-23,CUST-0313,SME,Central,Nagpur,Online,Electronics,Headphones,5,4592,0,2695,22960,9485,0
+ORD-00470,2024-10-24,CUST-0070,Consumer,East,Kolkata,Retail Store,Electronics,Headphones,1,4814,0.15,2664,4091.9,1427.9,0
+ORD-00471,2024-10-25,CUST-0103,Consumer,West,Ahmedabad,Retail Store,Office Supplies,Desk Organizer,1,1189,0.1,678,1070.1,392.1,0
+ORD-00472,2024-10-25,CUST-0255,Consumer,South,Hyderabad,Retail Store,Electronics,Monitor,4,14126,0.05,9807,53678.8,14450.8,0
+ORD-00473,2024-10-26,CUST-0187,SME,West,Pune,Online,Appliances,Air Purifier,2,16873,0.05,12381,32058.7,7296.7,1
+ORD-00474,2024-10-27,CUST-0345,Corporate,East,Guwahati,Partner,Office Supplies,Desk Organizer,2,1261,0,641,2522,1240,0
+ORD-00475,2024-10-27,CUST-0187,Consumer,South,Bengaluru,Online,Furniture,Office Chair,2,10006,0,6325,20012,7362,0
+ORD-00476,2024-10-29,CUST-0288,Consumer,North,Lucknow,Partner,Furniture,Desk,3,14324,0.1,9138,38674.8,11260.8,0
+ORD-00477,2024-10-29,CUST-0202,Consumer,Central,Nagpur,Partner,Electronics,Headphones,3,4256,0,2630,12768,4878,0
+ORD-00478,2024-10-29,CUST-0339,Consumer,North,Delhi,Online,Electronics,Headphones,1,4341,0.05,2719,4123.95,1404.95,1
+ORD-00479,2024-11-01,CUST-0062,Consumer,North,Lucknow,Online,Appliances,Microwave,2,11368,0,8469,22736,5798,0
+ORD-00480,2024-11-01,CUST-0130,Consumer,West,Mumbai,Partner,Office Supplies,Desk Organizer,1,1223,0.05,675,1161.85,486.85,1
+ORD-00481,2024-11-02,CUST-0299,Corporate,East,Patna,Retail Store,Furniture,Bookshelf,1,8067,0.05,5345,7663.65,2318.65,1
+ORD-00482,2024-11-03,CUST-0369,Corporate,West,Ahmedabad,Retail Store,Furniture,Desk,4,13470,0.05,8916,51186.0,15522.0,1
+ORD-00483,2024-11-03,CUST-0166,Consumer,North,Delhi,Retail Store,Office Supplies,Desk Organizer,1,1174,0.2,661,939.2,278.2,0
+ORD-00484,2024-11-03,CUST-0208,SME,North,Lucknow,Partner,Furniture,Bookshelf,5,8016,0,4991,40080,15125,1
+ORD-00485,2024-11-04,CUST-0279,Corporate,South,Hyderabad,Online,Furniture,Desk,3,14176,0.05,8671,40401.6,14388.6,1
+ORD-00486,2024-11-04,CUST-0211,Corporate,South,Chennai,Online,Office Supplies,Notebook Pack,3,636,0,350,1908,858,0
+ORD-00487,2024-11-04,CUST-0383,Consumer,East,Patna,Partner,Office Supplies,Printer Paper (Box),4,1780,0,1113,7120,2668,0
+ORD-00488,2024-11-04,CUST-0404,Consumer,East,Kolkata,Online,Electronics,Laptop,1,55482,0,42307,55482,13175,1
+ORD-00489,2024-11-08,CUST-0059,Corporate,West,Mumbai,Retail Store,Electronics,Headphones,2,4639,0.1,2602,8350.2,3146.2,0
+ORD-00490,2024-11-12,CUST-0346,Consumer,North,Delhi,Partner,Electronics,Headphones,1,4454,0.05,2526,4231.3,1705.3,0
+ORD-00491,2024-11-13,CUST-0289,SME,Central,Nagpur,Retail Store,Office Supplies,Notebook Pack,2,691,0.05,340,1312.9,632.9,0
+ORD-00492,2024-11-13,CUST-0357,Consumer,South,Hyderabad,Retail Store,Appliances,Coffee Maker,1,7414,0.1,4580,6672.6,2092.6,0
+ORD-00493,2024-11-15,CUST-0103,SME,South,Chennai,Retail Store,Electronics,Laptop,5,49114,0.1,40914,221013.0,16443.0,0
+ORD-00494,2024-11-16,CUST-0207,Consumer,East,Patna,Retail Store,Office Supplies,Printer Paper (Box),1,1808,0.05,1199,1717.6,518.6,0
+ORD-00495,2024-11-17,CUST-0195,Corporate,East,Guwahati,Retail Store,Electronics,Headphones,3,4350,0.05,2651,12397.5,4444.5,1
+ORD-00496,2024-11-17,CUST-0041,SME,East,Guwahati,Online,Furniture,Bookshelf,1,8216,0.15,4992,6983.6,1991.6,0
+ORD-00497,2024-11-17,CUST-0153,Consumer,North,Lucknow,Retail Store,Electronics,Smartphone,1,22844,0.1,17967,20559.6,2592.6,1
+ORD-00498,2024-11-17,CUST-0034,SME,East,Patna,Retail Store,Electronics,Monitor,2,14401,0.05,10405,27361.9,6551.9,0
+ORD-00499,2024-11-18,CUST-0301,Corporate,Central,Bhopal,Partner,Electronics,Laptop,1,53446,0.15,40267,45429.1,5162.1,0
+ORD-00500,2024-11-20,CUST-0342,Consumer,South,Chennai,Online,Furniture,Bookshelf,2,7874,0,5268,15748,5212,0
+ORD-00501,2024-11-21,CUST-0349,Consumer,East,Guwahati,Retail Store,Appliances,Air Purifier,1,17183,0,11590,17183,5593,1
+ORD-00502,2024-11-22,CUST-0208,Consumer,West,Mumbai,Online,Appliances,Microwave,3,11515,0.1,8721,31090.5,4927.5,0
+ORD-00503,2024-11-22,CUST-0411,SME,West,Mumbai,Partner,Appliances,Air Purifier,1,16372,0,11491,16372,4881,1
+ORD-00504,2024-11-24,CUST-0050,Consumer,North,Lucknow,Partner,Office Supplies,Printer Paper (Box),2,1916,0,1139,3832,1554,1
+ORD-00505,2024-11-26,CUST-0025,Consumer,South,Chennai,Online,Appliances,Coffee Maker,2,6811,0.05,4714,12940.9,3512.9,0
+ORD-00506,2024-11-26,CUST-0074,Corporate,East,Kolkata,Retail Store,Electronics,Laptop,4,52627,0,42332,210508,41180,1
+ORD-00507,2024-11-27,CUST-0188,SME,North,Jaipur,Partner,Appliances,Microwave,1,11379,0.05,8761,10810.05,2049.05,0
+ORD-00508,2024-11-27,CUST-0287,Consumer,North,Lucknow,Retail Store,Appliances,Air Purifier,2,16665,0,11452,33330,10426,0
+ORD-00509,2024-11-29,CUST-0251,SME,North,Delhi,Online,Appliances,Microwave,1,11978,0.05,8884,11379.1,2495.1,0
+ORD-00510,2024-11-30,CUST-0082,Consumer,West,Ahmedabad,Online,Furniture,Bookshelf,1,7941,0,4947,7941,2994,1
+ORD-00511,2024-12-01,CUST-0259,SME,South,Bengaluru,Partner,Electronics,Smartphone,1,25890,0,18981,25890,6909,0
+ORD-00512,2024-12-02,CUST-0339,SME,West,Mumbai,Online,Office Supplies,Desk Organizer,1,1170,0,634,1170,536,0
+ORD-00513,2024-12-02,CUST-0132,Consumer,East,Patna,Retail Store,Electronics,Laptop,3,53052,0,41711,159156,34023,1
+ORD-00514,2024-12-03,CUST-0054,Consumer,West,Ahmedabad,Partner,Furniture,Bookshelf,4,7646,0,5039,30584,10428,0
+ORD-00515,2024-12-03,CUST-0204,Consumer,South,Chennai,Partner,Furniture,Bookshelf,1,7551,0.15,5040,6418.35,1378.35,1
+ORD-00516,2024-12-04,CUST-0172,Corporate,West,Pune,Partner,Appliances,Coffee Maker,6,7232,0,4774,43392,14748,0
+ORD-00517,2024-12-04,CUST-0217,SME,Central,Nagpur,Online,Appliances,Air Purifier,1,16078,0,12037,16078,4041,0
+ORD-00518,2024-12-04,CUST-0047,Consumer,West,Mumbai,Online,Electronics,Laptop,4,50230,0.15,42010,170782.0,2742.0,0
+ORD-00519,2024-12-05,CUST-0032,Consumer,South,Hyderabad,Online,Appliances,Coffee Maker,4,7500,0.1,4649,27000.0,8404.0,1
+ORD-00520,2024-12-05,CUST-0350,SME,Central,Nagpur,Partner,Electronics,Smartphone,5,24203,0,18585,121015,28090,0
+ORD-00521,2024-12-05,CUST-0083,Corporate,South,Bengaluru,Retail Store,Office Supplies,Printer Paper (Box),5,1910,0.05,1107,9072.5,3537.5,0
+ORD-00522,2024-12-05,CUST-0241,SME,West,Pune,Retail Store,Appliances,Air Purifier,1,17073,0,12248,17073,4825,0
+ORD-00523,2024-12-06,CUST-0416,Consumer,North,Delhi,Partner,Electronics,Headphones,3,4668,0.05,2643,13303.8,5374.8,0
+ORD-00524,2024-12-07,CUST-0028,Consumer,East,Guwahati,Retail Store,Appliances,Microwave,1,12206,0.1,8828,10985.4,2157.4,1
+ORD-00525,2024-12-09,CUST-0041,Consumer,West,Mumbai,Partner,Electronics,Headphones,3,4525,0.1,2639,12217.5,4300.5,0
+ORD-00526,2024-12-11,CUST-0343,SME,West,Mumbai,Online,Furniture,Office Chair,4,9615,0.1,6000,34614.0,10614.0,0
+ORD-00527,2024-12-11,CUST-0302,SME,North,Delhi,Retail Store,Furniture,Office Chair,2,9284,0.15,6340,15782.8,3102.8,1
+ORD-00528,2024-12-11,CUST-0286,Consumer,South,Chennai,Retail Store,Office Supplies,Printer Paper (Box),5,1885,0.1,1183,8482.5,2567.5,1
+ORD-00529,2024-12-11,CUST-0136,Corporate,East,Kolkata,Online,Electronics,Headphones,3,4588,0,2571,13764,6051,0
+ORD-00530,2024-12-11,CUST-0391,SME,South,Hyderabad,Online,Appliances,Coffee Maker,3,6865,0.05,4770,19565.25,5255.25,1
+ORD-00531,2024-12-12,CUST-0037,Consumer,North,Jaipur,Online,Furniture,Bookshelf,2,8320,0,5290,16640,6060,1
+ORD-00532,2024-12-12,CUST-0338,Consumer,South,Hyderabad,Online,Electronics,Monitor,1,15499,0.15,10536,13174.15,2638.15,1
+ORD-00533,2024-12-13,CUST-0271,Corporate,South,Bengaluru,Online,Electronics,Headphones,5,4290,0.1,2496,19305.0,6825.0,0
+ORD-00534,2024-12-14,CUST-0040,Consumer,North,Jaipur,Retail Store,Office Supplies,Notebook Pack,3,632,0.05,346,1801.2,763.2,0
+ORD-00535,2024-12-14,CUST-0043,SME,East,Patna,Online,Furniture,Desk,3,13245,0.15,9000,33774.75,6774.75,0
+ORD-00536,2024-12-15,CUST-0089,Corporate,North,Lucknow,Online,Appliances,Coffee Maker,2,6772,0.05,4419,12866.8,4028.8,1
+ORD-00537,2024-12-15,CUST-0033,Consumer,West,Mumbai,Online,Electronics,Smartphone,2,23074,0.05,18245,43840.6,7350.6,0
+ORD-00538,2024-12-16,CUST-0094,SME,South,Chennai,Partner,Furniture,Bookshelf,2,8284,0,5135,16568,6298,0
+ORD-00539,2024-12-17,CUST-0157,Corporate,East,Kolkata,Retail Store,Office Supplies,Notebook Pack,7,662,0.05,353,4402.3,1931.3,0
+ORD-00540,2024-12-17,CUST-0275,Consumer,Central,Indore,Retail Store,Furniture,Bookshelf,2,7464,0,5174,14928,4580,0
+ORD-00541,2024-12-17,CUST-0256,SME,South,Chennai,Retail Store,Electronics,Monitor,2,15008,0.05,10688,28515.2,7139.2,1
+ORD-00542,2024-12-18,CUST-0206,Consumer,West,Mumbai,Retail Store,Electronics,Monitor,1,14885,0.05,10416,14140.75,3724.75,0
+ORD-00543,2024-12-18,CUST-0028,Consumer,Central,Indore,Partner,Office Supplies,Desk Organizer,1,1190,0,656,1190,534,0
+ORD-00544,2024-12-19,CUST-0157,Consumer,Central,Indore,Retail Store,Furniture,Office Chair,2,10140,0.05,5988,19266.0,7290.0,0
+ORD-00545,2024-12-20,CUST-0003,Consumer,West,Ahmedabad,Online,Electronics,Smartphone,2,24045,0,18635,48090,10820,1
+ORD-00546,2024-12-20,CUST-0224,Consumer,South,Bengaluru,Retail Store,Electronics,Laptop,1,50223,0,42525,50223,7698,0
+ORD-00547,2024-12-21,CUST-0261,SME,West,Mumbai,Partner,Furniture,Desk,2,13895,0.15,9179,23621.5,5263.5,0
+ORD-00548,2024-12-21,CUST-0211,Consumer,South,Hyderabad,Online,Office Supplies,Printer Paper (Box),3,1930,0,1170,5790,2280,0
+ORD-00549,2024-12-21,CUST-0353,Consumer,East,Kolkata,Retail Store,Office Supplies,Notebook Pack,2,654,0.1,335,1177.2,507.2,0
+ORD-00550,2024-12-21,CUST-0111,SME,West,Pune,Partner,Office Supplies,Notebook Pack,2,613,0.1,334,1103.4,435.4,1
+ORD-00551,2024-12-21,CUST-0073,SME,South,Hyderabad,Partner,Furniture,Office Chair,1,10107,0.1,6237,9096.3,2859.3,1
+ORD-00552,2024-12-22,CUST-0324,Consumer,West,Pune,Retail Store,Electronics,Laptop,3,51432,0.05,41982,146581.2,20635.2,0
+ORD-00553,2024-12-22,CUST-0238,Corporate,South,Hyderabad,Online,Furniture,Office Chair,3,10242,0.15,6235,26117.1,7412.1,0
+ORD-00554,2024-12-22,CUST-0166,Consumer,West,Ahmedabad,Retail Store,Furniture,Bookshelf,4,7930,0.1,4940,28548.0,8788.0,0
+ORD-00555,2024-12-23,CUST-0366,Consumer,Central,Nagpur,Retail Store,Furniture,Desk,5,12743,0.05,9289,60529.25,14084.25,0
+ORD-00556,2024-12-24,CUST-0250,Consumer,Central,Indore,Online,Electronics,Headphones,1,4796,0.05,2592,4556.2,1964.2,1
+ORD-00557,2024-12-25,CUST-0208,Consumer,South,Chennai,Retail Store,Office Supplies,Notebook Pack,2,616,0.1,346,1108.8,416.8,0
+ORD-00558,2024-12-25,CUST-0372,Corporate,West,Ahmedabad,Online,Electronics,Headphones,4,4670,0,2690,18680,7920,0
+ORD-00559,2024-12-25,CUST-0359,SME,South,Hyderabad,Retail Store,Furniture,Desk,1,13789,0,9271,13789,4518,1
+ORD-00560,2024-12-25,CUST-0410,Corporate,West,Mumbai,Online,Office Supplies,Printer Paper (Box),2,1917,0.1,1204,3450.6,1042.6,0
+ORD-00561,2024-12-27,CUST-0158,Corporate,Central,Nagpur,Retail Store,Electronics,Headphones,5,4492,0.1,2499,20214.0,7719.0,1
+ORD-00562,2024-12-29,CUST-0391,Consumer,Central,Bhopal,Online,Furniture,Bookshelf,5,7452,0,4958,37260,12470,0
+ORD-00563,2024-12-29,CUST-0021,Corporate,Central,Indore,Online,Office Supplies,Desk Organizer,2,1217,0,679,2434,1076,0
+ORD-00564,2024-12-30,CUST-0126,Consumer,Central,Indore,Online,Electronics,Laptop,1,49961,0.05,42026,47462.95,5436.95,0
+ORD-00565,2024-12-31,CUST-0174,Consumer,North,Jaipur,Online,Electronics,Smartphone,2,25599,0,18503,51198,14192,0
+ORD-00566,2025-01-02,CUST-0161,SME,South,Chennai,Retail Store,Electronics,Monitor,2,14280,0.1,9978,25704.0,5748.0,0
+ORD-00567,2025-01-02,CUST-0033,Consumer,South,Hyderabad,Retail Store,Appliances,Coffee Maker,1,7365,0.1,4618,6628.5,2010.5,0
+ORD-00568,2025-01-02,CUST-0233,Corporate,South,Chennai,Online,Office Supplies,Printer Paper (Box),5,1880,0.15,1106,7990.0,2460.0,0
+ORD-00569,2025-01-04,CUST-0209,Corporate,North,Delhi,Online,Electronics,Headphones,1,4512,0,2625,4512,1887,0
+ORD-00570,2025-01-04,CUST-0318,Consumer,South,Chennai,Retail Store,Electronics,Monitor,1,15556,0,10096,15556,5460,0
+ORD-00571,2025-01-04,CUST-0333,Consumer,South,Hyderabad,Online,Furniture,Desk,1,13834,0.1,9006,12450.6,3444.6,0
+ORD-00572,2025-01-04,CUST-0072,SME,East,Kolkata,Partner,Electronics,Laptop,3,55217,0,40842,165651,43125,0
+ORD-00573,2025-01-07,CUST-0369,SME,South,Chennai,Retail Store,Electronics,Laptop,2,51222,0.05,40895,97321.8,15531.8,0
+ORD-00574,2025-01-07,CUST-0081,SME,South,Bengaluru,Retail Store,Furniture,Desk,1,12789,0,8974,12789,3815,1
+ORD-00575,2025-01-07,CUST-0140,SME,Central,Nagpur,Online,Electronics,Monitor,2,15078,0,10326,30156,9504,0
+ORD-00576,2025-01-07,CUST-0341,Corporate,West,Ahmedabad,Partner,Appliances,Coffee Maker,1,7272,0.05,4465,6908.4,2443.4,1
+ORD-00577,2025-01-08,CUST-0418,Corporate,West,Pune,Retail Store,Appliances,Air Purifier,5,17478,0,11663,87390,29075,0
+ORD-00578,2025-01-09,CUST-0144,Corporate,West,Ahmedabad,Online,Electronics,Monitor,3,14653,0,10493,43959,12480,1
+ORD-00579,2025-01-09,CUST-0405,Corporate,East,Patna,Partner,Electronics,Monitor,1,14067,0,10638,14067,3429,0
+ORD-00580,2025-01-10,CUST-0370,Consumer,South,Bengaluru,Online,Office Supplies,Desk Organizer,1,1258,0.15,637,1069.3,432.3,1
+ORD-00581,2025-01-11,CUST-0024,Consumer,North,Lucknow,Retail Store,Office Supplies,Desk Organizer,2,1272,0,624,2544,1296,1
+ORD-00582,2025-01-11,CUST-0040,SME,West,Mumbai,Online,Appliances,Air Purifier,1,15923,0.05,12345,15126.85,2781.85,0
+ORD-00583,2025-01-12,CUST-0292,Corporate,North,Delhi,Online,Appliances,Coffee Maker,5,7565,0.1,4797,34042.5,10057.5,0
+ORD-00584,2025-01-13,CUST-0218,Consumer,South,Chennai,Partner,Electronics,Laptop,3,49473,0,40995,148419,25434,0
+ORD-00585,2025-01-13,CUST-0325,SME,North,Lucknow,Retail Store,Electronics,Headphones,1,4835,0.15,2542,4109.75,1567.75,0
+ORD-00586,2025-01-14,CUST-0390,SME,West,Ahmedabad,Online,Office Supplies,Notebook Pack,3,664,0.05,349,1892.4,845.4,0
+ORD-00587,2025-01-14,CUST-0008,Consumer,South,Bengaluru,Retail Store,Electronics,Laptop,5,54157,0.1,39521,243706.5,46101.5,1
+ORD-00588,2025-01-15,CUST-0419,Corporate,East,Patna,Online,Electronics,Laptop,2,49547,0.1,42719,89184.6,3746.6,0
+ORD-00589,2025-01-16,CUST-0310,Consumer,East,Kolkata,Retail Store,Office Supplies,Desk Organizer,1,1200,0.2,625,960.0,335.0,0
+ORD-00590,2025-01-16,CUST-0041,Consumer,West,Mumbai,Partner,Office Supplies,Desk Organizer,1,1255,0.05,674,1192.25,518.25,0
+ORD-00591,2025-01-17,CUST-0217,Consumer,North,Jaipur,Online,Appliances,Coffee Maker,2,7149,0.05,4524,13583.1,4535.1,0
+ORD-00592,2025-01-18,CUST-0020,Consumer,South,Bengaluru,Partner,Appliances,Coffee Maker,2,7361,0.1,4585,13249.8,4079.8,1
+ORD-00593,2025-01-18,CUST-0109,Consumer,South,Chennai,Online,Appliances,Microwave,1,12068,0,8338,12068,3730,0
+ORD-00594,2025-01-18,CUST-0104,Corporate,North,Lucknow,Retail Store,Office Supplies,Desk Organizer,4,1288,0.05,648,4894.4,2302.4,0
+ORD-00595,2025-01-19,CUST-0017,Consumer,West,Mumbai,Partner,Office Supplies,Notebook Pack,1,662,0,344,662,318,0
+ORD-00596,2025-01-19,CUST-0185,Corporate,East,Guwahati,Online,Appliances,Microwave,2,11286,0.05,8847,21443.4,3749.4,0
+ORD-00597,2025-01-20,CUST-0286,Corporate,South,Chennai,Retail Store,Electronics,Headphones,5,4351,0.05,2553,20667.25,7902.25,0
+ORD-00598,2025-01-20,CUST-0346,Consumer,West,Ahmedabad,Online,Office Supplies,Printer Paper (Box),4,1774,0.05,1133,6741.2,2209.2,0
+ORD-00599,2025-01-21,CUST-0365,Corporate,West,Mumbai,Online,Office Supplies,Notebook Pack,3,697,0.2,351,1672.8,619.8,0
+ORD-00600,2025-01-22,CUST-0315,SME,South,Hyderabad,Retail Store,Electronics,Smartphone,2,24594,0.1,18055,44269.2,8159.2,1
+ORD-00601,2025-01-23,CUST-0297,Corporate,North,Jaipur,Online,Furniture,Desk,6,13250,0,9319,79500,23586,0
+ORD-00602,2025-01-24,CUST-0022,Corporate,West,Mumbai,Retail Store,Furniture,Bookshelf,2,7825,0.05,5275,14867.5,4317.5,0
+ORD-00603,2025-01-25,CUST-0050,Consumer,South,Bengaluru,Online,Furniture,Desk,3,12975,0.05,9101,36978.75,9675.75,0
+ORD-00604,2025-01-25,CUST-0344,Consumer,South,Bengaluru,Retail Store,Electronics,Smartphone,1,25382,0.15,18016,21574.7,3558.7,0
+ORD-00605,2025-01-25,CUST-0097,Consumer,East,Guwahati,Partner,Office Supplies,Notebook Pack,1,619,0,349,619,270,1
+ORD-00606,2025-01-25,CUST-0278,Consumer,South,Chennai,Online,Appliances,Air Purifier,3,15707,0.2,11593,37696.8,2917.8,1
+ORD-00607,2025-01-25,CUST-0333,Consumer,North,Lucknow,Retail Store,Electronics,Monitor,1,14774,0.05,9859,14035.3,4176.3,0
+ORD-00608,2025-01-26,CUST-0332,Consumer,West,Pune,Partner,Electronics,Smartphone,1,24623,0,18787,24623,5836,0
+ORD-00609,2025-01-26,CUST-0348,Consumer,South,Bengaluru,Retail Store,Electronics,Laptop,1,50002,0.1,42873,45001.8,2128.8,0
+ORD-00610,2025-01-26,CUST-0108,Consumer,East,Guwahati,Partner,Office Supplies,Desk Organizer,2,1264,0.1,639,2275.2,997.2,1
+ORD-00611,2025-01-27,CUST-0334,Consumer,North,Delhi,Online,Office Supplies,Printer Paper (Box),4,1941,0.05,1186,7375.8,2631.8,0
+ORD-00612,2025-01-28,CUST-0394,SME,West,Ahmedabad,Retail Store,Electronics,Laptop,1,54985,0.05,40616,52235.75,11619.75,1
+ORD-00613,2025-01-29,CUST-0357,Corporate,Central,Indore,Partner,Electronics,Monitor,5,14621,0.05,10424,69449.75,17329.75,0
+ORD-00614,2025-01-29,CUST-0145,Corporate,North,Lucknow,Partner,Office Supplies,Printer Paper (Box),2,1941,0.05,1127,3687.9,1433.9,0
+ORD-00615,2025-01-29,CUST-0248,Corporate,East,Patna,Online,Office Supplies,Printer Paper (Box),4,1773,0,1163,7092,2440,0
+ORD-00616,2025-01-30,CUST-0292,SME,North,Lucknow,Online,Furniture,Bookshelf,1,7677,0.05,5073,7293.15,2220.15,0
+ORD-00617,2025-01-30,CUST-0296,Consumer,South,Hyderabad,Partner,Furniture,Office Chair,1,9064,0.05,6219,8610.8,2391.8,0
+ORD-00618,2025-01-30,CUST-0412,SME,South,Hyderabad,Partner,Appliances,Air Purifier,2,16516,0,12258,33032,8516,0
+ORD-00619,2025-01-31,CUST-0159,Consumer,North,Jaipur,Online,Appliances,Microwave,2,12421,0.05,8366,23599.9,6867.9,0
+ORD-00620,2025-02-01,CUST-0344,Consumer,West,Pune,Partner,Office Supplies,Desk Organizer,2,1235,0.1,651,2223.0,921.0,0
+ORD-00621,2025-02-01,CUST-0204,Corporate,West,Pune,Retail Store,Office Supplies,Notebook Pack,8,627,0,329,5016,2384,0
+ORD-00622,2025-02-01,CUST-0309,Consumer,North,Jaipur,Online,Electronics,Headphones,1,4409,0,2502,4409,1907,0
+ORD-00623,2025-02-03,CUST-0015,Corporate,West,Ahmedabad,Retail Store,Office Supplies,Printer Paper (Box),3,1882,0.05,1120,5363.7,2003.7,1
+ORD-00624,2025-02-04,CUST-0197,Consumer,East,Guwahati,Retail Store,Furniture,Desk,2,12822,0.1,8724,23079.6,5631.6,0
+ORD-00625,2025-02-04,CUST-0225,Consumer,North,Jaipur,Retail Store,Electronics,Monitor,1,14158,0.15,10354,12034.3,1680.3,0
+ORD-00626,2025-02-04,CUST-0206,Consumer,West,Mumbai,Retail Store,Office Supplies,Notebook Pack,1,697,0,330,697,367,0
+ORD-00627,2025-02-05,CUST-0123,Consumer,North,Jaipur,Partner,Office Supplies,Desk Organizer,2,1189,0,624,2378,1130,0
+ORD-00628,2025-02-05,CUST-0344,Corporate,North,Jaipur,Retail Store,Office Supplies,Desk Organizer,3,1265,0,665,3795,1800,0
+ORD-00629,2025-02-06,CUST-0283,SME,North,Delhi,Online,Electronics,Monitor,3,13733,0.05,9991,39139.05,9166.05,0
+ORD-00630,2025-02-07,CUST-0289,Consumer,Central,Indore,Online,Office Supplies,Desk Organizer,5,1166,0.05,645,5538.5,2313.5,0
+ORD-00631,2025-02-08,CUST-0097,SME,North,Jaipur,Online,Electronics,Monitor,1,14005,0,10583,14005,3422,0
+ORD-00632,2025-02-09,CUST-0398,SME,South,Bengaluru,Retail Store,Furniture,Bookshelf,4,8241,0.1,5310,29667.6,8427.6,0
+ORD-00633,2025-02-09,CUST-0160,Consumer,West,Pune,Online,Electronics,Smartphone,1,23695,0.05,19081,22510.25,3429.25,0
+ORD-00634,2025-02-09,CUST-0181,SME,North,Delhi,Online,Appliances,Microwave,3,12709,0.2,8681,30501.6,4458.6,0
+ORD-00635,2025-02-11,CUST-0281,Consumer,Central,Bhopal,Partner,Appliances,Coffee Maker,2,7284,0.15,4765,12382.8,2852.8,0
+ORD-00636,2025-02-11,CUST-0398,Consumer,North,Delhi,Retail Store,Furniture,Office Chair,4,9391,0,6432,37564,11836,0
+ORD-00637,2025-02-11,CUST-0376,Consumer,West,Pune,Partner,Electronics,Smartphone,1,24323,0.1,18849,21890.7,3041.7,0
+ORD-00638,2025-02-12,CUST-0411,Consumer,North,Lucknow,Online,Appliances,Air Purifier,2,15866,0.2,11645,25385.6,2095.6,0
+ORD-00639,2025-02-13,CUST-0119,Consumer,South,Hyderabad,Partner,Office Supplies,Notebook Pack,1,622,0.05,341,590.9,249.9,1
+ORD-00640,2025-02-13,CUST-0376,SME,West,Pune,Online,Office Supplies,Notebook Pack,4,688,0.2,354,2201.6,785.6,0
+ORD-00641,2025-02-13,CUST-0331,Corporate,South,Bengaluru,Online,Appliances,Microwave,2,11537,0.05,8746,21920.3,4428.3,0
+ORD-00642,2025-02-17,CUST-0288,Consumer,North,Jaipur,Retail Store,Electronics,Smartphone,1,24637,0.2,18550,19709.6,1159.6,0
+ORD-00643,2025-02-18,CUST-0114,Consumer,West,Mumbai,Online,Furniture,Bookshelf,3,7345,0,5277,22035,6204,1
+ORD-00644,2025-02-19,CUST-0384,Consumer,West,Mumbai,Retail Store,Office Supplies,Printer Paper (Box),3,1792,0,1127,5376,1995,0
+ORD-00645,2025-02-20,CUST-0157,Corporate,South,Hyderabad,Retail Store,Office Supplies,Desk Organizer,1,1165,0,664,1165,501,0
+ORD-00646,2025-02-20,CUST-0046,Consumer,East,Guwahati,Retail Store,Appliances,Coffee Maker,5,7419,0,4791,37095,13140,0
+ORD-00647,2025-02-20,CUST-0217,SME,South,Hyderabad,Online,Appliances,Microwave,1,12383,0.2,8672,9906.4,1234.4,0
+ORD-00648,2025-02-20,CUST-0397,SME,North,Delhi,Retail Store,Furniture,Bookshelf,5,8155,0,5165,40775,14950,1
+ORD-00649,2025-02-20,CUST-0413,Corporate,West,Ahmedabad,Retail Store,Electronics,Headphones,4,4513,0,2653,18052,7440,0
+ORD-00650,2025-02-22,CUST-0257,Consumer,South,Hyderabad,Online,Furniture,Desk,1,13368,0.1,8610,12031.2,3421.2,1
+ORD-00651,2025-02-22,CUST-0200,Corporate,Central,Nagpur,Online,Electronics,Smartphone,4,24580,0,19075,98320,22020,0
+ORD-00652,2025-02-24,CUST-0245,Corporate,South,Hyderabad,Partner,Office Supplies,Notebook Pack,2,662,0.05,356,1257.8,545.8,1
+ORD-00653,2025-02-25,CUST-0343,SME,South,Chennai,Online,Electronics,Headphones,2,4685,0.1,2548,8433.0,3337.0,0
+ORD-00654,2025-02-26,CUST-0284,Consumer,Central,Indore,Retail Store,Furniture,Office Chair,1,9925,0.05,6142,9428.75,3286.75,0
+ORD-00655,2025-02-26,CUST-0420,Consumer,West,Mumbai,Retail Store,Electronics,Monitor,2,13740,0.15,10034,23358.0,3290.0,0
+ORD-00656,2025-02-26,CUST-0412,SME,North,Lucknow,Retail Store,Furniture,Desk,5,14025,0.1,9330,63112.5,16462.5,0
+ORD-00657,2025-02-27,CUST-0311,Consumer,Central,Nagpur,Online,Electronics,Headphones,1,4851,0,2640,4851,2211,0
+ORD-00658,2025-02-27,CUST-0408,Corporate,Central,Bhopal,Retail Store,Electronics,Headphones,2,4661,0,2683,9322,3956,0
+ORD-00659,2025-03-02,CUST-0200,Consumer,North,Lucknow,Partner,Office Supplies,Desk Organizer,2,1294,0.05,656,2458.6,1146.6,0
+ORD-00660,2025-03-02,CUST-0234,Consumer,West,Pune,Retail Store,Electronics,Smartphone,5,24337,0.05,18916,115600.75,21020.75,0
+ORD-00661,2025-03-03,CUST-0361,Consumer,North,Delhi,Partner,Appliances,Air Purifier,3,17281,0.2,11348,41474.4,7430.4,0
+ORD-00662,2025-03-03,CUST-0365,Consumer,South,Bengaluru,Retail Store,Furniture,Desk,2,13691,0,8741,27382,9900,0
+ORD-00663,2025-03-04,CUST-0052,Consumer,South,Chennai,Online,Appliances,Air Purifier,2,16600,0,12292,33200,8616,0
+ORD-00664,2025-03-04,CUST-0207,Corporate,Central,Bhopal,Retail Store,Electronics,Headphones,4,4565,0.05,2548,17347.0,7155.0,0
+ORD-00665,2025-03-06,CUST-0217,Consumer,East,Kolkata,Online,Electronics,Monitor,2,15127,0,10689,30254,8876,0
+ORD-00666,2025-03-06,CUST-0417,Consumer,West,Pune,Online,Office Supplies,Desk Organizer,4,1224,0.2,624,3916.8,1420.8,0
+ORD-00667,2025-03-07,CUST-0016,Consumer,West,Pune,Online,Electronics,Monitor,1,15243,0.15,10124,12956.55,2832.55,0
+ORD-00668,2025-03-07,CUST-0184,Corporate,South,Chennai,Online,Office Supplies,Printer Paper (Box),3,1821,0.05,1171,5189.85,1676.85,1
+ORD-00669,2025-03-07,CUST-0243,Consumer,East,Kolkata,Online,Office Supplies,Desk Organizer,1,1270,0,645,1270,625,0
+ORD-00670,2025-03-08,CUST-0233,Consumer,West,Ahmedabad,Retail Store,Appliances,Air Purifier,1,17389,0.05,12111,16519.55,4408.55,0
+ORD-00671,2025-03-09,CUST-0115,Consumer,North,Jaipur,Retail Store,Furniture,Desk,1,13335,0,8915,13335,4420,0
+ORD-00672,2025-03-09,CUST-0095,SME,Central,Nagpur,Retail Store,Electronics,Laptop,1,53386,0,40167,53386,13219,1
+ORD-00673,2025-03-10,CUST-0186,Corporate,East,Patna,Retail Store,Furniture,Desk,3,13026,0.15,8732,33216.3,7020.3,0
+ORD-00674,2025-03-11,CUST-0292,SME,North,Lucknow,Partner,Electronics,Smartphone,1,23593,0,19007,23593,4586,0
+ORD-00675,2025-03-11,CUST-0112,Consumer,East,Kolkata,Partner,Furniture,Bookshelf,1,7345,0.05,5231,6977.75,1746.75,1
+ORD-00676,2025-03-11,CUST-0170,Consumer,West,Ahmedabad,Retail Store,Furniture,Bookshelf,1,8338,0.1,4966,7504.2,2538.2,1
+ORD-00677,2025-03-11,CUST-0392,Corporate,West,Ahmedabad,Partner,Office Supplies,Printer Paper (Box),4,1935,0.05,1173,7353.0,2661.0,0
+ORD-00678,2025-03-13,CUST-0056,Corporate,West,Ahmedabad,Online,Electronics,Monitor,5,15042,0.05,10353,71449.5,19684.5,0
+ORD-00679,2025-03-13,CUST-0380,Consumer,South,Chennai,Online,Electronics,Headphones,1,4365,0.05,2703,4146.75,1443.75,0
+ORD-00680,2025-03-14,CUST-0043,Consumer,North,Lucknow,Partner,Office Supplies,Printer Paper (Box),3,1715,0.15,1141,4373.25,950.25,0
+ORD-00681,2025-03-14,CUST-0372,Consumer,West,Ahmedabad,Online,Office Supplies,Printer Paper (Box),1,1853,0.05,1128,1760.35,632.35,0
+ORD-00682,2025-03-15,CUST-0354,Consumer,East,Patna,Online,Office Supplies,Notebook Pack,5,697,0,340,3485,1785,0
+ORD-00683,2025-03-15,CUST-0003,Corporate,Central,Nagpur,Retail Store,Furniture,Office Chair,6,9636,0.1,5961,52034.4,16268.4,0
+ORD-00684,2025-03-16,CUST-0209,Consumer,North,Jaipur,Partner,Electronics,Laptop,1,54559,0,42622,54559,11937,0
+ORD-00685,2025-03-16,CUST-0087,Consumer,East,Patna,Online,Furniture,Bookshelf,1,7863,0,4998,7863,2865,1
+ORD-00686,2025-03-17,CUST-0064,Consumer,South,Bengaluru,Retail Store,Office Supplies,Notebook Pack,1,622,0.15,344,528.7,184.7,0
+ORD-00687,2025-03-17,CUST-0127,Consumer,South,Hyderabad,Online,Appliances,Air Purifier,4,17496,0,12375,69984,20484,0
+ORD-00688,2025-03-19,CUST-0254,Consumer,West,Ahmedabad,Retail Store,Electronics,Laptop,2,54831,0,41973,109662,25716,1
+ORD-00689,2025-03-20,CUST-0223,Consumer,Central,Bhopal,Retail Store,Office Supplies,Printer Paper (Box),1,1864,0,1135,1864,729,0
+ORD-00690,2025-03-20,CUST-0220,Consumer,West,Ahmedabad,Partner,Electronics,Smartphone,1,24893,0.05,18289,23648.35,5359.35,0
+ORD-00691,2025-03-20,CUST-0029,Corporate,East,Guwahati,Retail Store,Furniture,Desk,4,13764,0.05,9251,52303.2,15299.2,0
+ORD-00692,2025-03-22,CUST-0077,Consumer,Central,Indore,Retail Store,Electronics,Monitor,3,15250,0.1,9840,41175.0,11655.0,0
+ORD-00693,2025-03-23,CUST-0211,SME,North,Lucknow,Online,Furniture,Bookshelf,2,7799,0.05,5089,14818.1,4640.1,0
+ORD-00694,2025-03-23,CUST-0395,Corporate,East,Guwahati,Retail Store,Furniture,Desk,3,14327,0,9229,42981,15294,0
+ORD-00695,2025-03-24,CUST-0212,Consumer,North,Jaipur,Online,Office Supplies,Notebook Pack,4,619,0,326,2476,1172,1
+ORD-00696,2025-03-25,CUST-0377,Consumer,North,Lucknow,Online,Office Supplies,Desk Organizer,2,1228,0.05,676,2333.2,981.2,0
+ORD-00697,2025-03-25,CUST-0216,SME,North,Jaipur,Online,Electronics,Monitor,2,14208,0,9914,28416,8588,1
+ORD-00698,2025-03-25,CUST-0084,Consumer,South,Bengaluru,Retail Store,Electronics,Monitor,5,14803,0.05,10266,70314.25,18984.25,1
+ORD-00699,2025-03-26,CUST-0041,Consumer,Central,Bhopal,Retail Store,Furniture,Office Chair,4,9995,0.05,6357,37981.0,12553.0,0
+ORD-00700,2025-03-26,CUST-0200,Corporate,West,Ahmedabad,Online,Electronics,Smartphone,8,25740,0.2,19060,164736.0,12256.0,0
+ORD-00701,2025-03-28,CUST-0283,SME,East,Kolkata,Online,Furniture,Office Chair,2,8977,0,6158,17954,5638,0
+ORD-00702,2025-03-28,CUST-0394,Consumer,West,Mumbai,Online,Furniture,Office Chair,3,9198,0,6493,27594,8115,0
+ORD-00703,2025-03-28,CUST-0103,Consumer,West,Mumbai,Partner,Office Supplies,Printer Paper (Box),2,1941,0.05,1163,3687.9,1361.9,0
+ORD-00704,2025-03-29,CUST-0269,Consumer,South,Chennai,Retail Store,Office Supplies,Notebook Pack,3,624,0.05,335,1778.4,773.4,0
+ORD-00705,2025-03-29,CUST-0083,SME,South,Chennai,Partner,Appliances,Coffee Maker,1,7530,0.15,4539,6400.5,1861.5,0
+ORD-00706,2025-03-30,CUST-0271,Consumer,North,Lucknow,Online,Furniture,Desk,3,13515,0,8876,40545,13917,0
+ORD-00707,2025-03-30,CUST-0376,Corporate,West,Pune,Online,Electronics,Headphones,5,4411,0.1,2501,19849.5,7344.5,0
+ORD-00708,2025-03-30,CUST-0312,Corporate,North,Lucknow,Retail Store,Electronics,Smartphone,2,23728,0.05,17803,45083.2,9477.2,0
+ORD-00709,2025-03-30,CUST-0041,Consumer,South,Chennai,Online,Furniture,Desk,2,13462,0.05,9008,25577.8,7561.8,0
+ORD-00710,2025-03-31,CUST-0178,Corporate,North,Lucknow,Online,Appliances,Microwave,6,12148,0.05,8495,69243.6,18273.6,0
+ORD-00711,2025-04-01,CUST-0229,Consumer,South,Hyderabad,Retail Store,Electronics,Smartphone,4,22635,0,18656,90540,15916,0
+ORD-00712,2025-04-02,CUST-0146,Consumer,East,Kolkata,Online,Furniture,Bookshelf,4,7547,0.05,5174,28678.6,7982.6,0
+ORD-00713,2025-04-04,CUST-0155,Consumer,West,Pune,Online,Furniture,Office Chair,2,10138,0.1,6319,18248.4,5610.4,0
+ORD-00714,2025-04-04,CUST-0070,Corporate,East,Patna,Retail Store,Electronics,Smartphone,2,24929,0,18632,49858,12594,0
+ORD-00715,2025-04-04,CUST-0309,Consumer,West,Ahmedabad,Retail Store,Electronics,Headphones,1,4600,0.05,2656,4370.0,1714.0,0
+ORD-00716,2025-04-04,CUST-0246,Consumer,North,Delhi,Online,Office Supplies,Notebook Pack,2,669,0,347,1338,644,1
+ORD-00717,2025-04-06,CUST-0100,Consumer,North,Lucknow,Retail Store,Electronics,Laptop,2,51654,0.1,42112,92977.2,8753.2,0
+ORD-00718,2025-04-07,CUST-0349,SME,North,Lucknow,Online,Office Supplies,Desk Organizer,1,1209,0.15,658,1027.65,369.65,0
+ORD-00719,2025-04-09,CUST-0257,Consumer,South,Hyderabad,Online,Furniture,Desk,1,13048,0,8554,13048,4494,0
+ORD-00720,2025-04-10,CUST-0027,SME,South,Chennai,Online,Office Supplies,Notebook Pack,1,653,0.1,349,587.7,238.7,0
+ORD-00721,2025-04-11,CUST-0186,Corporate,South,Hyderabad,Online,Appliances,Microwave,5,12017,0,8315,60085,18510,0
+ORD-00722,2025-04-12,CUST-0268,Consumer,North,Lucknow,Retail Store,Appliances,Coffee Maker,1,6832,0.1,4789,6148.8,1359.8,0
+ORD-00723,2025-04-12,CUST-0326,SME,West,Pune,Online,Electronics,Headphones,1,4434,0.1,2659,3990.6,1331.6,0
+ORD-00724,2025-04-13,CUST-0231,Consumer,West,Pune,Online,Electronics,Headphones,4,4600,0.1,2676,16560.0,5856.0,0
+ORD-00725,2025-04-13,CUST-0133,Consumer,Central,Indore,Online,Office Supplies,Notebook Pack,2,620,0.05,337,1178.0,504.0,0
+ORD-00726,2025-04-14,CUST-0190,Consumer,East,Patna,Online,Furniture,Office Chair,1,10101,0.15,6442,8585.85,2143.85,0
+ORD-00727,2025-04-14,CUST-0342,Consumer,Central,Indore,Retail Store,Electronics,Headphones,4,4705,0.2,2728,15056.0,4144.0,0
+ORD-00728,2025-04-14,CUST-0041,SME,North,Lucknow,Online,Electronics,Laptop,2,51660,0.15,42977,87822.0,1868.0,0
+ORD-00729,2025-04-15,CUST-0323,Consumer,West,Ahmedabad,Online,Electronics,Smartphone,1,24898,0,19252,24898,5646,0
+ORD-00730,2025-04-16,CUST-0078,Consumer,East,Patna,Retail Store,Office Supplies,Notebook Pack,2,640,0.05,351,1216.0,514.0,0
+ORD-00731,2025-04-17,CUST-0329,SME,West,Pune,Retail Store,Office Supplies,Desk Organizer,3,1151,0.1,638,3107.7,1193.7,0
+ORD-00732,2025-04-17,CUST-0093,SME,North,Jaipur,Retail Store,Electronics,Laptop,1,49538,0.1,41207,44584.2,3377.2,1
+ORD-00733,2025-04-18,CUST-0399,Consumer,East,Kolkata,Online,Appliances,Microwave,3,11548,0.1,8366,31179.6,6081.6,0
+ORD-00734,2025-04-19,CUST-0300,Consumer,North,Delhi,Online,Furniture,Office Chair,2,9557,0.2,6431,15291.2,2429.2,0
+ORD-00735,2025-04-20,CUST-0227,SME,North,Jaipur,Online,Electronics,Laptop,2,53214,0.2,42865,85142.4,-587.6,0
+ORD-00736,2025-04-20,CUST-0089,Consumer,South,Hyderabad,Partner,Appliances,Air Purifier,1,16281,0.05,11820,15466.95,3646.95,0
+ORD-00737,2025-04-20,CUST-0205,Consumer,South,Chennai,Online,Electronics,Monitor,1,15639,0,10372,15639,5267,1
+ORD-00738,2025-04-21,CUST-0167,Corporate,South,Chennai,Partner,Appliances,Air Purifier,8,17628,0,11678,141024,47600,1
+ORD-00739,2025-04-21,CUST-0296,Consumer,South,Hyderabad,Online,Electronics,Headphones,1,4830,0.1,2707,4347.0,1640.0,0
+ORD-00740,2025-04-21,CUST-0352,Consumer,West,Pune,Retail Store,Electronics,Laptop,3,49817,0,41230,149451,25761,0
+ORD-00741,2025-04-21,CUST-0287,Consumer,South,Hyderabad,Retail Store,Appliances,Coffee Maker,1,6940,0.2,4647,5552.0,905.0,0
+ORD-00742,2025-04-22,CUST-0156,Consumer,West,Mumbai,Retail Store,Electronics,Smartphone,2,25353,0.15,18622,43100.1,5856.1,0
+ORD-00743,2025-04-22,CUST-0352,Consumer,South,Chennai,Partner,Electronics,Headphones,1,4305,0,2532,4305,1773,0
+ORD-00744,2025-04-23,CUST-0223,Corporate,North,Jaipur,Retail Store,Furniture,Office Chair,2,9807,0.1,6001,17652.6,5650.6,0
+ORD-00745,2025-04-24,CUST-0209,Corporate,South,Chennai,Retail Store,Electronics,Monitor,5,15371,0,10661,76855,23550,0
+ORD-00746,2025-04-24,CUST-0363,SME,West,Pune,Online,Electronics,Laptop,3,51161,0.05,42844,145808.85,17276.85,0
+ORD-00747,2025-04-24,CUST-0200,Consumer,West,Ahmedabad,Partner,Furniture,Office Chair,3,9393,0.05,6346,26770.05,7732.05,0
+ORD-00748,2025-04-25,CUST-0004,Consumer,East,Guwahati,Partner,Office Supplies,Notebook Pack,1,637,0.05,333,605.15,272.15,0
+ORD-00749,2025-04-25,CUST-0243,Corporate,West,Pune,Partner,Electronics,Smartphone,5,22692,0,19225,113460,17335,0
+ORD-00750,2025-04-26,CUST-0339,Consumer,South,Bengaluru,Retail Store,Electronics,Headphones,2,4726,0.15,2642,8034.2,2750.2,0
+ORD-00751,2025-04-27,CUST-0336,Consumer,Central,Nagpur,Online,Furniture,Office Chair,2,10167,0.1,6175,18300.6,5950.6,0
+ORD-00752,2025-04-27,CUST-0391,Corporate,West,Mumbai,Partner,Appliances,Air Purifier,1,16412,0.05,11410,15591.4,4181.4,0
+ORD-00753,2025-04-29,CUST-0224,SME,South,Chennai,Online,Office Supplies,Printer Paper (Box),1,1760,0.1,1186,1584.0,398.0,0
+ORD-00754,2025-04-29,CUST-0125,SME,South,Chennai,Partner,Electronics,Smartphone,2,24432,0.2,17983,39091.2,3125.2,1
+ORD-00755,2025-04-29,CUST-0402,SME,East,Patna,Partner,Furniture,Bookshelf,2,7422,0,5128,14844,4588,0
+ORD-00756,2025-04-29,CUST-0244,SME,North,Lucknow,Online,Furniture,Desk,2,14395,0.15,9051,24471.5,6369.5,1
+ORD-00757,2025-04-30,CUST-0358,Corporate,North,Lucknow,Retail Store,Office Supplies,Desk Organizer,1,1159,0,669,1159,490,0
+ORD-00758,2025-04-30,CUST-0275,Corporate,South,Bengaluru,Online,Office Supplies,Notebook Pack,4,655,0.2,336,2096.0,752.0,0
+ORD-00759,2025-05-01,CUST-0379,Corporate,West,Ahmedabad,Online,Appliances,Air Purifier,3,17601,0.1,11364,47522.7,13430.7,0
+ORD-00760,2025-05-01,CUST-0167,Consumer,West,Mumbai,Retail Store,Appliances,Air Purifier,1,16547,0.05,12248,15719.65,3471.65,0
+ORD-00761,2025-05-01,CUST-0102,SME,East,Kolkata,Online,Office Supplies,Desk Organizer,2,1222,0.1,676,2199.6,847.6,0
+ORD-00762,2025-05-02,CUST-0347,Consumer,North,Delhi,Online,Office Supplies,Notebook Pack,3,688,0,346,2064,1026,1
+ORD-00763,2025-05-02,CUST-0136,Corporate,South,Bengaluru,Online,Electronics,Headphones,5,4355,0.05,2668,20686.25,7346.25,0
+ORD-00764,2025-05-02,CUST-0227,Consumer,North,Jaipur,Retail Store,Furniture,Office Chair,1,10133,0.05,6353,9626.35,3273.35,0
+ORD-00765,2025-05-02,CUST-0132,SME,South,Bengaluru,Online,Furniture,Bookshelf,3,7852,0,5308,23556,7632,0
+ORD-00766,2025-05-03,CUST-0190,SME,West,Ahmedabad,Retail Store,Office Supplies,Desk Organizer,4,1278,0,658,5112,2480,0
+ORD-00767,2025-05-03,CUST-0174,Corporate,North,Delhi,Partner,Electronics,Headphones,1,4826,0.2,2628,3860.8,1232.8,0
+ORD-00768,2025-05-06,CUST-0015,SME,South,Hyderabad,Partner,Office Supplies,Printer Paper (Box),2,1778,0.1,1177,3200.4,846.4,0
+ORD-00769,2025-05-06,CUST-0376,Consumer,South,Hyderabad,Retail Store,Appliances,Microwave,1,11840,0.05,8989,11248.0,2259.0,0
+ORD-00770,2025-05-08,CUST-0175,Consumer,North,Delhi,Online,Furniture,Desk,1,13912,0.2,8836,11129.6,2293.6,0
+ORD-00771,2025-05-08,CUST-0159,Corporate,North,Delhi,Online,Electronics,Monitor,1,14881,0,10615,14881,4266,0
+ORD-00772,2025-05-08,CUST-0102,SME,North,Jaipur,Retail Store,Electronics,Headphones,1,4811,0.15,2554,4089.35,1535.35,0
+ORD-00773,2025-05-09,CUST-0248,SME,North,Lucknow,Online,Furniture,Office Chair,1,9535,0,6067,9535,3468,0
+ORD-00774,2025-05-10,CUST-0179,Corporate,South,Hyderabad,Online,Furniture,Bookshelf,4,7685,0,5334,30740,9404,0
+ORD-00775,2025-05-10,CUST-0346,SME,East,Guwahati,Online,Furniture,Desk,5,13152,0.15,9272,55896.0,9536.0,0
+ORD-00776,2025-05-11,CUST-0197,Consumer,East,Guwahati,Retail Store,Electronics,Laptop,1,49466,0.15,39916,42046.1,2130.1,0
+ORD-00777,2025-05-11,CUST-0057,Corporate,East,Patna,Retail Store,Electronics,Smartphone,2,25578,0.1,18143,46040.4,9754.4,0
+ORD-00778,2025-05-11,CUST-0140,Consumer,South,Hyderabad,Online,Electronics,Smartphone,3,23125,0,18607,69375,13554,0
+ORD-00779,2025-05-12,CUST-0217,Consumer,West,Mumbai,Retail Store,Appliances,Microwave,1,11529,0.05,8931,10952.55,2021.55,0
+ORD-00780,2025-05-14,CUST-0325,Corporate,West,Ahmedabad,Online,Electronics,Laptop,2,52039,0.1,39723,93670.2,14224.2,0
+ORD-00781,2025-05-14,CUST-0295,Corporate,South,Bengaluru,Retail Store,Furniture,Bookshelf,1,7801,0,5210,7801,2591,1
+ORD-00782,2025-05-14,CUST-0208,SME,North,Jaipur,Retail Store,Furniture,Desk,1,13776,0.05,8950,13087.2,4137.2,0
+ORD-00783,2025-05-15,CUST-0135,Consumer,South,Bengaluru,Online,Appliances,Air Purifier,1,17291,0,12004,17291,5287,0
+ORD-00784,2025-05-15,CUST-0338,Consumer,West,Pune,Online,Office Supplies,Desk Organizer,2,1207,0.05,633,2293.3,1027.3,0
+ORD-00785,2025-05-16,CUST-0352,Consumer,East,Patna,Online,Appliances,Coffee Maker,1,7630,0.2,4457,6104.0,1647.0,0
+ORD-00786,2025-05-16,CUST-0041,Consumer,East,Patna,Online,Office Supplies,Notebook Pack,2,694,0,346,1388,696,0
+ORD-00787,2025-05-16,CUST-0183,Consumer,South,Chennai,Online,Electronics,Headphones,1,4571,0.1,2537,4113.9,1576.9,1
+ORD-00788,2025-05-17,CUST-0037,Consumer,Central,Bhopal,Online,Electronics,Headphones,1,4612,0.05,2512,4381.4,1869.4,0
+ORD-00789,2025-05-17,CUST-0292,Consumer,South,Hyderabad,Partner,Office Supplies,Printer Paper (Box),1,1862,0.05,1138,1768.9,630.9,0
+ORD-00790,2025-05-18,CUST-0214,SME,North,Jaipur,Online,Office Supplies,Printer Paper (Box),4,1754,0,1161,7016,2372,1
+ORD-00791,2025-05-18,CUST-0331,SME,West,Mumbai,Online,Office Supplies,Printer Paper (Box),1,1759,0.1,1147,1583.1,436.1,0
+ORD-00792,2025-05-18,CUST-0006,Consumer,South,Chennai,Partner,Office Supplies,Desk Organizer,2,1271,0.15,660,2160.7,840.7,0
+ORD-00793,2025-05-19,CUST-0376,Corporate,Central,Nagpur,Retail Store,Electronics,Headphones,7,4745,0.2,2583,26572.0,8491.0,0
+ORD-00794,2025-05-19,CUST-0360,Consumer,North,Delhi,Retail Store,Office Supplies,Notebook Pack,2,664,0,326,1328,676,1
+ORD-00795,2025-05-21,CUST-0106,SME,North,Jaipur,Partner,Office Supplies,Printer Paper (Box),1,1788,0.1,1148,1609.2,461.2,0
+ORD-00796,2025-05-21,CUST-0082,Corporate,West,Ahmedabad,Online,Appliances,Air Purifier,5,16137,0.05,11523,76650.75,19035.75,0
+ORD-00797,2025-05-22,CUST-0001,Consumer,South,Hyderabad,Online,Appliances,Microwave,1,12368,0,8925,12368,3443,0
+ORD-00798,2025-05-22,CUST-0210,SME,Central,Nagpur,Partner,Electronics,Headphones,1,4517,0.05,2665,4291.15,1626.15,1
+ORD-00799,2025-05-22,CUST-0013,Consumer,North,Delhi,Online,Electronics,Headphones,3,4290,0.05,2686,12226.5,4168.5,1
+ORD-00800,2025-05-23,CUST-0239,SME,East,Guwahati,Partner,Office Supplies,Notebook Pack,1,628,0,330,628,298,1
+ORD-00801,2025-05-24,CUST-0308,Consumer,West,Ahmedabad,Retail Store,Furniture,Office Chair,1,9533,0.1,6198,8579.7,2381.7,1
+ORD-00802,2025-05-24,CUST-0341,Consumer,South,Bengaluru,Online,Electronics,Headphones,2,4826,0.05,2533,9169.4,4103.4,0
+ORD-00803,2025-05-25,CUST-0411,Consumer,South,Hyderabad,Online,Furniture,Office Chair,1,9990,0.1,6091,8991.0,2900.0,0
+ORD-00804,2025-05-25,CUST-0247,Corporate,West,Ahmedabad,Online,Electronics,Headphones,1,4674,0.05,2522,4440.3,1918.3,0
+ORD-00805,2025-05-25,CUST-0405,Consumer,East,Guwahati,Retail Store,Electronics,Headphones,4,4596,0.05,2645,17464.8,6884.8,0
+ORD-00806,2025-05-25,CUST-0196,SME,West,Pune,Online,Electronics,Monitor,1,14409,0.15,9809,12247.65,2438.65,1
+ORD-00807,2025-05-25,CUST-0177,Consumer,North,Delhi,Online,Office Supplies,Desk Organizer,2,1141,0.05,652,2167.9,863.9,0
+ORD-00808,2025-05-26,CUST-0408,SME,East,Patna,Online,Appliances,Coffee Maker,5,7262,0.1,4485,32679.0,10254.0,0
+ORD-00809,2025-05-26,CUST-0265,Consumer,West,Pune,Online,Appliances,Microwave,4,12462,0,8973,49848,13956,0
+ORD-00810,2025-05-27,CUST-0277,Consumer,West,Ahmedabad,Partner,Furniture,Office Chair,2,9133,0.05,6377,17352.7,4598.7,0
+ORD-00811,2025-05-28,CUST-0240,SME,Central,Indore,Partner,Appliances,Coffee Maker,5,7645,0,4748,38225,14485,1
+ORD-00812,2025-05-28,CUST-0197,Corporate,West,Ahmedabad,Partner,Office Supplies,Notebook Pack,2,638,0,329,1276,618,0
+ORD-00813,2025-05-30,CUST-0380,Consumer,West,Pune,Retail Store,Electronics,Headphones,1,4730,0.05,2658,4493.5,1835.5,0
+ORD-00814,2025-05-31,CUST-0399,Corporate,South,Hyderabad,Partner,Appliances,Coffee Maker,3,7614,0.1,4530,20557.8,6967.8,0
+ORD-00815,2025-06-02,CUST-0041,Consumer,South,Hyderabad,Online,Office Supplies,Notebook Pack,2,624,0.05,328,1185.6,529.6,0
+ORD-00816,2025-06-02,CUST-0253,Corporate,East,Patna,Partner,Electronics,Headphones,4,4331,0,2510,17324,7284,0
+ORD-00817,2025-06-03,CUST-0220,Consumer,North,Jaipur,Partner,Office Supplies,Printer Paper (Box),2,1762,0,1127,3524,1270,0
+ORD-00818,2025-06-03,CUST-0349,Consumer,South,Chennai,Online,Electronics,Smartphone,2,24438,0.1,19279,43988.4,5430.4,0
+ORD-00819,2025-06-03,CUST-0416,SME,North,Delhi,Online,Electronics,Monitor,5,13742,0,10502,68710,16200,0
+ORD-00820,2025-06-04,CUST-0164,Consumer,East,Kolkata,Retail Store,Electronics,Headphones,1,4346,0.05,2547,4128.7,1581.7,0
+ORD-00821,2025-06-05,CUST-0100,Corporate,South,Bengaluru,Retail Store,Electronics,Laptop,5,53881,0.05,42395,255934.75,43959.75,0
+ORD-00822,2025-06-06,CUST-0177,Consumer,West,Mumbai,Retail Store,Furniture,Bookshelf,1,7974,0.1,5125,7176.6,2051.6,0
+ORD-00823,2025-06-06,CUST-0205,Consumer,East,Patna,Retail Store,Electronics,Smartphone,2,22851,0.2,18219,36561.6,123.6,0
+ORD-00824,2025-06-07,CUST-0170,Corporate,North,Jaipur,Online,Appliances,Air Purifier,2,15671,0.05,12033,29774.9,5708.9,0
+ORD-00825,2025-06-07,CUST-0385,Consumer,South,Bengaluru,Online,Appliances,Microwave,2,11645,0.05,8889,22125.5,4347.5,0
+ORD-00826,2025-06-07,CUST-0075,Consumer,East,Kolkata,Online,Electronics,Monitor,1,15381,0.15,9940,13073.85,3133.85,0
+ORD-00827,2025-06-07,CUST-0391,SME,West,Ahmedabad,Retail Store,Office Supplies,Desk Organizer,1,1238,0.05,632,1176.1,544.1,0
+ORD-00828,2025-06-07,CUST-0151,Corporate,West,Mumbai,Online,Appliances,Air Purifier,5,17638,0.15,11670,74961.5,16611.5,0
+ORD-00829,2025-06-07,CUST-0309,Consumer,North,Delhi,Partner,Electronics,Smartphone,4,23659,0.05,19398,89904.2,12312.2,0
+ORD-00830,2025-06-09,CUST-0186,Corporate,West,Pune,Online,Office Supplies,Printer Paper (Box),3,1751,0,1170,5253,1743,0
+ORD-00831,2025-06-11,CUST-0235,Consumer,West,Ahmedabad,Online,Office Supplies,Notebook Pack,2,688,0.15,329,1169.6,511.6,0
+ORD-00832,2025-06-11,CUST-0055,SME,West,Mumbai,Partner,Electronics,Monitor,1,14564,0,10065,14564,4499,0
+ORD-00833,2025-06-14,CUST-0138,Consumer,East,Patna,Online,Electronics,Headphones,1,4688,0,2715,4688,1973,1
+ORD-00834,2025-06-14,CUST-0224,Consumer,Central,Nagpur,Online,Furniture,Office Chair,1,9852,0,5989,9852,3863,0
+ORD-00835,2025-06-15,CUST-0314,Corporate,East,Kolkata,Online,Office Supplies,Printer Paper (Box),6,1900,0,1196,11400,4224,0
+ORD-00836,2025-06-15,CUST-0286,Consumer,North,Lucknow,Online,Office Supplies,Desk Organizer,2,1287,0.05,656,2445.3,1133.3,0
+ORD-00837,2025-06-15,CUST-0156,Consumer,East,Patna,Retail Store,Appliances,Air Purifier,2,16182,0,11750,32364,8864,0
+ORD-00838,2025-06-15,CUST-0285,Corporate,West,Pune,Online,Furniture,Bookshelf,5,7986,0,4978,39930,15040,1
+ORD-00839,2025-06-15,CUST-0273,Consumer,South,Bengaluru,Online,Office Supplies,Desk Organizer,1,1224,0.15,637,1040.4,403.4,0
+ORD-00840,2025-06-15,CUST-0212,Consumer,North,Delhi,Partner,Furniture,Office Chair,2,9144,0,6160,18288,5968,0
+ORD-00841,2025-06-16,CUST-0207,SME,East,Kolkata,Online,Electronics,Smartphone,1,25745,0,19288,25745,6457,0
+ORD-00842,2025-06-17,CUST-0145,SME,West,Pune,Online,Furniture,Office Chair,5,9676,0.1,6283,43542.0,12127.0,0
+ORD-00843,2025-06-18,CUST-0362,SME,North,Jaipur,Online,Furniture,Office Chair,1,9976,0,6088,9976,3888,0
+ORD-00844,2025-06-19,CUST-0038,Consumer,South,Bengaluru,Online,Electronics,Headphones,2,4429,0,2671,8858,3516,0
+ORD-00845,2025-06-19,CUST-0032,Consumer,North,Jaipur,Retail Store,Furniture,Office Chair,3,9311,0,6091,27933,9660,0
+ORD-00846,2025-06-19,CUST-0199,Consumer,East,Guwahati,Online,Electronics,Smartphone,1,22666,0,18828,22666,3838,1
+ORD-00847,2025-06-19,CUST-0401,Consumer,South,Chennai,Retail Store,Electronics,Smartphone,1,25753,0.05,18804,24465.35,5661.35,1
+ORD-00848,2025-06-19,CUST-0353,Consumer,West,Ahmedabad,Online,Furniture,Office Chair,1,10039,0.1,5972,9035.1,3063.1,0
+ORD-00849,2025-06-19,CUST-0222,SME,North,Lucknow,Partner,Appliances,Microwave,1,11908,0.15,8799,10121.8,1322.8,0
+ORD-00850,2025-06-20,CUST-0096,Consumer,South,Bengaluru,Retail Store,Appliances,Microwave,1,11850,0,8455,11850,3395,0
+ORD-00851,2025-06-20,CUST-0227,Consumer,West,Ahmedabad,Retail Store,Electronics,Headphones,4,4374,0.05,2668,16621.2,5949.2,0
+ORD-00852,2025-06-20,CUST-0366,SME,South,Hyderabad,Partner,Electronics,Laptop,2,54154,0,41055,108308,26198,0
+ORD-00853,2025-06-20,CUST-0356,Consumer,West,Mumbai,Online,Furniture,Desk,1,13279,0.2,8694,10623.2,1929.2,0
+ORD-00854,2025-06-20,CUST-0274,Consumer,Central,Nagpur,Retail Store,Office Supplies,Notebook Pack,1,617,0,343,617,274,0
+ORD-00855,2025-06-21,CUST-0112,Consumer,North,Jaipur,Retail Store,Furniture,Office Chair,1,9005,0.05,6283,8554.75,2271.75,0
+ORD-00856,2025-06-21,CUST-0112,Corporate,South,Bengaluru,Retail Store,Appliances,Air Purifier,5,17228,0.1,12321,77526.0,15921.0,0
+ORD-00857,2025-06-24,CUST-0349,Corporate,West,Mumbai,Online,Electronics,Laptop,3,55100,0,40990,165300,42330,0
+ORD-00858,2025-06-24,CUST-0225,Consumer,South,Chennai,Partner,Appliances,Microwave,1,12501,0.15,8876,10625.85,1749.85,0
+ORD-00859,2025-06-27,CUST-0182,Consumer,West,Pune,Online,Electronics,Monitor,2,13827,0.2,10279,22123.2,1565.2,0
+ORD-00860,2025-06-27,CUST-0279,SME,East,Patna,Partner,Electronics,Headphones,2,4626,0.05,2635,8789.4,3519.4,0
+ORD-00861,2025-06-27,CUST-0047,Consumer,West,Pune,Online,Appliances,Microwave,1,12528,0.15,8512,10648.8,2136.8,0
+ORD-00862,2025-06-30,CUST-0029,SME,West,Mumbai,Online,Electronics,Monitor,2,14288,0,10497,28576,7582,0
+ORD-00863,2025-06-30,CUST-0168,Consumer,North,Delhi,Retail Store,Furniture,Bookshelf,1,7530,0.15,5015,6400.5,1385.5,0
+ORD-00864,2025-06-30,CUST-0166,Corporate,Central,Nagpur,Partner,Furniture,Desk,7,13886,0.05,9205,92341.9,27906.9,0
+ORD-00865,2025-06-30,CUST-0168,Corporate,West,Ahmedabad,Online,Electronics,Headphones,3,4557,0.1,2553,12303.9,4644.9,0
+ORD-00866,2025-06-30,CUST-0108,Consumer,North,Jaipur,Partner,Electronics,Smartphone,1,22733,0.15,19391,19323.05,-67.95,0
+ORD-00867,2025-06-30,CUST-0205,Consumer,Central,Indore,Online,Electronics,Laptop,3,50879,0.1,42141,137373.3,10950.3,0
+ORD-00868,2025-07-01,CUST-0044,Consumer,South,Bengaluru,Online,Appliances,Microwave,5,12433,0.1,8715,55948.5,12373.5,0
+ORD-00869,2025-07-01,CUST-0243,Corporate,East,Guwahati,Retail Store,Office Supplies,Printer Paper (Box),1,1787,0.05,1160,1697.65,537.65,0
+ORD-00870,2025-07-01,CUST-0071,Consumer,East,Kolkata,Retail Store,Electronics,Laptop,3,52008,0.1,40935,140421.6,17616.6,0
+ORD-00871,2025-07-03,CUST-0161,Consumer,East,Patna,Partner,Appliances,Air Purifier,1,16523,0,11628,16523,4895,0
+ORD-00872,2025-07-03,CUST-0011,Consumer,West,Pune,Retail Store,Electronics,Headphones,5,4785,0.2,2582,19140.0,6230.0,0
+ORD-00873,2025-07-04,CUST-0038,Corporate,West,Mumbai,Retail Store,Appliances,Microwave,5,12276,0,8285,61380,19955,0
+ORD-00874,2025-07-04,CUST-0055,SME,North,Delhi,Partner,Office Supplies,Printer Paper (Box),1,1738,0.1,1173,1564.2,391.2,0
+ORD-00875,2025-07-04,CUST-0233,Consumer,West,Pune,Online,Electronics,Laptop,4,52118,0.05,39825,198048.4,38748.4,0
+ORD-00876,2025-07-04,CUST-0099,Consumer,South,Chennai,Retail Store,Electronics,Monitor,2,14330,0.15,9804,24361.0,4753.0,0
+ORD-00877,2025-07-04,CUST-0354,Corporate,West,Ahmedabad,Online,Appliances,Air Purifier,2,17013,0.1,11588,30623.4,7447.4,0
+ORD-00878,2025-07-05,CUST-0238,Consumer,North,Jaipur,Online,Office Supplies,Notebook Pack,3,618,0.05,345,1761.3,726.3,0
+ORD-00879,2025-07-06,CUST-0116,SME,West,Mumbai,Online,Office Supplies,Desk Organizer,2,1214,0.05,631,2306.6,1044.6,0
+ORD-00880,2025-07-06,CUST-0177,Consumer,North,Lucknow,Online,Electronics,Headphones,1,4743,0,2694,4743,2049,0
+ORD-00881,2025-07-06,CUST-0217,Corporate,North,Lucknow,Partner,Furniture,Bookshelf,4,8312,0,5127,33248,12740,0
+ORD-00882,2025-07-06,CUST-0157,Consumer,West,Ahmedabad,Online,Appliances,Coffee Maker,1,7341,0.1,4506,6606.9,2100.9,0
+ORD-00883,2025-07-07,CUST-0112,Corporate,South,Chennai,Partner,Electronics,Headphones,2,4400,0.05,2715,8360.0,2930.0,0
+ORD-00884,2025-07-09,CUST-0096,Consumer,North,Delhi,Retail Store,Electronics,Laptop,3,55874,0,39655,167622,48657,0
+ORD-00885,2025-07-09,CUST-0148,Consumer,South,Chennai,Retail Store,Electronics,Headphones,1,4398,0,2526,4398,1872,1
+ORD-00886,2025-07-09,CUST-0217,Corporate,West,Mumbai,Retail Store,Electronics,Laptop,6,55387,0.1,41330,299089.8,51109.8,0
+ORD-00887,2025-07-09,CUST-0351,Consumer,North,Lucknow,Retail Store,Electronics,Laptop,1,55899,0,39553,55899,16346,1
+ORD-00888,2025-07-09,CUST-0349,SME,South,Bengaluru,Retail Store,Appliances,Air Purifier,1,16587,0.05,12128,15757.65,3629.65,0
+ORD-00889,2025-07-10,CUST-0135,Corporate,South,Hyderabad,Partner,Office Supplies,Notebook Pack,4,625,0,335,2500,1160,0
+ORD-00890,2025-07-10,CUST-0117,Consumer,North,Lucknow,Retail Store,Appliances,Air Purifier,3,15512,0.05,11566,44209.2,9511.2,1
+ORD-00891,2025-07-11,CUST-0329,Consumer,Central,Nagpur,Online,Office Supplies,Printer Paper (Box),1,1806,0.15,1172,1535.1,363.1,0
+ORD-00892,2025-07-11,CUST-0228,Consumer,North,Delhi,Online,Appliances,Microwave,4,12385,0.05,8766,47063.0,11999.0,0
+ORD-00893,2025-07-12,CUST-0420,Consumer,North,Lucknow,Partner,Office Supplies,Printer Paper (Box),2,1765,0.05,1175,3353.5,1003.5,0
+ORD-00894,2025-07-12,CUST-0306,SME,South,Chennai,Online,Furniture,Desk,1,13668,0,9075,13668,4593,0
+ORD-00895,2025-07-13,CUST-0155,Consumer,East,Guwahati,Online,Office Supplies,Printer Paper (Box),1,1741,0,1138,1741,603,0
+ORD-00896,2025-07-13,CUST-0185,Consumer,West,Pune,Retail Store,Electronics,Headphones,3,4670,0.15,2668,11908.5,3904.5,0
+ORD-00897,2025-07-14,CUST-0223,Corporate,Central,Indore,Retail Store,Appliances,Coffee Maker,2,7426,0.05,4667,14109.4,4775.4,0
+ORD-00898,2025-07-14,CUST-0130,SME,Central,Indore,Online,Electronics,Headphones,3,4345,0,2640,13035,5115,0
+ORD-00899,2025-07-15,CUST-0144,Consumer,South,Chennai,Online,Electronics,Headphones,1,4464,0.1,2695,4017.6,1322.6,0
+ORD-00900,2025-07-15,CUST-0357,Corporate,South,Hyderabad,Retail Store,Office Supplies,Printer Paper (Box),1,1707,0,1124,1707,583,0
+ORD-00901,2025-07-16,CUST-0106,Consumer,West,Mumbai,Online,Electronics,Headphones,3,4532,0.05,2518,12916.2,5362.2,0
+ORD-00902,2025-07-17,CUST-0240,Consumer,North,Lucknow,Online,Office Supplies,Notebook Pack,2,667,0.05,339,1267.3,589.3,0
+ORD-00903,2025-07-18,CUST-0110,Corporate,South,Bengaluru,Retail Store,Electronics,Headphones,5,4767,0,2678,23835,10445,1
+ORD-00904,2025-07-18,CUST-0162,SME,North,Delhi,Online,Appliances,Air Purifier,2,17335,0.05,11376,32936.5,10184.5,0
+ORD-00905,2025-07-18,CUST-0254,Corporate,East,Guwahati,Online,Electronics,Headphones,3,4323,0.1,2653,11672.1,3713.1,0
+ORD-00906,2025-07-19,CUST-0117,Corporate,North,Jaipur,Retail Store,Office Supplies,Desk Organizer,2,1149,0.1,678,2068.2,712.2,0
+ORD-00907,2025-07-20,CUST-0229,Consumer,West,Ahmedabad,Partner,Office Supplies,Notebook Pack,1,694,0.05,347,659.3,312.3,0
+ORD-00908,2025-07-20,CUST-0134,SME,South,Bengaluru,Online,Office Supplies,Desk Organizer,2,1248,0.05,668,2371.2,1035.2,1
+ORD-00909,2025-07-20,CUST-0013,Corporate,West,Mumbai,Partner,Appliances,Air Purifier,6,15607,0.1,11628,84277.8,14509.8,0
+ORD-00910,2025-07-21,CUST-0346,Consumer,South,Chennai,Online,Appliances,Coffee Maker,3,7452,0.05,4490,21238.2,7768.2,0
+ORD-00911,2025-07-22,CUST-0063,Consumer,West,Mumbai,Partner,Appliances,Air Purifier,1,15541,0,11880,15541,3661,1
+ORD-00912,2025-07-22,CUST-0304,Consumer,South,Hyderabad,Online,Office Supplies,Desk Organizer,1,1291,0.05,637,1226.45,589.45,1
+ORD-00913,2025-07-23,CUST-0416,Consumer,East,Patna,Online,Furniture,Office Chair,1,9704,0.05,6082,9218.8,3136.8,0
+ORD-00914,2025-07-23,CUST-0228,Corporate,Central,Nagpur,Retail Store,Office Supplies,Notebook Pack,2,692,0.05,351,1314.8,612.8,0
+ORD-00915,2025-07-23,CUST-0115,Corporate,West,Mumbai,Online,Furniture,Office Chair,1,10177,0.15,6009,8650.45,2641.45,0
+ORD-00916,2025-07-24,CUST-0239,Corporate,South,Chennai,Online,Electronics,Monitor,5,13690,0.1,10248,61605.0,10365.0,0
+ORD-00917,2025-07-25,CUST-0251,Consumer,East,Patna,Online,Electronics,Headphones,1,4750,0,2524,4750,2226,0
+ORD-00918,2025-07-26,CUST-0229,Corporate,East,Guwahati,Retail Store,Electronics,Headphones,2,4645,0.15,2670,7896.5,2556.5,0
+ORD-00919,2025-07-26,CUST-0240,Corporate,West,Ahmedabad,Partner,Furniture,Office Chair,1,9818,0.05,6339,9327.1,2988.1,0
+ORD-00920,2025-07-26,CUST-0100,Corporate,East,Patna,Retail Store,Electronics,Monitor,5,15260,0,10385,76300,24375,0
+ORD-00921,2025-07-27,CUST-0135,Corporate,South,Bengaluru,Online,Furniture,Office Chair,1,10146,0.1,6322,9131.4,2809.4,0
+ORD-00922,2025-07-29,CUST-0150,Corporate,South,Bengaluru,Retail Store,Furniture,Bookshelf,2,7365,0,5245,14730,4240,0
+ORD-00923,2025-07-29,CUST-0172,Consumer,West,Pune,Retail Store,Electronics,Laptop,3,53465,0.05,41019,152375.25,29318.25,0
+ORD-00924,2025-08-01,CUST-0317,Corporate,West,Mumbai,Retail Store,Appliances,Coffee Maker,5,6885,0.1,4426,30982.5,8852.5,0
+ORD-00925,2025-08-02,CUST-0222,Consumer,West,Pune,Retail Store,Electronics,Monitor,2,14482,0,10242,28964,8480,0
+ORD-00926,2025-08-02,CUST-0333,Corporate,West,Mumbai,Online,Electronics,Monitor,5,13801,0.1,10040,62104.5,11904.5,0
+ORD-00927,2025-08-03,CUST-0333,Consumer,North,Lucknow,Partner,Electronics,Monitor,3,14704,0.05,10157,41906.4,11435.4,0
+ORD-00928,2025-08-05,CUST-0158,Consumer,North,Delhi,Retail Store,Appliances,Microwave,1,12400,0.15,8546,10540.0,1994.0,0
+ORD-00929,2025-08-06,CUST-0096,Consumer,Central,Indore,Online,Office Supplies,Notebook Pack,2,673,0,341,1346,664,0
+ORD-00930,2025-08-07,CUST-0212,SME,West,Pune,Online,Appliances,Coffee Maker,2,7463,0,4588,14926,5750,0
+ORD-00931,2025-08-08,CUST-0248,Consumer,East,Kolkata,Online,Office Supplies,Printer Paper (Box),2,1801,0,1147,3602,1308,0
+ORD-00932,2025-08-08,CUST-0359,Consumer,West,Pune,Partner,Office Supplies,Printer Paper (Box),2,1859,0.15,1131,3160.3,898.3,0
+ORD-00933,2025-08-08,CUST-0079,Corporate,East,Patna,Online,Electronics,Monitor,4,15635,0.05,10209,59413.0,18577.0,0
+ORD-00934,2025-08-09,CUST-0065,Corporate,Central,Indore,Retail Store,Furniture,Bookshelf,5,8099,0.2,5032,32396.0,7236.0,0
+ORD-00935,2025-08-10,CUST-0204,Consumer,North,Lucknow,Partner,Office Supplies,Printer Paper (Box),3,1923,0,1207,5769,2148,0
+ORD-00936,2025-08-10,CUST-0108,Corporate,South,Chennai,Retail Store,Electronics,Laptop,4,54712,0,41113,218848,54396,0
+ORD-00937,2025-08-10,CUST-0216,Consumer,Central,Indore,Online,Furniture,Desk,1,13632,0.1,9337,12268.8,2931.8,0
+ORD-00938,2025-08-12,CUST-0410,Consumer,South,Hyderabad,Online,Electronics,Headphones,4,4569,0.1,2667,16448.4,5780.4,0
+ORD-00939,2025-08-12,CUST-0003,SME,North,Jaipur,Retail Store,Electronics,Monitor,1,14733,0.05,10028,13996.35,3968.35,0
+ORD-00940,2025-08-12,CUST-0190,Corporate,East,Guwahati,Retail Store,Electronics,Smartphone,1,25105,0,18039,25105,7066,0
+ORD-00941,2025-08-13,CUST-0073,Consumer,South,Chennai,Retail Store,Electronics,Headphones,2,4258,0.1,2504,7664.4,2656.4,0
+ORD-00942,2025-08-14,CUST-0259,Consumer,West,Pune,Retail Store,Electronics,Smartphone,2,22637,0,19333,45274,6608,0
+ORD-00943,2025-08-15,CUST-0308,Corporate,North,Delhi,Online,Electronics,Monitor,2,15198,0,10572,30396,9252,0
+ORD-00944,2025-08-15,CUST-0128,Corporate,North,Lucknow,Online,Office Supplies,Printer Paper (Box),7,1845,0.05,1175,12269.25,4044.25,0
+ORD-00945,2025-08-15,CUST-0284,Corporate,North,Delhi,Retail Store,Appliances,Microwave,2,12277,0.1,8755,22098.6,4588.6,0
+ORD-00946,2025-08-16,CUST-0145,Consumer,South,Bengaluru,Retail Store,Electronics,Smartphone,3,24336,0.1,18951,65707.2,8854.2,0
+ORD-00947,2025-08-16,CUST-0375,Consumer,South,Bengaluru,Online,Appliances,Coffee Maker,1,7588,0,4720,7588,2868,1
+ORD-00948,2025-08-17,CUST-0411,Corporate,North,Lucknow,Online,Electronics,Monitor,2,14159,0,10081,28318,8156,0
+ORD-00949,2025-08-18,CUST-0099,Corporate,South,Chennai,Online,Furniture,Desk,5,13165,0,8640,65825,22625,0
+ORD-00950,2025-08-18,CUST-0192,Consumer,West,Ahmedabad,Online,Furniture,Office Chair,1,9758,0.05,6100,9270.1,3170.1,0
+ORD-00951,2025-08-19,CUST-0217,SME,West,Ahmedabad,Retail Store,Furniture,Office Chair,5,9212,0.05,6165,43757.0,12932.0,0
+ORD-00952,2025-08-19,CUST-0110,Corporate,North,Lucknow,Online,Office Supplies,Notebook Pack,3,649,0,330,1947,957,0
+ORD-00953,2025-08-20,CUST-0414,Consumer,South,Chennai,Partner,Appliances,Coffee Maker,2,6826,0.05,4607,12969.4,3755.4,0
+ORD-00954,2025-08-20,CUST-0078,Consumer,East,Kolkata,Partner,Office Supplies,Notebook Pack,3,638,0.05,328,1818.3,834.3,0
+ORD-00955,2025-08-20,CUST-0122,Corporate,West,Ahmedabad,Retail Store,Office Supplies,Printer Paper (Box),1,1857,0.05,1118,1764.15,646.15,1
+ORD-00956,2025-08-21,CUST-0316,Consumer,West,Ahmedabad,Retail Store,Electronics,Monitor,1,13733,0,10647,13733,3086,0
+ORD-00957,2025-08-21,CUST-0261,Corporate,West,Pune,Retail Store,Electronics,Laptop,3,54349,0.05,41740,154894.65,29674.65,0
+ORD-00958,2025-08-22,CUST-0396,Consumer,Central,Nagpur,Online,Electronics,Monitor,1,14686,0.05,10273,13951.7,3678.7,0
+ORD-00959,2025-08-23,CUST-0184,Corporate,South,Bengaluru,Partner,Office Supplies,Desk Organizer,1,1182,0,670,1182,512,0
+ORD-00960,2025-08-23,CUST-0014,Consumer,North,Jaipur,Online,Appliances,Air Purifier,1,17431,0,11726,17431,5705,1
+ORD-00961,2025-08-24,CUST-0147,Corporate,East,Guwahati,Online,Furniture,Desk,2,13753,0.15,8624,23380.1,6132.1,1
+ORD-00962,2025-08-26,CUST-0312,Consumer,West,Pune,Online,Electronics,Monitor,1,14753,0,10342,14753,4411,0
+ORD-00963,2025-08-26,CUST-0301,Consumer,East,Guwahati,Online,Electronics,Headphones,3,4697,0,2524,14091,6519,0
+ORD-00964,2025-08-27,CUST-0018,Consumer,East,Guwahati,Retail Store,Furniture,Desk,1,13785,0.1,9292,12406.5,3114.5,0
+ORD-00965,2025-08-28,CUST-0178,Corporate,Central,Nagpur,Retail Store,Appliances,Air Purifier,4,16457,0,11575,65828,19528,0
+ORD-00966,2025-08-28,CUST-0029,Corporate,North,Delhi,Retail Store,Office Supplies,Desk Organizer,5,1157,0.05,626,5495.75,2365.75,0
+ORD-00967,2025-08-28,CUST-0330,SME,North,Delhi,Retail Store,Furniture,Bookshelf,2,7901,0.1,5243,14221.8,3735.8,0
+ORD-00968,2025-08-29,CUST-0254,Consumer,South,Chennai,Online,Appliances,Air Purifier,3,17053,0.05,11685,48601.05,13546.05,0
+ORD-00969,2025-08-29,CUST-0289,Consumer,North,Jaipur,Partner,Office Supplies,Printer Paper (Box),1,1822,0.15,1145,1548.7,403.7,0
+ORD-00970,2025-08-29,CUST-0182,SME,South,Bengaluru,Retail Store,Appliances,Coffee Maker,1,7143,0,4675,7143,2468,0
+ORD-00971,2025-08-29,CUST-0142,Corporate,North,Jaipur,Online,Office Supplies,Notebook Pack,5,681,0,344,3405,1685,1
+ORD-00972,2025-08-30,CUST-0324,Consumer,North,Lucknow,Partner,Office Supplies,Desk Organizer,1,1149,0.1,650,1034.1,384.1,0
+ORD-00973,2025-08-31,CUST-0241,Consumer,West,Ahmedabad,Online,Electronics,Headphones,1,4492,0.1,2675,4042.8,1367.8,0
+ORD-00974,2025-09-01,CUST-0299,SME,North,Jaipur,Online,Appliances,Coffee Maker,1,7392,0.05,4589,7022.4,2433.4,0
+ORD-00975,2025-09-01,CUST-0349,Corporate,South,Hyderabad,Retail Store,Office Supplies,Printer Paper (Box),2,1929,0.05,1148,3665.1,1369.1,0
+ORD-00976,2025-09-01,CUST-0359,Corporate,South,Hyderabad,Online,Appliances,Air Purifier,4,17628,0.05,11341,66986.4,21622.4,0
+ORD-00977,2025-09-01,CUST-0062,Consumer,East,Kolkata,Online,Electronics,Monitor,3,15288,0.05,10174,43570.8,13048.8,0
+ORD-00978,2025-09-01,CUST-0420,Consumer,East,Kolkata,Retail Store,Furniture,Desk,1,13300,0.1,9262,11970.0,2708.0,0
+ORD-00979,2025-09-02,CUST-0313,Consumer,West,Ahmedabad,Online,Electronics,Monitor,3,14249,0.2,10362,34197.6,3111.6,0
+ORD-00980,2025-09-02,CUST-0250,Consumer,West,Mumbai,Retail Store,Appliances,Air Purifier,2,17077,0.05,12195,32446.3,8056.3,0
+ORD-00981,2025-09-03,CUST-0111,Consumer,Central,Indore,Online,Electronics,Headphones,2,4712,0,2544,9424,4336,0
+ORD-00982,2025-09-03,CUST-0411,SME,South,Hyderabad,Online,Electronics,Laptop,1,53294,0.05,41835,50629.3,8794.3,0
+ORD-00983,2025-09-03,CUST-0406,Corporate,Central,Indore,Partner,Appliances,Air Purifier,3,15634,0.1,11424,42211.8,7939.8,0
+ORD-00984,2025-09-04,CUST-0175,Corporate,South,Chennai,Partner,Office Supplies,Notebook Pack,3,700,0,354,2100,1038,0
+ORD-00985,2025-09-05,CUST-0301,Corporate,South,Hyderabad,Online,Appliances,Air Purifier,3,16163,0.1,11645,43640.1,8705.1,0
+ORD-00986,2025-09-05,CUST-0195,Corporate,North,Jaipur,Retail Store,Electronics,Smartphone,1,25069,0,18052,25069,7017,0
+ORD-00987,2025-09-05,CUST-0233,Corporate,West,Ahmedabad,Online,Office Supplies,Notebook Pack,3,696,0,350,2088,1038,0
+ORD-00988,2025-09-05,CUST-0248,Corporate,South,Hyderabad,Retail Store,Electronics,Smartphone,4,23352,0.2,18528,74726.4,614.4,0
+ORD-00989,2025-09-06,CUST-0296,SME,South,Chennai,Online,Electronics,Monitor,1,15311,0.1,10527,13779.9,3252.9,0
+ORD-00990,2025-09-08,CUST-0143,Corporate,North,Delhi,Online,Electronics,Monitor,3,13954,0.1,10179,37675.8,7138.8,1
+ORD-00991,2025-09-08,CUST-0354,Consumer,Central,Bhopal,Online,Electronics,Headphones,2,4609,0,2595,9218,4028,0
+ORD-00992,2025-09-08,CUST-0166,Corporate,North,Delhi,Online,Furniture,Office Chair,5,10151,0.1,6423,45679.5,13564.5,0
+ORD-00993,2025-09-08,CUST-0098,SME,West,Mumbai,Retail Store,Electronics,Headphones,2,4285,0.1,2527,7713.0,2659.0,0
+ORD-00994,2025-09-08,CUST-0339,Consumer,North,Delhi,Retail Store,Furniture,Bookshelf,1,8281,0.1,5132,7452.9,2320.9,0
+ORD-00995,2025-09-08,CUST-0106,Consumer,East,Patna,Online,Electronics,Headphones,2,4278,0.1,2715,7700.4,2270.4,0
+ORD-00996,2025-09-10,CUST-0227,Corporate,South,Chennai,Partner,Electronics,Laptop,1,50155,0.1,41274,45139.5,3865.5,0
+ORD-00997,2025-09-10,CUST-0337,Consumer,South,Hyderabad,Retail Store,Office Supplies,Notebook Pack,1,654,0,347,654,307,0
+ORD-00998,2025-09-11,CUST-0234,Consumer,West,Pune,Partner,Furniture,Bookshelf,2,7646,0.1,5300,13762.8,3162.8,0
+ORD-00999,2025-09-13,CUST-0159,Corporate,West,Pune,Retail Store,Electronics,Smartphone,3,25595,0.05,18836,72945.75,16437.75,0
+ORD-01000,2025-09-13,CUST-0113,Consumer,South,Chennai,Online,Electronics,Laptop,2,52716,0.05,40498,100160.4,19164.4,0
+ORD-01001,2025-09-13,CUST-0408,SME,North,Jaipur,Online,Office Supplies,Notebook Pack,1,631,0,349,631,282,0
+ORD-01002,2025-09-13,CUST-0186,Consumer,South,Bengaluru,Online,Furniture,Desk,2,13311,0.15,9184,22628.7,4260.7,0
+ORD-01003,2025-09-15,CUST-0365,Consumer,East,Guwahati,Online,Appliances,Coffee Maker,1,7715,0.05,4432,7329.25,2897.25,0
+ORD-01004,2025-09-15,CUST-0224,SME,East,Patna,Online,Appliances,Air Purifier,4,16967,0.15,12114,57687.8,9231.8,0
+ORD-01005,2025-09-16,CUST-0253,Consumer,North,Delhi,Partner,Electronics,Monitor,1,15550,0,10071,15550,5479,0
+ORD-01006,2025-09-16,CUST-0386,Corporate,East,Kolkata,Online,Furniture,Bookshelf,8,7426,0.15,4942,50496.8,10960.8,0
+ORD-01007,2025-09-16,CUST-0038,Corporate,South,Bengaluru,Online,Office Supplies,Printer Paper (Box),1,1872,0.15,1114,1591.2,477.2,0
+ORD-01008,2025-09-16,CUST-0150,Consumer,West,Ahmedabad,Online,Appliances,Microwave,2,12596,0.15,8377,21413.2,4659.2,0
+ORD-01009,2025-09-16,CUST-0317,Corporate,East,Guwahati,Online,Appliances,Coffee Maker,5,7403,0,4476,37015,14635,0
+ORD-01010,2025-09-16,CUST-0383,Corporate,South,Hyderabad,Retail Store,Furniture,Desk,2,12858,0,9258,25716,7200,0
+ORD-01011,2025-09-17,CUST-0161,Corporate,South,Bengaluru,Partner,Electronics,Headphones,5,4601,0.15,2653,19554.25,6289.25,0
+ORD-01012,2025-09-17,CUST-0124,SME,Central,Nagpur,Online,Appliances,Coffee Maker,1,7232,0.05,4695,6870.4,2175.4,0
+ORD-01013,2025-09-19,CUST-0252,Corporate,North,Lucknow,Online,Electronics,Laptop,5,51602,0.1,42504,232209.0,19689.0,0
+ORD-01014,2025-09-20,CUST-0201,Corporate,West,Ahmedabad,Online,Electronics,Smartphone,2,25747,0.1,19339,46344.6,7666.6,1
+ORD-01015,2025-09-20,CUST-0333,Consumer,North,Lucknow,Retail Store,Furniture,Office Chair,2,9168,0.1,6053,16502.4,4396.4,0
+ORD-01016,2025-09-22,CUST-0244,Consumer,East,Kolkata,Online,Furniture,Office Chair,1,9747,0.15,6031,8284.95,2253.95,0
+ORD-01017,2025-09-23,CUST-0114,Consumer,East,Guwahati,Retail Store,Office Supplies,Printer Paper (Box),1,1693,0.05,1129,1608.35,479.35,0
+ORD-01018,2025-09-23,CUST-0244,SME,North,Lucknow,Online,Electronics,Laptop,2,54279,0,41377,108558,25804,0
+ORD-01019,2025-09-23,CUST-0206,Consumer,South,Chennai,Retail Store,Furniture,Desk,1,13825,0.1,8930,12442.5,3512.5,0
+ORD-01020,2025-09-24,CUST-0281,Corporate,North,Lucknow,Retail Store,Electronics,Laptop,4,51863,0.05,39951,197079.4,37275.4,0
+ORD-01021,2025-09-24,CUST-0233,Consumer,South,Hyderabad,Partner,Electronics,Laptop,2,52708,0,42213,105416,20990,0
+ORD-01022,2025-09-24,CUST-0390,Consumer,West,Mumbai,Partner,Electronics,Laptop,1,55681,0,41117,55681,14564,0
+ORD-01023,2025-09-26,CUST-0354,Corporate,West,Mumbai,Online,Furniture,Bookshelf,3,7674,0,4965,23022,8127,0
+ORD-01024,2025-09-26,CUST-0350,Corporate,Central,Indore,Retail Store,Electronics,Headphones,1,4548,0.1,2557,4093.2,1536.2,0
+ORD-01025,2025-09-27,CUST-0038,Corporate,Central,Indore,Retail Store,Electronics,Smartphone,1,23091,0,18424,23091,4667,0
+ORD-01026,2025-09-28,CUST-0174,Corporate,East,Patna,Retail Store,Office Supplies,Printer Paper (Box),2,1869,0,1135,3738,1468,0
+ORD-01027,2025-09-28,CUST-0253,Consumer,North,Lucknow,Retail Store,Office Supplies,Printer Paper (Box),1,1717,0.05,1147,1631.15,484.15,0
+ORD-01028,2025-09-29,CUST-0262,Consumer,North,Lucknow,Retail Store,Furniture,Office Chair,2,9152,0,5970,18304,6364,0
+ORD-01029,2025-09-29,CUST-0052,Consumer,North,Lucknow,Partner,Furniture,Office Chair,1,9169,0.05,6241,8710.55,2469.55,0
+ORD-01030,2025-09-30,CUST-0318,Consumer,North,Delhi,Online,Electronics,Smartphone,3,22937,0.15,17850,58489.35,4939.35,0
+ORD-01031,2025-09-30,CUST-0283,SME,Central,Bhopal,Retail Store,Electronics,Monitor,2,14060,0.15,10505,23902.0,2892.0,0
+ORD-01032,2025-09-30,CUST-0259,SME,West,Pune,Online,Electronics,Laptop,2,49634,0,39450,99268,20368,0
+ORD-01033,2025-10-01,CUST-0046,Consumer,East,Kolkata,Partner,Furniture,Office Chair,1,9519,0.1,6106,8567.1,2461.1,0
+ORD-01034,2025-10-02,CUST-0289,Corporate,South,Bengaluru,Retail Store,Furniture,Bookshelf,3,8118,0.1,5173,21918.6,6399.6,0
+ORD-01035,2025-10-02,CUST-0411,Consumer,South,Chennai,Partner,Electronics,Laptop,4,54577,0.1,39588,196477.2,38125.2,0
+ORD-01036,2025-10-02,CUST-0012,Consumer,South,Bengaluru,Online,Electronics,Laptop,1,49254,0.05,41354,46791.3,5437.3,0
+ORD-01037,2025-10-04,CUST-0232,Consumer,South,Bengaluru,Online,Furniture,Desk,1,13648,0,8792,13648,4856,0
+ORD-01038,2025-10-05,CUST-0015,Consumer,West,Ahmedabad,Online,Furniture,Office Chair,2,9318,0,6181,18636,6274,0
+ORD-01039,2025-10-06,CUST-0315,SME,East,Guwahati,Online,Electronics,Headphones,1,4622,0.05,2712,4390.9,1678.9,0
+ORD-01040,2025-10-06,CUST-0056,SME,West,Pune,Partner,Appliances,Microwave,1,11974,0.05,8401,11375.3,2974.3,0
+ORD-01041,2025-10-06,CUST-0282,Consumer,North,Delhi,Partner,Appliances,Air Purifier,5,15800,0.15,11512,67150.0,9590.0,0
+ORD-01042,2025-10-08,CUST-0212,Consumer,South,Chennai,Online,Office Supplies,Desk Organizer,3,1286,0.1,651,3472.2,1519.2,0
+ORD-01043,2025-10-08,CUST-0006,SME,East,Guwahati,Partner,Furniture,Bookshelf,1,7433,0,4907,7433,2526,0
+ORD-01044,2025-10-08,CUST-0044,SME,West,Mumbai,Retail Store,Electronics,Headphones,1,4745,0.05,2701,4507.75,1806.75,0
+ORD-01045,2025-10-10,CUST-0089,SME,North,Jaipur,Online,Furniture,Desk,2,12884,0,8749,25768,8270,0
+ORD-01046,2025-10-10,CUST-0368,SME,West,Ahmedabad,Partner,Electronics,Headphones,3,4635,0.05,2584,13209.75,5457.75,1
+ORD-01047,2025-10-10,CUST-0180,Consumer,Central,Nagpur,Retail Store,Electronics,Monitor,2,14176,0,10049,28352,8254,1
+ORD-01048,2025-10-12,CUST-0239,Corporate,Central,Bhopal,Online,Furniture,Office Chair,7,10153,0.05,6384,67517.45,22829.45,0
+ORD-01049,2025-10-13,CUST-0001,Consumer,West,Mumbai,Online,Electronics,Headphones,1,4391,0,2521,4391,1870,0
+ORD-01050,2025-10-13,CUST-0313,SME,West,Pune,Online,Electronics,Monitor,2,13853,0.1,10680,24935.4,3575.4,0
+ORD-01051,2025-10-13,CUST-0297,SME,West,Ahmedabad,Partner,Office Supplies,Printer Paper (Box),1,1874,0,1151,1874,723,0
+ORD-01052,2025-10-14,CUST-0053,Consumer,South,Chennai,Retail Store,Furniture,Bookshelf,1,7916,0,4981,7916,2935,1
+ORD-01053,2025-10-14,CUST-0099,Corporate,West,Ahmedabad,Online,Furniture,Office Chair,2,9506,0.1,6016,17110.8,5078.8,0
+ORD-01054,2025-10-15,CUST-0095,Consumer,South,Chennai,Online,Electronics,Laptop,2,49543,0.1,41367,89177.4,6443.4,0
+ORD-01055,2025-10-15,CUST-0057,Consumer,North,Jaipur,Partner,Appliances,Air Purifier,2,16817,0.15,12355,28588.9,3878.9,0
+ORD-01056,2025-10-16,CUST-0120,Corporate,North,Jaipur,Online,Office Supplies,Printer Paper (Box),2,1700,0.05,1113,3230.0,1004.0,0
+ORD-01057,2025-10-16,CUST-0040,Corporate,North,Delhi,Partner,Furniture,Desk,3,14077,0.05,9212,40119.45,12483.45,0
+ORD-01058,2025-10-16,CUST-0004,Corporate,North,Lucknow,Online,Electronics,Smartphone,6,23823,0.1,18426,128644.2,18088.2,0
+ORD-01059,2025-10-18,CUST-0056,Consumer,South,Bengaluru,Retail Store,Appliances,Air Purifier,1,17299,0.05,11845,16434.05,4589.05,0
+ORD-01060,2025-10-18,CUST-0128,Consumer,East,Patna,Online,Office Supplies,Printer Paper (Box),1,1886,0,1183,1886,703,0
+ORD-01061,2025-10-19,CUST-0175,Consumer,Central,Nagpur,Online,Furniture,Bookshelf,2,7785,0,5109,15570,5352,0
+ORD-01062,2025-10-19,CUST-0017,SME,South,Hyderabad,Retail Store,Furniture,Desk,1,13395,0.2,8997,10716.0,1719.0,0
+ORD-01063,2025-10-20,CUST-0165,Consumer,Central,Nagpur,Partner,Electronics,Monitor,1,14530,0.1,10617,13077.0,2460.0,1
+ORD-01064,2025-10-20,CUST-0109,Consumer,South,Hyderabad,Partner,Furniture,Desk,1,14052,0,8868,14052,5184,0
+ORD-01065,2025-10-20,CUST-0316,Consumer,South,Chennai,Online,Electronics,Laptop,3,50699,0.05,39881,144492.15,24849.15,0
+ORD-01066,2025-10-23,CUST-0260,Consumer,East,Guwahati,Partner,Appliances,Air Purifier,2,17190,0.05,12275,32661.0,8111.0,0
+ORD-01067,2025-10-23,CUST-0193,Corporate,North,Lucknow,Online,Appliances,Microwave,3,11924,0.05,8448,33983.4,8639.4,1
+ORD-01068,2025-10-24,CUST-0180,Corporate,South,Chennai,Online,Electronics,Monitor,3,14812,0,9921,44436,14673,0
+ORD-01069,2025-10-24,CUST-0089,SME,North,Jaipur,Retail Store,Electronics,Monitor,5,14592,0.1,9913,65664.0,16099.0,0
+ORD-01070,2025-10-25,CUST-0291,Consumer,West,Mumbai,Online,Electronics,Headphones,2,4491,0.1,2624,8083.8,2835.8,0
+ORD-01071,2025-10-26,CUST-0411,Consumer,West,Ahmedabad,Retail Store,Electronics,Smartphone,4,23957,0,18743,95828,20856,0
+ORD-01072,2025-10-26,CUST-0266,Corporate,South,Hyderabad,Retail Store,Electronics,Smartphone,4,24217,0,17840,96868,25508,1
+ORD-01073,2025-10-27,CUST-0192,Consumer,North,Lucknow,Online,Electronics,Smartphone,1,23826,0.05,18021,22634.7,4613.7,0
+ORD-01074,2025-10-27,CUST-0012,Consumer,South,Hyderabad,Online,Office Supplies,Notebook Pack,1,671,0.05,341,637.45,296.45,0
+ORD-01075,2025-10-28,CUST-0331,Consumer,South,Bengaluru,Online,Furniture,Office Chair,3,9829,0.05,6341,28012.65,8989.65,0
+ORD-01076,2025-10-28,CUST-0029,Corporate,North,Delhi,Online,Office Supplies,Desk Organizer,7,1199,0.2,673,6714.4,2003.4,0
+ORD-01077,2025-10-28,CUST-0320,Corporate,South,Chennai,Online,Electronics,Headphones,6,4482,0.15,2564,22858.2,7474.2,0
+ORD-01078,2025-10-29,CUST-0031,SME,Central,Indore,Partner,Appliances,Air Purifier,1,16003,0.05,11753,15202.85,3449.85,0
+ORD-01079,2025-10-29,CUST-0259,Consumer,North,Jaipur,Online,Office Supplies,Desk Organizer,1,1185,0.15,665,1007.25,342.25,0
+ORD-01080,2025-10-30,CUST-0258,Consumer,West,Ahmedabad,Retail Store,Appliances,Microwave,1,11983,0,8371,11983,3612,1
+ORD-01081,2025-10-31,CUST-0261,Consumer,North,Jaipur,Retail Store,Furniture,Office Chair,1,9753,0.05,6121,9265.35,3144.35,0
+ORD-01082,2025-10-31,CUST-0247,SME,Central,Nagpur,Online,Electronics,Headphones,2,4776,0.05,2609,9074.4,3856.4,0
+ORD-01083,2025-11-01,CUST-0028,SME,North,Jaipur,Online,Electronics,Headphones,1,4522,0.05,2523,4295.9,1772.9,0
+ORD-01084,2025-11-02,CUST-0360,Consumer,West,Ahmedabad,Retail Store,Furniture,Bookshelf,2,7690,0.1,4954,13842.0,3934.0,0
+ORD-01085,2025-11-02,CUST-0123,Consumer,South,Bengaluru,Partner,Furniture,Office Chair,2,9075,0,6365,18150,5420,0
+ORD-01086,2025-11-02,CUST-0097,Consumer,North,Delhi,Online,Furniture,Office Chair,5,9612,0.15,6387,40851.0,8916.0,0
+ORD-01087,2025-11-03,CUST-0268,Consumer,South,Chennai,Retail Store,Furniture,Office Chair,1,10212,0.1,6114,9190.8,3076.8,0
+ORD-01088,2025-11-03,CUST-0410,SME,South,Bengaluru,Retail Store,Appliances,Microwave,3,12305,0.1,8872,33223.5,6607.5,0
+ORD-01089,2025-11-05,CUST-0091,Corporate,East,Guwahati,Online,Furniture,Desk,6,13602,0.1,8951,73450.8,19744.8,0
+ORD-01090,2025-11-05,CUST-0057,Consumer,Central,Indore,Retail Store,Office Supplies,Printer Paper (Box),2,1773,0.05,1170,3368.7,1028.7,0
+ORD-01091,2025-11-05,CUST-0033,Consumer,East,Patna,Partner,Office Supplies,Printer Paper (Box),1,1713,0.15,1166,1456.05,290.05,0
+ORD-01092,2025-11-05,CUST-0342,Consumer,North,Delhi,Retail Store,Furniture,Desk,3,14358,0,8974,43074,16152,0
+ORD-01093,2025-11-05,CUST-0419,Consumer,South,Hyderabad,Retail Store,Appliances,Coffee Maker,4,6794,0,4743,27176,8204,0
+ORD-01094,2025-11-05,CUST-0323,Consumer,East,Patna,Retail Store,Furniture,Desk,1,12753,0.05,9105,12115.35,3010.35,0
+ORD-01095,2025-11-06,CUST-0123,Corporate,South,Hyderabad,Online,Electronics,Monitor,6,15395,0.15,10692,78514.5,14362.5,0
+ORD-01096,2025-11-06,CUST-0413,Corporate,South,Bengaluru,Online,Electronics,Monitor,3,15280,0,10410,45840,14610,0
+ORD-01097,2025-11-06,CUST-0028,Corporate,North,Jaipur,Retail Store,Electronics,Laptop,9,50043,0.05,42764,427867.65,42991.65,0
+ORD-01098,2025-11-06,CUST-0338,Consumer,West,Ahmedabad,Retail Store,Electronics,Smartphone,2,22927,0.05,18883,43561.3,5795.3,0
+ORD-01099,2025-11-06,CUST-0237,Corporate,North,Jaipur,Online,Electronics,Monitor,3,14968,0,10093,44904,14625,1
+ORD-01100,2025-11-06,CUST-0349,Consumer,South,Hyderabad,Partner,Furniture,Office Chair,1,9159,0.05,6500,8701.05,2201.05,0
+ORD-01101,2025-11-07,CUST-0200,Corporate,South,Chennai,Retail Store,Office Supplies,Notebook Pack,2,682,0.05,331,1295.8,633.8,0
+ORD-01102,2025-11-07,CUST-0066,Corporate,North,Jaipur,Online,Office Supplies,Desk Organizer,2,1197,0.1,638,2154.6,878.6,0
+ORD-01103,2025-11-07,CUST-0349,SME,Central,Nagpur,Partner,Electronics,Laptop,3,55960,0.15,40907,142698.0,19977.0,0
+ORD-01104,2025-11-08,CUST-0014,Consumer,South,Chennai,Online,Office Supplies,Desk Organizer,1,1275,0,656,1275,619,0
+ORD-01105,2025-11-10,CUST-0169,Corporate,East,Kolkata,Retail Store,Office Supplies,Printer Paper (Box),1,1817,0,1113,1817,704,1
+ORD-01106,2025-11-11,CUST-0281,SME,West,Ahmedabad,Online,Appliances,Microwave,3,11625,0.05,8475,33131.25,7706.25,0
+ORD-01107,2025-11-11,CUST-0245,Corporate,Central,Indore,Retail Store,Electronics,Monitor,7,15058,0.1,9792,94865.4,26321.4,0
+ORD-01108,2025-11-11,CUST-0033,Consumer,South,Chennai,Retail Store,Office Supplies,Notebook Pack,2,611,0,330,1222,562,0
+ORD-01109,2025-11-12,CUST-0396,Consumer,North,Delhi,Online,Electronics,Headphones,1,4323,0.05,2611,4106.85,1495.85,0
+ORD-01110,2025-11-14,CUST-0355,Consumer,East,Guwahati,Partner,Office Supplies,Notebook Pack,1,672,0,345,672,327,1
+ORD-01111,2025-11-14,CUST-0317,Corporate,East,Kolkata,Online,Appliances,Microwave,4,11899,0.1,8270,42836.4,9756.4,0
+ORD-01112,2025-11-14,CUST-0346,SME,East,Patna,Online,Electronics,Headphones,4,4429,0.05,2681,16830.2,6106.2,0
+ORD-01113,2025-11-15,CUST-0244,Consumer,South,Hyderabad,Online,Furniture,Bookshelf,1,8386,0.05,5211,7966.7,2755.7,0
+ORD-01114,2025-11-16,CUST-0178,Corporate,South,Chennai,Online,Office Supplies,Desk Organizer,6,1221,0.1,658,6593.4,2645.4,0
+ORD-01115,2025-11-16,CUST-0215,SME,Central,Bhopal,Online,Electronics,Laptop,1,50077,0.1,40648,45069.3,4421.3,0
+ORD-01116,2025-11-18,CUST-0076,Consumer,Central,Nagpur,Online,Appliances,Coffee Maker,2,7683,0.15,4565,13061.1,3931.1,0
+ORD-01117,2025-11-18,CUST-0377,Consumer,East,Guwahati,Online,Furniture,Office Chair,1,9203,0.15,6375,7822.55,1447.55,0
+ORD-01118,2025-11-18,CUST-0287,SME,South,Hyderabad,Retail Store,Appliances,Air Purifier,5,16811,0,12238,84055,22865,0
+ORD-01119,2025-11-19,CUST-0323,Consumer,South,Hyderabad,Online,Office Supplies,Printer Paper (Box),1,1710,0.15,1146,1453.5,307.5,0
+ORD-01120,2025-11-19,CUST-0288,SME,West,Pune,Partner,Electronics,Monitor,1,13680,0,10603,13680,3077,0
+ORD-01121,2025-11-19,CUST-0090,Corporate,West,Ahmedabad,Partner,Electronics,Smartphone,3,25747,0,19224,77241,19569,0
+ORD-01122,2025-11-19,CUST-0211,SME,East,Kolkata,Retail Store,Electronics,Headphones,1,4235,0,2511,4235,1724,0
+ORD-01123,2025-11-19,CUST-0087,Consumer,North,Delhi,Retail Store,Furniture,Bookshelf,1,8399,0.1,5236,7559.1,2323.1,0
+ORD-01124,2025-11-19,CUST-0020,Consumer,West,Pune,Retail Store,Office Supplies,Notebook Pack,2,652,0.05,352,1238.8,534.8,0
+ORD-01125,2025-11-20,CUST-0299,Consumer,South,Chennai,Online,Office Supplies,Printer Paper (Box),1,1805,0.05,1165,1714.75,549.75,0
+ORD-01126,2025-11-24,CUST-0225,SME,South,Hyderabad,Partner,Office Supplies,Printer Paper (Box),1,1855,0,1138,1855,717,0
+ORD-01127,2025-11-24,CUST-0270,Consumer,North,Jaipur,Online,Office Supplies,Printer Paper (Box),1,1785,0.05,1121,1695.75,574.75,1
+ORD-01128,2025-11-24,CUST-0416,Consumer,South,Hyderabad,Online,Furniture,Office Chair,2,9856,0,6418,19712,6876,0
+ORD-01129,2025-11-24,CUST-0382,Corporate,South,Bengaluru,Retail Store,Office Supplies,Notebook Pack,2,667,0.05,354,1267.3,559.3,0
+ORD-01130,2025-11-25,CUST-0250,SME,South,Bengaluru,Retail Store,Office Supplies,Notebook Pack,3,692,0.1,341,1868.4,845.4,0
+ORD-01131,2025-11-25,CUST-0337,Consumer,Central,Indore,Partner,Furniture,Bookshelf,2,8081,0,5223,16162,5716,0
+ORD-01132,2025-11-26,CUST-0095,Corporate,South,Hyderabad,Partner,Furniture,Desk,5,13461,0.1,8784,60574.5,16654.5,0
+ORD-01133,2025-11-26,CUST-0365,SME,West,Pune,Partner,Electronics,Monitor,3,15388,0,10021,46164,16101,0
+ORD-01134,2025-11-27,CUST-0369,Corporate,West,Pune,Retail Store,Office Supplies,Desk Organizer,3,1204,0.05,679,3431.4,1394.4,0
+ORD-01135,2025-11-27,CUST-0257,Corporate,East,Kolkata,Online,Electronics,Laptop,3,50329,0.1,41238,135888.3,12174.3,0
+ORD-01136,2025-11-27,CUST-0377,Corporate,Central,Bhopal,Retail Store,Appliances,Microwave,3,12308,0,8606,36924,11106,0
+ORD-01137,2025-11-28,CUST-0410,Consumer,South,Chennai,Retail Store,Office Supplies,Printer Paper (Box),1,1747,0.1,1176,1572.3,396.3,0
+ORD-01138,2025-11-29,CUST-0257,Consumer,South,Hyderabad,Partner,Appliances,Air Purifier,1,15835,0.1,12091,14251.5,2160.5,0
+ORD-01139,2025-11-30,CUST-0401,Corporate,West,Pune,Partner,Electronics,Smartphone,4,23566,0,19129,94264,17748,0
+ORD-01140,2025-11-30,CUST-0228,Consumer,Central,Indore,Online,Office Supplies,Desk Organizer,3,1213,0.1,671,3275.1,1262.1,0
+ORD-01141,2025-12-01,CUST-0077,SME,North,Jaipur,Retail Store,Electronics,Headphones,1,4792,0.1,2565,4312.8,1747.8,0
+ORD-01142,2025-12-01,CUST-0113,Corporate,North,Lucknow,Online,Furniture,Desk,3,13603,0.1,8831,36728.1,10235.1,0
+ORD-01143,2025-12-01,CUST-0294,SME,East,Guwahati,Retail Store,Office Supplies,Notebook Pack,2,652,0,354,1304,596,0
+ORD-01144,2025-12-01,CUST-0269,Consumer,South,Bengaluru,Online,Electronics,Smartphone,1,24953,0,19210,24953,5743,0
+ORD-01145,2025-12-01,CUST-0113,SME,West,Ahmedabad,Online,Electronics,Laptop,1,52688,0.15,42383,44784.8,2401.8,0
+ORD-01146,2025-12-02,CUST-0099,Consumer,Central,Indore,Retail Store,Electronics,Monitor,1,14323,0.2,10495,11458.4,963.4,0
+ORD-01147,2025-12-02,CUST-0326,Corporate,West,Mumbai,Online,Office Supplies,Notebook Pack,2,691,0.1,354,1243.8,535.8,0
+ORD-01148,2025-12-02,CUST-0181,Consumer,East,Patna,Partner,Furniture,Bookshelf,1,8392,0.05,5179,7972.4,2793.4,0
+ORD-01149,2025-12-03,CUST-0066,Corporate,West,Ahmedabad,Retail Store,Appliances,Microwave,5,12416,0,8488,62080,19640,0
+ORD-01150,2025-12-04,CUST-0288,Consumer,Central,Nagpur,Online,Electronics,Laptop,2,52930,0.1,41524,95274.0,12226.0,0
+ORD-01151,2025-12-04,CUST-0375,Consumer,North,Delhi,Online,Furniture,Office Chair,4,9156,0,6161,36624,11980,0
+ORD-01152,2025-12-05,CUST-0323,Corporate,East,Guwahati,Partner,Office Supplies,Notebook Pack,4,664,0.1,331,2390.4,1066.4,0
+ORD-01153,2025-12-05,CUST-0139,SME,West,Ahmedabad,Online,Electronics,Laptop,1,53340,0,42358,53340,10982,1
+ORD-01154,2025-12-06,CUST-0213,SME,West,Ahmedabad,Retail Store,Electronics,Laptop,2,51844,0,39429,103688,24830,0
+ORD-01155,2025-12-07,CUST-0192,Consumer,North,Lucknow,Online,Appliances,Coffee Maker,4,7226,0.05,4825,27458.8,8158.8,0
+ORD-01156,2025-12-07,CUST-0173,Consumer,North,Jaipur,Partner,Electronics,Monitor,1,15075,0.05,9901,14321.25,4420.25,0
+ORD-01157,2025-12-08,CUST-0123,Corporate,North,Lucknow,Online,Appliances,Coffee Maker,5,6823,0,4787,34115,10180,0
+ORD-01158,2025-12-09,CUST-0107,Corporate,West,Ahmedabad,Partner,Furniture,Office Chair,1,10061,0,5960,10061,4101,0
+ORD-01159,2025-12-09,CUST-0197,Consumer,East,Guwahati,Retail Store,Office Supplies,Printer Paper (Box),1,1783,0.05,1158,1693.85,535.85,0
+ORD-01160,2025-12-10,CUST-0113,Consumer,South,Bengaluru,Retail Store,Furniture,Desk,1,14181,0.05,8577,13471.95,4894.95,0
+ORD-01161,2025-12-10,CUST-0379,Corporate,South,Bengaluru,Partner,Appliances,Air Purifier,2,16781,0,12328,33562,8906,0
+ORD-01162,2025-12-11,CUST-0164,Consumer,Central,Nagpur,Online,Furniture,Office Chair,1,10256,0.1,6404,9230.4,2826.4,0
+ORD-01163,2025-12-11,CUST-0215,Consumer,West,Pune,Retail Store,Appliances,Air Purifier,2,15983,0,12372,31966,7222,0
+ORD-01164,2025-12-13,CUST-0129,Consumer,East,Patna,Online,Furniture,Desk,2,13071,0.1,8908,23527.8,5711.8,1
+ORD-01165,2025-12-13,CUST-0004,Consumer,East,Guwahati,Online,Furniture,Office Chair,3,9230,0.05,6189,26305.5,7738.5,0
+ORD-01166,2025-12-13,CUST-0231,SME,Central,Nagpur,Online,Electronics,Laptop,2,55265,0.2,41864,88424.0,4696.0,0
+ORD-01167,2025-12-14,CUST-0196,Corporate,West,Mumbai,Online,Electronics,Smartphone,5,25569,0,18176,127845,36965,0
+ORD-01168,2025-12-15,CUST-0167,Corporate,West,Pune,Online,Appliances,Coffee Maker,3,6874,0,4733,20622,6423,0
+ORD-01169,2025-12-15,CUST-0267,Corporate,East,Kolkata,Partner,Electronics,Headphones,4,4804,0,2692,19216,8448,0
+ORD-01170,2025-12-15,CUST-0391,Corporate,West,Pune,Retail Store,Office Supplies,Printer Paper (Box),3,1813,0.1,1155,4895.1,1430.1,0
+ORD-01171,2025-12-16,CUST-0059,Consumer,South,Chennai,Retail Store,Electronics,Smartphone,1,23314,0.05,19160,22148.3,2988.3,0
+ORD-01172,2025-12-17,CUST-0060,Consumer,Central,Nagpur,Retail Store,Furniture,Bookshelf,3,7842,0,4910,23526,8796,0
+ORD-01173,2025-12-17,CUST-0308,Consumer,North,Lucknow,Online,Office Supplies,Printer Paper (Box),5,1852,0,1165,9260,3435,0
+ORD-01174,2025-12-18,CUST-0085,Consumer,West,Pune,Online,Electronics,Monitor,1,14816,0.1,9934,13334.4,3400.4,0
+ORD-01175,2025-12-18,CUST-0235,SME,West,Pune,Retail Store,Office Supplies,Notebook Pack,1,692,0,348,692,344,0
+ORD-01176,2025-12-18,CUST-0348,Corporate,West,Pune,Partner,Appliances,Air Purifier,2,16775,0.2,11686,26840.0,3468.0,0
+ORD-01177,2025-12-18,CUST-0398,Consumer,West,Mumbai,Online,Electronics,Headphones,1,4495,0.1,2582,4045.5,1463.5,0
+ORD-01178,2025-12-19,CUST-0270,SME,East,Patna,Partner,Furniture,Bookshelf,3,7982,0.1,5257,21551.4,5780.4,0
+ORD-01179,2025-12-19,CUST-0202,Corporate,North,Delhi,Online,Appliances,Coffee Maker,2,6965,0,4465,13930,5000,0
+ORD-01180,2025-12-19,CUST-0255,SME,East,Guwahati,Partner,Appliances,Air Purifier,1,16933,0.1,11764,15239.7,3475.7,0
+ORD-01181,2025-12-21,CUST-0161,Consumer,North,Jaipur,Partner,Furniture,Bookshelf,3,7352,0,5318,22056,6102,0
+ORD-01182,2025-12-21,CUST-0196,SME,East,Patna,Partner,Appliances,Air Purifier,1,16420,0.1,11665,14778.0,3113.0,0
+ORD-01183,2025-12-22,CUST-0090,Corporate,West,Mumbai,Online,Electronics,Headphones,9,4656,0.05,2556,39808.8,16804.8,0
+ORD-01184,2025-12-22,CUST-0228,Consumer,South,Bengaluru,Online,Office Supplies,Printer Paper (Box),1,1770,0.05,1205,1681.5,476.5,0
+ORD-01185,2025-12-23,CUST-0155,Consumer,West,Mumbai,Online,Office Supplies,Notebook Pack,1,697,0.05,333,662.15,329.15,0
+ORD-01186,2025-12-23,CUST-0137,Consumer,West,Pune,Online,Electronics,Smartphone,1,25479,0.05,18166,24205.05,6039.05,0
+ORD-01187,2025-12-24,CUST-0273,SME,East,Guwahati,Partner,Appliances,Microwave,1,12234,0.05,8643,11622.3,2979.3,0
+ORD-01188,2025-12-24,CUST-0415,Corporate,East,Kolkata,Retail Store,Office Supplies,Printer Paper (Box),3,1872,0,1191,5616,2043,1
+ORD-01189,2025-12-24,CUST-0242,Consumer,South,Bengaluru,Online,Electronics,Monitor,1,14519,0.05,10052,13793.05,3741.05,0
+ORD-01190,2025-12-24,CUST-0295,Consumer,North,Delhi,Online,Electronics,Laptop,1,50796,0.2,42600,40636.8,-1963.2,0
+ORD-01191,2025-12-25,CUST-0256,Consumer,North,Delhi,Online,Electronics,Headphones,5,4306,0.05,2501,20453.5,7948.5,0
+ORD-01192,2025-12-25,CUST-0028,Corporate,North,Jaipur,Online,Office Supplies,Desk Organizer,2,1231,0,657,2462,1148,0
+ORD-01193,2025-12-27,CUST-0022,Consumer,West,Ahmedabad,Retail Store,Electronics,Headphones,5,4313,0.1,2704,19408.5,5888.5,0
+ORD-01194,2025-12-28,CUST-0373,Corporate,South,Bengaluru,Partner,Office Supplies,Notebook Pack,8,627,0.05,327,4765.2,2149.2,0
+ORD-01195,2025-12-28,CUST-0163,Consumer,North,Jaipur,Partner,Electronics,Headphones,2,4757,0,2694,9514,4126,0
+ORD-01196,2025-12-29,CUST-0092,Corporate,West,Ahmedabad,Online,Furniture,Office Chair,3,9106,0.15,6348,23220.3,4176.3,0
+ORD-01197,2025-12-29,CUST-0307,Consumer,East,Kolkata,Retail Store,Furniture,Bookshelf,1,7668,0.05,5082,7284.6,2202.6,1
+ORD-01198,2025-12-30,CUST-0121,Consumer,North,Jaipur,Online,Electronics,Headphones,1,4451,0.05,2642,4228.45,1586.45,1
+ORD-01199,2025-12-30,CUST-0007,Consumer,North,Lucknow,Online,Electronics,Monitor,4,13637,0.2,10494,43638.4,1662.4,0
+ORD-01200,2025-12-31,CUST-0183,Consumer,North,Lucknow,Online,Electronics,Laptop,1,49548,0.1,40689,44593.2,3904.2,0
